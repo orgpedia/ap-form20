@@ -1,0 +1,6 @@
+# A person's decisions on keys (template.ec-form20 spec.md §E4, §E16). Written by take_downloads: the
+# sources with no constituency number got a serial (p1, p2…) and a second file of one unit -2. To give
+# one a better unit, change its key here and run make take_downloads again.
+by_url:
+  'http://www.ceoandhra.nic.in/GE_2009/Form-20/AS_293.pdf': ap.ge-2009.ac283-2.form20   # 283.MADANAPALLE (AC283_MADANAPALLE.pdf)
+earlier_versions: {}

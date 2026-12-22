@@ -1,0 +1,17 @@
+# Andhra Pradesh's settings, rendered from template.ec-form20's states.yml by copier (spec.md §E5a): change them there,
+# then make update_from_copier. The code reads this file: the state's code, its elections and keys, the flow's ids.
+code: ap
+name: Andhra Pradesh
+kind: state
+dataset: Orgpedia/ec-form20
+profile: apform20-1
+doc_type: ap_form20
+id_prefix: APF20_
+languages: ["eng"]
+elections:
+  ae-2004: {"topic": "Andhra Pradesh Assembly 2004", "constituencies": 294}
+  ge-2004: {"topic": "Lok Sabha 2004"}
+  ae-2009: {"topic": "Andhra Pradesh Assembly 2009", "constituencies": 294}
+  ge-2009: {"topic": "Lok Sabha 2009"}
+  ae-2019: {"topic": "Andhra Pradesh Assembly 2019"}
+  ge-2019: {"topic": "Lok Sabha 2019"}
