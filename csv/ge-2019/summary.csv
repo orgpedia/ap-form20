@@ -1,0 +1,162 @@
+file,unit,constituency,stations,valid_votes,check,why,stations_adding_up,stations_unread,our_votes,official_votes,source,source_url
+ap.ge-2019.ac1.csv,ac1,Ichchapuram,295,172900,fail,misread_number,280,0,172900,169018,form20,https://ceoandhra.nic.in/ceoap_new/ceo/Form20_PC/PC_02_AC_001.pdf
+ap.ge-2019.ac2.csv,ac2,Palasa,293,154780,fail,misread_number,278,0,154780,146174,form20,https://ceoandhra.nic.in/ceoap_new/ceo/Form20_PC/PC_02_AC_002.pdf
+ap.ge-2019.ac3.csv,ac3,Tekkali,316,170105,fail,stations_missing,316,0,170105,171669,form20,https://ceoandhra.nic.in/ceoap_new/ceo/Form20_PC/PC_02_AC_003.pdf
+ap.ge-2019.ac4.csv,ac4,Pathapatnam,315,151446,fail,rows_extra,315,0,151446,147334,form20,https://ceoandhra.nic.in/ceoap_new/ceo/Form20_PC/PC_02_AC_004.pdf
+ap.ge-2019.ac5.csv,ac5,Srikakulam,294,181951,fail,rows_extra,294,0,181951,175104,form20,https://ceoandhra.nic.in/ceoap_new/ceo/Form20_PC/PC_02_AC_005.pdf
+ap.ge-2019.ac6.csv,ac6,Amadalavalasa,268,150431,fail,rows_extra,268,0,150431,145348,form20,https://ceoandhra.nic.in/ceoap_new/ceo/Form20_PC/PC_02_AC_006.pdf
+ap.ge-2019.ac7.csv,ac7,Etcherla,289,177391,fail,columns_shifted,287,0,177391,190252,form20,https://ceoandhra.nic.in/ceoap_new/ceo/Form20_PC/PC_03_AC_007.pdf
+ap.ge-2019.ac8.csv,ac8,Narasannapeta,290,162864,pass,,290,0,162864,162864,form20,https://ceoandhra.nic.in/ceoap_new/ceo/Form20_PC/PC_02_AC_008.pdf
+ap.ge-2019.ac9.csv,ac9,Rajam (SC),285,158130,near,columns_shifted,285,0,158130,158130,form20,https://ceoandhra.nic.in/ceoap_new/ceo/Form20_PC/PC_03_AC_009.pdf
+ap.ge-2019.ac10.csv,ac10,Palakonda (ST),283,130791,fail,misread_number,275,0,130791,132279,form20,https://ceoandhra.nic.in/ceoap_new/ceo/Form20_PC/PC_01_AC_010.pdf
+ap.ge-2019.ac11.csv,ac11,Kurupam (ST),268,138068,pass,,268,0,138068,138068,form20,https://ceoandhra.nic.in/ceoap_new/ceo/Form20_PC/PC_01_AC_011.pdf
+ap.ge-2019.ac12.csv,ac12,Parvathipuram (SC),233,136809,near,columns_shifted,232,0,136809,135985,form20,https://ceoandhra.nic.in/ceoap_new/ceo/Form20_PC/PC_01_AC_012.pdf
+ap.ge-2019.ac13.csv,ac13,Salur (ST),238,144263,near,rows_missed,238,0,144263,145532,form20,https://ceoandhra.nic.in/ceoap_new/ceo/Form20_PC/PC_01_AC_013.pdf
+ap.ge-2019.ac14.csv,ac14,Bobbili,262,170810,fail,misread_number,238,0,170810,171592,form20,https://ceoandhra.nic.in/ceoap_new/ceo/Form20_PC/PC_03_AC_014.pdf
+ap.ge-2019.ac15.csv,ac15,Cheepurupalle,257,167193,fail,columns_shifted,254,0,167193,165117,form20,https://ceoandhra.nic.in/ceoap_new/ceo/Form20_PC/PC_03_AC_015.pdf
+ap.ge-2019.ac16.csv,ac16,Gajapathinagaram,264,167346,fail,misread_number,256,0,167346,165164,form20,https://ceoandhra.nic.in/ceoap_new/ceo/Form20_PC/PC_03_AC_016.pdf
+ap.ge-2019.ac17.csv,ac17,Nellimarla,248,170529,near,unclear,248,0,170529,170529,form20,https://ceoandhra.nic.in/ceoap_new/ceo/Form20_PC/PC_03_AC_017.pdf
+ap.ge-2019.ac18.csv,ac18,Vizianagaram,241,151466,fail,columns_shifted,241,0,151466,161916,form20,https://ceoandhra.nic.in/ceoap_new/ceo/Form20_PC/PC_03_AC_018.pdf
+ap.ge-2019.ac21.csv,ac21,Visakhapatnam East,228,151277,fail,columns_shifted,224,0,151277,176159,form20,https://ceoandhra.nic.in/ceoap_new/ceo/Form20_PC/PC_04_AC_021.pdf
+ap.ge-2019.ac22.csv,ac22,Visakhapatnam South,217,116970,fail,columns_shifted,216,0,116970,127002,form20,https://ceoandhra.nic.in/ceoap_new/ceo/Form20_PC/PC_04_AC_022.pdf
+ap.ge-2019.ac23.csv,ac23,Visakhapatnam North,270,176064,near,columns_shifted,270,0,176064,176495,form20,https://ceoandhra.nic.in/ceoap_new/ceo/Form20_PC/PC_04_AC_023.pdf
+ap.ge-2019.ac26.csv,ac26,Chodavaram,243,171073,pass,,243,0,171073,171073,form20,https://ceoandhra.nic.in/ceoap_new/ceo/Form20_PC/PC_05_AC_026.pdf
+ap.ge-2019.ac27.csv,ac27,Madugula,229,148158,fail,misread_number,225,0,148158,151624,form20,https://ceoandhra.nic.in/ceoap_new/ceo/Form20_PC/PC_05_AC_027.pdf
+ap.ge-2019.ac28.csv,ac28,Araku Valley (ST),303,141350,near,stations_missing,303,0,141350,141391,form20,https://ceoandhra.nic.in/ceoap_new/ceo/Form20_PC/PC_01_AC_028.pdf
+ap.ge-2019.ac29.csv,ac29,Paderu (ST),311,130201,pass,,311,0,130201,130201,form20,https://ceoandhra.nic.in/ceoap_new/ceo/Form20_PC/PC_01_AC_029.pdf
+ap.ge-2019.ac30.csv,ac30,Anakapalle,127,77265,fail,stations_missing,127,0,77265,156097,form20,https://ceoandhra.nic.in/ceoap_new/ceo/Form20_PC/PC_05_AC_030.pdf
+ap.ge-2019.ac32.csv,ac32,Yelamanchili,243,164305,pass,,243,0,164305,164305,form20,https://ceoandhra.nic.in/ceoap_new/ceo/Form20_PC/PC_05_AC_032.pdf
+ap.ge-2019.ac33.csv,ac33,Payakaraopet (SC),291,190933,pass,,291,0,190933,190933,form20,https://ceoandhra.nic.in/ceoap_new/ceo/Form20_PC/PC_05_AC_033.pdf
+ap.ge-2019.ac34.csv,ac34,Narsipatnam,258,165776,fail,misread_number,258,0,165776,167605,form20,https://ceoandhra.nic.in/ceoap_new/ceo/Form20_PC/PC_05_AC_034.pdf
+ap.ge-2019.ac35.csv,ac35,Tuni,220,173401,pass,,220,0,173401,173401,form20,https://ceoandhra.nic.in/ceoap_new/ceo/Form20_PC/PC_06_AC_035.pdf
+ap.ge-2019.ac36.csv,ac36,Prathipadu,228,171230,fail,misread_number,217,0,171230,164238,form20,https://ceoandhra.nic.in/ceoap_new/ceo/Form20_PC/PC_06_AC_036.pdf
+ap.ge-2019.ac37.csv,ac37,Pithapuram,239,183583,pass,,239,0,183583,183583,form20,https://ceoandhra.nic.in/ceoap_new/ceo/Form20_PC/PC_06_AC_037.pdf
+ap.ge-2019.ac38.csv,ac38,Kakinada Rural,114,102956,fail,misread_number,42,0,102956,182665,form20,https://ceoandhra.nic.in/ceoap_new/ceo/Form20_PC/PC_06_AC_038.pdf
+ap.ge-2019.ac39.csv,ac39,Peddapuram,211,161946,near,misread_number,209,0,161946,161961,form20,https://ceoandhra.nic.in/ceoap_new/ceo/Form20_PC/PC_06_AC_039.pdf
+ap.ge-2019.ac40.csv,ac40,Anaparthy,228,184011,pass,,228,0,184011,184011,form20,https://ceoandhra.nic.in/ceoap_new/ceo/Form20_PC/PC_08_AC_040_Anaparthy.pdf
+ap.ge-2019.ac41.csv,ac41,Kakinada City,210,163815,fail,stations_missing,210,0,163815,168988,form20,https://ceoandhra.nic.in/ceoap_new/ceo/Form20_PC/PC_06_AC_041.pdf
+ap.ge-2019.ac42.csv,ac42,Ramachandrapuram,239,166646,pass,,239,0,166646,166646,form20,https://ceoandhra.nic.in/ceoap_new/ceo/Form20_PC/PC_07_AC_042.pdf
+ap.ge-2019.ac43.csv,ac43,Mummidivaram,268,189500,pass,,268,0,189500,189500,form20,https://ceoandhra.nic.in/ceoap_new/ceo/Form20_PC/PC_07_AC_043.pdf
+ap.ge-2019.ac44.csv,ac44,Amalapuram (SC),234,165677,pass,,234,0,165677,165677,form20,https://ceoandhra.nic.in/ceoap_new/ceo/Form20_PC/PC_07_AC_044.pdf
+ap.ge-2019.ac45.csv,ac45,Razole (SC),205,146502,pass,,205,0,146502,146502,form20,https://ceoandhra.nic.in/ceoap_new/ceo/Form20_PC/PC_07_AC_045.pdf
+ap.ge-2019.ac46.csv,ac46,Gannavaram (SC),210,152542,fail,rows_missed,210,0,152542,154238,form20,https://ceoandhra.nic.in/ceoap_new/ceo/Form20_PC/PC_07_AC_046.pdf
+ap.ge-2019.ac47.csv,ac47,Kothapeta,262,201162,near,unclear,262,0,201162,201162,form20,https://ceoandhra.nic.in/ceoap_new/ceo/Form20_PC/PC_07_AC_047.pdf
+ap.ge-2019.ac48.csv,ac48,Mandapeta,221,184395,pass,,221,0,184395,184395,form20,https://ceoandhra.nic.in/ceoap_new/ceo/Form20_PC/PC_07_AC_048.pdf
+ap.ge-2019.ac49.csv,ac49,Rajanagaram,215,173235,pass,,215,0,173235,173235,form20,https://ceoandhra.nic.in/ceoap_new/ceo/Form20_PC/PC_08_AC_049.pdf
+ap.ge-2019.ac51.csv,ac51,Rajahmundry Rural,256,185524,pass,,256,0,185524,185524,form20,https://ceoandhra.nic.in/ceoap_new/ceo/Form20_PC/PC_08_AC_051.pdf
+ap.ge-2019.ac53.csv,ac53,Rampachodavaram (ST),397,195567,pass,,397,0,195567,195567,form20,https://ceoandhra.nic.in/ceoap_new/ceo/Form20_PC/PC_01_AC_053.pdf
+ap.ge-2019.ac54.csv,ac54,Kovvur (SC),192,152504,pass,,192,0,152504,152504,form20,https://ceoandhra.nic.in/ceoap_new/ceo/Form20_PC/PC_08_AC_054.pdf
+ap.ge-2019.ac55.csv,ac55,Nidadavole,216,170605,pass,,216,0,170605,170605,form20,https://ceoandhra.nic.in/ceoap_new/ceo/Form20_PC/PC_08_AC_055.pdf
+ap.ge-2019.ac56.csv,ac56,Achanta,184,137202,fail,stations_missing,184,0,137202,141954,form20,https://ceoandhra.nic.in/ceoap_new/ceo/Form20_PC/PC_09_AC_056.pdf
+ap.ge-2019.ac57.csv,ac57,Palacole,195,154466,fail,misread_number,195,1,154466,155297,form20,https://ceoandhra.nic.in/ceoap_new/ceo/Form20_PC/PC_09_AC_057.pdf
+ap.ge-2019.ac58.csv,ac58,Narasapuram,174,137533,pass,,174,0,137533,137533,form20,https://ceoandhra.nic.in/ceoap_new/ceo/Form20_PC/PC_09_AC_058.pdf
+ap.ge-2019.ac60.csv,ac60,Undi,248,183278,near,stations_missing,248,0,183278,184172,form20,https://ceoandhra.nic.in/ceoap_new/ceo/Form20_PC/PC_09_AC_060.pdf
+ap.ge-2019.ac61.csv,ac61,Tanuku,242,184737,pass,,242,0,184737,184737,form20,https://ceoandhra.nic.in/ceoap_new/ceo/Form20_PC/PC_09_AC_061.pdf
+ap.ge-2019.ac62.csv,ac62,Tadepalligudem,212,176277,fail,misread_number,137,0,176277,165644,form20,https://ceoandhra.nic.in/ceoap_new/ceo/Form20_PC/PC_09_AC_062.pdf
+ap.ge-2019.ac63.csv,ac63,Ungutur,106,83922,fail,misread_number,92,0,83922,171220,form20,https://ceoandhra.nic.in/ceoap_new/ceo/Form20_PC/PC_10_AC_063.pdf
+ap.ge-2019.ac65.csv,ac65,Eluru,102,78933,fail,stations_missing,102,0,78933,158939,form20,https://ceoandhra.nic.in/ceoap_new/ceo/Form20_PC/PC_10_AC_065.pdf
+ap.ge-2019.ac66.csv,ac66,Gopalapuram (SC),256,197205,near,misread_number,255,0,197205,196864,form20,https://ceoandhra.nic.in/ceoap_new/ceo/Form20_PC/PC_08_AC_066.pdf
+ap.ge-2019.ac67.csv,ac67,Polavaram (ST),308,205598,near,misread_number,302,0,205598,205379,form20,https://ceoandhra.nic.in/ceoap_new/ceo/Form20_PC/PC_10_AC_067.pdf
+ap.ge-2019.ac68.csv,ac68,Chintalapudi (SC),259,199697,fail,rows_missed,259,0,199697,211143,form20,https://ceoandhra.nic.in/ceoap_new/ceo/Form20_PC/PC_10_AC_068.pdf
+ap.ge-2019.ac69.csv,ac69,Tiruvuru (SC),110,82190,fail,columns_shifted,109,0,82190,174622,form20,https://ceoandhra.nic.in/ceoap_new/ceo/Form20_PC/PC_12_AC_069.pdf
+ap.ge-2019.ac70.csv,ac70,Nuzvid,285,196961,near,misread_number,285,1,196961,197856,form20,https://ceoandhra.nic.in/ceoap_new/ceo/Form20_PC/PC_10_AC_070.pdf
+ap.ge-2019.ac71.csv,ac71,Gannavaram,216,160677,fail,stations_missing,216,0,160677,220228,form20,https://ceoandhra.nic.in/ceoap_new/ceo/Form20_PC/PC_11_AC_071.pdf
+ap.ge-2019.ac72.csv,ac72,Gudivada,179,129731,fail,columns_shifted,179,0,129731,167207,form20,https://ceoandhra.nic.in/ceoap_new/ceo/Form20_PC/PC_11_AC_072.pdf
+ap.ge-2019.ac73.csv,ac73,Kaikalur,42,29307,fail,stations_missing,42,0,29307,170426,form20,https://ceoandhra.nic.in/ceoap_new/ceo/Form20_PC/PC_10_AC_073.pdf
+ap.ge-2019.ac74.csv,ac74,Pedana,166,113371,fail,rows_missed,166,0,113371,143588,form20,https://ceoandhra.nic.in/ceoap_new/ceo/Form20_PC/PC_11_AC_074.pdf
+ap.ge-2019.ac75.csv,ac75,Machilipatnam,174,126959,fail,rows_missed,174,0,126959,145690,form20,https://ceoandhra.nic.in/ceoap_new/ceo/Form20_PC/PC_11_AC_075.pdf
+ap.ge-2019.ac76.csv,ac76,Avanigadda,264,178966,near,stations_missing,264,0,178966,180455,form20,https://ceoandhra.nic.in/ceoap_new/ceo/Form20_PC/PC_11_AC_076.pdf
+ap.ge-2019.ac77.csv,ac77,Pamarru (SC),206,136271,fail,columns_shifted,205,0,136271,156738,form20,https://ceoandhra.nic.in/ceoap_new/ceo/Form20_PC/PC_11_AC_077.pdf
+ap.ge-2019.ac78.csv,ac78,Penamaluru,257,178627,fail,columns_shifted,257,0,178627,211959,form20,https://ceoandhra.nic.in/ceoap_new/ceo/Form20_PC/PC_11_AC_078.pdf
+ap.ge-2019.ac79.csv,ac79,Vijayawada West,234,151836,near,stations_missing,234,0,151836,152940,form20,https://ceoandhra.nic.in/ceoap_new/ceo/Form20_PC/PC_12_AC_079.pdf
+ap.ge-2019.ac80.csv,ac80,Vijayawada Central,237,174659,near,columns_shifted,237,0,174659,176066,form20,https://ceoandhra.nic.in/ceoap_new/ceo/Form20_PC/PC_12_AC_080.pdf
+ap.ge-2019.ac81.csv,ac81,Vijayawada East,272,184610,fail,candidate_count,272,0,184610,184965,form20,https://ceoandhra.nic.in/ceoap_new/ceo/Form20_PC/PC_12_AC_081.pdf
+ap.ge-2019.ac82.csv,ac82,Mylavaram,284,232441,fail,columns_shifted,269,0,232441,230878,form20,https://ceoandhra.nic.in/ceoap_new/ceo/Form20_PC/PC_12_AC_082.pdf
+ap.ge-2019.ac84.csv,ac84,Jaggayyapeta,218,171952,fail,candidate_count,216,0,171952,174204,form20,https://ceoandhra.nic.in/ceoap_new/ceo/Form20_PC/PC_12_AC_084.pdf
+ap.ge-2019.ac86.csv,ac86,Tadikonda (SC),236,171218,fail,columns_shifted,235,0,171218,176748,form20,https://ceoandhra.nic.in/ceoap_new/ceo/Form20_PC/PC_13_AC_086.pdf
+ap.ge-2019.ac88.csv,ac88,Ponnur,246,175347,fail,columns_shifted,246,0,175347,188222,form20,https://ceoandhra.nic.in/ceoap_new/ceo/Form20_PC/PC_13_AC_088.pdf
+ap.ge-2019.ac90.csv,ac90,Repalle,263,182538,near,columns_shifted,262,0,182538,181852,form20,https://ceoandhra.nic.in/ceoap_new/ceo/Form20_PC/PC_15_AC_090.pdf
+ap.ge-2019.ac92.csv,ac92,Bapatla,202,150716,near,columns_shifted,202,0,150716,150716,form20,https://ceoandhra.nic.in/ceoap_new/ceo/Form20_PC/PC_15_AC_092.pdf
+ap.ge-2019.ac93.csv,ac93,Prathipadu (SC),283,212862,near,misread_number,275,0,212862,211058,form20,https://ceoandhra.nic.in/ceoap_new/ceo/Form20_PC/PC_13_AC_093.pdf
+ap.ge-2019.ac96.csv,ac96,Chilakaluripet,239,195292,fail,candidate_count,235,0,195292,191436,form20,https://ceoandhra.nic.in/ceoap_new/ceo/Form20_PC/PC_14_AC_096.pdf
+ap.ge-2019.ac98.csv,ac98,Sattenapalle,270,200541,near,columns_shifted,269,0,200541,200540,form20,https://ceoandhra.nic.in/ceoap_new/ceo/Form20_PC/PC_14_AC_098.pdf
+ap.ge-2019.ac99.csv,ac99,Vinukonda,19,13297,fail,candidate_count,19,0,13297,220038,form20,https://ceoandhra.nic.in/ceoap_new/ceo/Form20_PC/PC_14_AC_099.pdf
+ap.ge-2019.ac100.csv,ac100,Gurajala,227,166650,fail,misread_number,227,0,166650,221595,form20,https://ceoandhra.nic.in/ceoap_new/ceo/Form20_PC/PC_14_AC_100.pdf
+ap.ge-2019.ac101.csv,ac101,Macherla,299,209349,pass,,299,0,209349,209349,form20,https://ceoandhra.nic.in/ceoap_new/ceo/Form20_PC/PC_14_AC_101.pdf
+ap.ge-2019.ac103.csv,ac103,Darsi,287,193670,fail,columns_shifted,283,0,193670,190537,form20,https://ceoandhra.nic.in/ceoap_new/ceo/Form20_PC/PC_16_AC_103.pdf
+ap.ge-2019.ac104.csv,ac104,Parchur,296,196828,fail,columns_shifted,295,0,196828,199423,form20,https://ceoandhra.nic.in/ceoap_new/ceo/Form20_PC/PC_15_AC_104.pdf
+ap.ge-2019.ac105.csv,ac105,Addanki,273,188656,fail,columns_shifted,273,0,188656,205724,form20,https://ceoandhra.nic.in/ceoap_new/ceo/Form20_PC/PC_15_AC_105.pdf
+ap.ge-2019.ac106.csv,ac106,Chirala,218,158691,near,columns_shifted,218,0,158691,158691,form20,https://ceoandhra.nic.in/ceoap_new/ceo/Form20_PC/PC_15_AC_106.pdf
+ap.ge-2019.ac107.csv,ac107,Santhanuthalapadu (SC),256,176742,near,columns_shifted,256,0,176742,176742,form20,https://ceoandhra.nic.in/ceoap_new/ceo/Form20_PC/PC_15_AC_107.pdf
+ap.ge-2019.ac108.csv,ac108,Ongole,259,190759,near,columns_shifted,259,0,190759,190759,form20,https://ceoandhra.nic.in/ceoap_new/ceo/Form20_PC/PC_16_AC_108.pdf
+ap.ge-2019.ac109.csv,ac109,Kandukur,257,183427,fail,columns_shifted,257,0,183427,192350,form20,https://ceoandhra.nic.in/ceoap_new/ceo/Form20_PC/PC_22_AC_109.pdf
+ap.ge-2019.ac110.csv,ac110,Kondapi (SC),278,195187,fail,columns_shifted,278,0,195187,199265,form20,https://ceoandhra.nic.in/ceoap_new/ceo/Form20_PC/PC_16_AC_110.pdf
+ap.ge-2019.ac111.csv,ac111,Markapuram,255,175904,near,columns_shifted,254,0,175904,175905,form20,https://ceoandhra.nic.in/ceoap_new/ceo/Form20_PC/PC_16_AC_111.pdf
+ap.ge-2019.ac112.csv,ac112,Giddalur,290,186469,near,columns_shifted,290,0,186469,186469,form20,https://ceoandhra.nic.in/ceoap_new/ceo/Form20_PC/PC_16_AC_112.pdf
+ap.ge-2019.ac114.csv,ac114,Kavali,314,192022,near,columns_shifted,314,0,192022,192022,form20,https://ceoandhra.nic.in/ceoap_new/ceo/Form20_PC/PC_22_AC_114.pdf
+ap.ge-2019.ac115.csv,ac115,Atmakur,277,169884,near,columns_shifted,277,0,169884,169884,form20,https://ceoandhra.nic.in/ceoap_new/ceo/Form20_PC/PC_22_AC_115.pdf
+ap.ge-2019.ac116.csv,ac116,Kovur,323,202981,pass,,323,0,202981,202981,form20,https://ceoandhra.nic.in/ceoap_new/ceo/Form20_PC/PC_22_AC_116.pdf
+ap.ge-2019.ac119.csv,ac119,Sarvepalli,282,190205,near,columns_shifted,281,0,190205,189868,form20,https://ceoandhra.nic.in/ceoap_new/ceo/Form20_PC/PC_23_AC_119.pdf
+ap.ge-2019.ac120.csv,ac120,Gudur (SC),286,188607,fail,columns_shifted,280,0,188607,184378,form20,https://ceoandhra.nic.in/ceoap_new/ceo/Form20_PC/PC_23_AC_120.pdf
+ap.ge-2019.ac121.csv,ac121,Sullurpeta (SC),294,192037,near,candidate_count,293,0,192037,186721,form20,https://ceoandhra.nic.in/ceoap_new/ceo/Form20_PC/PC_23_AC_121.pdf
+ap.ge-2019.ac122.csv,ac122,Venkatagiri,296,184672,near,columns_shifted,295,0,184672,183751,form20,https://ceoandhra.nic.in/ceoap_new/ceo/Form20_PC/PC_23_AC_122.pdf
+ap.ge-2019.ac123.csv,ac123,Udayagiri,323,183959,near,columns_shifted,323,0,183959,183959,form20,https://ceoandhra.nic.in/ceoap_new/ceo/Form20_PC/PC_22_AC_123.pdf
+ap.ge-2019.ac124.csv,ac124,Badvel (SC),272,158783,near,columns_shifted,261,0,158783,158882,form20,https://ceoandhra.nic.in/ceoap_new/ceo/Form20_PC/PC_21_AC_124.pdf
+ap.ge-2019.ac125.csv,ac125,Rajampet,281,167322,pass,,281,0,167322,167322,form20,https://ceoandhra.nic.in/ceoap_new/ceo/Form20_PC/PC_24_AC_125.pdf
+ap.ge-2019.ac126.csv,ac126,Kadapa,268,162932,near,columns_shifted,268,0,162932,162932,form20,https://ceoandhra.nic.in/ceoap_new/ceo/Form20_PC/PC_21_AC_126.pdf
+ap.ge-2019.ac127.csv,ac127,Kodur (SC),248,135605,pass,,248,0,135605,135605,form20,https://ceoandhra.nic.in/ceoap_new/ceo/Form20_PC/PC_24_AC_127.pdf
+ap.ge-2019.ac128.csv,ac128,Rayachoti,230,143753,fail,misread_number,230,0,143753,173291,form20,https://ceoandhra.nic.in/ceoap_new/ceo/Form20_PC/PC_24_AC_128.pdf
+ap.ge-2019.ac129.csv,ac129,Pulivendla,294,177937,near,columns_shifted,294,0,177937,177937,form20,https://ceoandhra.nic.in/ceoap_new/ceo/Form20_PC/PC_21_AC_129.pdf
+ap.ge-2019.ac131.csv,ac131,Jammalamadugu,310,199077,near,columns_shifted,308,0,199077,199326,form20,https://ceoandhra.nic.in/ceoap_new/ceo/Form20_PC/PC_21_AC_131.pdf
+ap.ge-2019.ac132.csv,ac132,Proddatur,265,181536,pass,,265,0,181536,181536,form20,https://ceoandhra.nic.in/ceoap_new/ceo/Form20_PC/PC_21_AC_132.pdf
+ap.ge-2019.ac133.csv,ac133,Mydukur,269,169212,near,columns_shifted,269,0,169212,169212,form20,https://ceoandhra.nic.in/ceoap_new/ceo/Form20_PC/PC_21_AC_133.pdf
+ap.ge-2019.ac135.csv,ac135,Srisailam,224,152126,near,columns_shifted,223,0,152126,151439,form20,https://ceoandhra.nic.in/ceoap_new/ceo/Form20_PC/PC_17_AC_135.pdf
+ap.ge-2019.ac137.csv,ac137,Kurnool,266,153767,fail,columns_shifted,261,1,153767,151991,form20,https://ceoandhra.nic.in/ceoap_new/ceo/Form20_PC/PC_18_AC_137.pdf
+ap.ge-2019.ac138.csv,ac138,Panyam,328,214953,near,columns_shifted,327,0,214953,214283,form20,https://ceoandhra.nic.in/ceoap_new/ceo/Form20_PC/PC_17_AC_138.pdf
+ap.ge-2019.ac140.csv,ac140,Banaganapalle,289,192174,near,misread_number,287,0,192174,192172,form20,https://ceoandhra.nic.in/ceoap_new/ceo/Form20_PC/PC_17_AC_140.pdf
+ap.ge-2019.ac141.csv,ac141,Dhone,284,169522,fail,columns_shifted,284,0,169522,172367,form20,https://ceoandhra.nic.in/ceoap_new/ceo/Form20_PC/PC_17_AC_141.pdf
+ap.ge-2019.ac142.csv,ac142,Pattikonda,252,173166,fail,misread_number,249,2,173166,172597,form20,https://ceoandhra.nic.in/ceoap_new/ceo/Form20_PC/PC_18_AC_142.pdf
+ap.ge-2019.ac144.csv,ac144,Yemmiganur,270,180317,near,columns_shifted,259,0,180317,179004,form20,https://ceoandhra.nic.in/ceoap_new/ceo/Form20_PC/PC_18_AC_144.pdf
+ap.ge-2019.ac145.csv,ac145,Mantralayam,236,159129,near,candidate_count,236,0,159129,158153,form20,https://ceoandhra.nic.in/ceoap_new/ceo/Form20_PC/PC_18_AC_145.pdf
+ap.ge-2019.ac146.csv,ac146,Adoni,253,155865,near,columns_shifted,253,0,155865,155865,form20,https://ceoandhra.nic.in/ceoap_new/ceo/Form20_PC/PC_18_AC_146.pdf
+ap.ge-2019.ac147.csv,ac147,Alur,291,185795,fail,columns_shifted,291,0,185795,187670,form20,https://ceoandhra.nic.in/ceoap_new/ceo/Form20_PC/PC_18_AC_147.pdf
+ap.ge-2019.ac148.csv,ac148,Rayadurg,306,205484,fail,misread_number,304,1,205484,211322,form20,https://ceoandhra.nic.in/ceoap_new/ceo/Form20_PC/PC_19_AC_148.pdf
+ap.ge-2019.ac149.csv,ac149,Uravakonda,273,181802,fail,unclear,273,0,181802,183229,form20,https://ceoandhra.nic.in/ceoap_new/ceo/Form20_PC/PC_19_AC_149.pdf
+ap.ge-2019.ac150.csv,ac150,Guntakal,288,189527,pass,,288,0,189527,189527,form20,https://ceoandhra.nic.in/ceoap_new/ceo/Form20_PC/PC_19_AC_150.pdf
+ap.ge-2019.ac151.csv,ac151,Tadpatri,274,188226,pass,,272,0,188226,188226,form20,https://ceoandhra.nic.in/ceoap_new/ceo/Form20_PC/PC_19_AC_151.pdf
+ap.ge-2019.ac152.csv,ac152,Singanamala (SC),299,197023,fail,misread_number,298,0,197023,196260,form20,https://ceoandhra.nic.in/ceoap_new/ceo/Form20_PC/PC_19_AC_152.pdf
+ap.ge-2019.ac153.csv,ac153,Anantapur Urban,256,160268,pass,,256,0,160268,160268,form20,https://ceoandhra.nic.in/ceoap_new/ceo/Form20_PC/PC_19_AC_153.pdf
+ap.ge-2019.ac154.csv,ac154,Kalyandurg,273,189137,pass,,273,0,189137,189137,form20,https://ceoandhra.nic.in/ceoap_new/ceo/Form20_PC/PC_19_AC_154.pdf
+ap.ge-2019.ac155.csv,ac155,Raptadu,299,200787,pass,,299,0,200787,200787,form20,https://ceoandhra.nic.in/ceoap_new/ceo/Form20_PC/PC_20_AC_155.pdf
+ap.ge-2019.ac159.csv,ac159,Puttaparthi,240,167389,fail,misread_number,240,1,167389,169271,form20,https://ceoandhra.nic.in/ceoap_new/ceo/Form20_PC/PC_20_AC_159.pdf
+ap.ge-2019.ac160.csv,ac160,Dharmavaram,293,208374,pass,,293,0,208374,208374,form20,https://ceoandhra.nic.in/ceoap_new/ceo/Form20_PC/PC_20_AC_160.pdf
+ap.ge-2019.ac161.csv,ac161,Kadiri,276,188883,pass,,276,0,188883,188883,form20,https://ceoandhra.nic.in/ceoap_new/ceo/Form20_PC/PC_20_AC_161.pdf
+ap.ge-2019.ac162.csv,ac162,Thamballapalle,263,172877,pass,,263,0,172877,172877,form20,https://ceoandhra.nic.in/ceoap_new/ceo/Form20_PC/PC_24_AC_162.pdf
+ap.ge-2019.ac163.csv,ac163,Pileru,232,138823,fail,misread_number,232,0,138823,173619,form20,https://ceoandhra.nic.in/ceoap_new/ceo/Form20_PC/PC_24_AC_163.pdf
+ap.ge-2019.ac165.csv,ac165,Punganur,241,175224,fail,misread_number,232,0,175224,191391,form20,https://ceoandhra.nic.in/ceoap_new/ceo/Form20_PC/PC_24_AC_165.pdf
+ap.ge-2019.ac166.csv,ac166,Chandragiri,325,224325,pass,,325,0,224325,224325,form20,https://ceoandhra.nic.in/ceoap_new/ceo/Form20_PC/PC_25_AC_166.pdf
+ap.ge-2019.ac168.csv,ac168,Srikalahasti,289,198687,fail,columns_shifted,282,0,198687,193441,form20,https://ceoandhra.nic.in/ceoap_new/ceo/Form20_PC/PC_23_AC_168.pdf
+ap.ge-2019.ac169.csv,ac169,Satyavedu (SC),240,147028,fail,misread_number,240,0,147028,171263,form20,https://ceoandhra.nic.in/ceoap_new/ceo/Form20_PC/PC_23_AC_169.pdf
+ap.ge-2019.ac170.csv,ac170,Nagari,212,149257,fail,rows_missed,212,0,149257,165349,form20,https://ceoandhra.nic.in/ceoap_new/ceo/Form20_PC/PC_25_AC_170.pdf
+ap.ge-2019.ac171.csv,ac171,Gangadhara Nellore (SC),257,176590,fail,misread_number,242,0,176590,169122,form20,https://ceoandhra.nic.in/ceoap_new/ceo/Form20_PC/PC_25_AC_171.pdf
+ap.ge-2019.ac172.csv,ac172,Chittoor,202,136938,fail,misread_number,201,0,136938,151089,form20,https://ceoandhra.nic.in/ceoap_new/ceo/Form20_PC/PC_25_AC_172.pdf
+ap.ge-2019.ac175.csv,ac175,Kuppam,244,166928,fail,stations_missing,244,0,166928,178805,form20,https://ceoandhra.nic.in/ceoap_new/ceo/Form20_PC/PC_25_AC_175.pdf
+,pc1,,0,,cannot,by_round,,,,,form20,https://ceoandhra.nic.in/ceoap_new/ceo/Form20_PC_List/PC_01.pdf
+,pc10,,0,,cannot,by_round,,,,,form20,https://ceoandhra.nic.in/ceoap_new/ceo/Form20_PC_List/PC_10.pdf
+,pc11,,0,,cannot,by_round,,,,,form20,https://ceoandhra.nic.in/ceoap_new/ceo/Form20_PC_List/PC_11.pdf
+,pc12,,0,,cannot,by_round,,,,,form20,https://ceoandhra.nic.in/ceoap_new/ceo/Form20_PC_List/PC_12.pdf
+,pc13,,0,,cannot,by_round,,,,,form20,https://ceoandhra.nic.in/ceoap_new/ceo/Form20_PC_List/PC_13.pdf
+,pc14,,0,,cannot,by_round,,,,,form20,https://ceoandhra.nic.in/ceoap_new/ceo/Form20_PC_List/PC_14.pdf
+,pc17,,0,,cannot,by_round,,,,,form20,https://ceoandhra.nic.in/ceoap_new/ceo/Form20_PC_List/PC_17.pdf
+,pc18,,0,,cannot,by_round,,,,,form20,https://ceoandhra.nic.in/ceoap_new/ceo/Form20_PC_List/PC_18.pdf
+,pc19,,0,,cannot,by_round,,,,,form20,https://ceoandhra.nic.in/ceoap_new/ceo/Form20_PC_List/PC_19.pdf
+,pc20,,0,,cannot,by_round,,,,,form20,https://ceoandhra.nic.in/ceoap_new/ceo/Form20_PC_List/PC_20.pdf
+,pc21,,0,,cannot,by_round,,,,,form20,https://ceoandhra.nic.in/ceoap_new/ceo/Form20_PC_List/PC_21.pdf
+,pc22,,0,,cannot,by_round,,,,,form20,https://ceoandhra.nic.in/ceoap_new/ceo/Form20_PC_List/PC_22.pdf
+,pc24,,0,,cannot,by_round,,,,,form20,https://ceoandhra.nic.in/ceoap_new/ceo/Form20_PC_List/PC_24.pdf
+,pc25,,0,,cannot,by_round,,,,,form20,https://ceoandhra.nic.in/ceoap_new/ceo/Form20_PC_List/PC_25.pdf
+,pc5,,0,,cannot,by_round,,,,,form20,https://ceoandhra.nic.in/ceoap_new/ceo/Form20_PC_List/PC_05.pdf
+,pc6,,0,,cannot,by_round,,,,,form20,https://ceoandhra.nic.in/ceoap_new/ceo/Form20_PC_List/PC_06.pdf
+,pc7,,0,,cannot,by_round,,,,,form20,https://ceoandhra.nic.in/ceoap_new/ceo/Form20_PC_List/PC_07.pdf
+,pc8,,0,,cannot,by_round,,,,,form20,https://ceoandhra.nic.in/ceoap_new/ceo/Form20_PC_List/PC_08.pdf
+,pc9,,0,,cannot,by_round,,,,,form20,https://ceoandhra.nic.in/ceoap_new/ceo/Form20_PC_List/PC_09.pdf

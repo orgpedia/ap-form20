@@ -1,0 +1,246 @@
+row,station,station_as_printed,page,KARUMANCHI JAYARAM (BJP),NEERUGUTTA NAGESWARA (AAAP),CHINTA MOHAN (INC),"DR. U RAMACHANDRA, M.B.B.S (BSP)",DEGALA SURYA NARAYANA (PPOI),M SOLMON (ARPS),VARAPRASAD RAO VELAGAPALLI (YSRCP),KOTHAPALLI SUBRAMANYAM (CPM),THYDULA SUBBARAMAIAH (IND),NUNE VENGAIAH (IND),KALAVAPALLI SAHADEVAIAH (IND),SONGA RATNAMMA (IND),K.S. MUNIRATHNAM (IND),KATTAMANCHI PRABHAKAR (IND),NOTA (NOTA),valid_votes,adds_up,check
+1,1,1 | Tirumala,1,325,3,19,2,0,2,136,1,0,0,1,0,0,0,10,499,1,near
+2,2,2 | Tirumala,1,330,4,44,7,2,2,158,6,0,0,0,2,0,0,3,558,1,near
+3,3,3 | Tirumala,1,555,3,23,0,1,4,223,1,1,0,3,0,0,2,5,821,1,near
+4,4,4 | Tirumala,1,542,4,32,2,1,3,280,4,1,1,1,3,0,0,9,883,1,near
+5,5,"5 | West Church Road, Tirupati",1,384,5,24,7,0,3,404,17,1,0,0,0,0,1,11,857,1,near
+6,6,"6 | West Church Road, Tirupati",1,405,6,25,3,1,3,263,16,0,0,0,1,1,1,4,729,1,near
+7,7,"7 | West Church Road, Tirupati",1,335,1,13,2,0,1,245,14,1,0,1,0,0,0,4,617,1,near
+8,8,"8 | West Church Road, Tirupati",1,320,1,25,0,0,5,261,2,0,0,0,0,1,0,19,634,1,near
+9,9,"9 | Malavyagi Street, Tirupati",1,319,5,14,5,1,2,138,0,0,0,0,0,0,0,8,492,1,near
+10,10,"10 | Malavyagi Street, Tirupati",1,224,0,9,0,0,8,147,0,0,0,0,0,0,0,8,396,1,near
+11,11,11 | Narasimha Thertham Road,2,275,4,17,1,0,14,230,9,0,0,0,3,0,1,7,561,1,near
+12,12,12 | Narasimha Thertham Road,2,463,7,35,1,1,11,384,20,0,0,0,0,0,0,7,929,1,near
+13,13,"13 | Malavyagi Street, Tirupati",2,271,1,17,2,0,4,313,8,0,0,1,0,0,0,6,623,1,near
+14,14,"14 | Malavyagi Street, Tirupati",2,224,2,14,0,1,5,279,7,0,1,1,0,0,0,6,540,1,near
+15,15,"15 | Malavyagi Street, Tirupati",2,344,3,19,6,0,7,290,15,0,1,0,1,0,0,1,687,1,near
+16,16,"16 | Ramachandra Gunta Katta, Tirupati",2,455,7,37,1,3,7,138,7,2,0,0,0,1,0,12,670,1,near
+17,17,"17 | Ramachandra Gunta Katta, Tirupati",2,278,1,8,1,0,5,105,5,0,0,0,1,0,0,4,408,1,near
+18,18,"18 | Pedda Peerla Chavadi Street, Tirupati",2,607,3,56,3,0,14,243,5,0,1,1,1,1,1,13,949,1,near
+19,19,"19 | Pedda Peerla Chavadi Street, Tirupati",2,209,2,86,3,1,19,309,5,0,0,0,0,1,1,5,641,1,near
+20,20,"20 | Narasimhathertham Road, Tirupati",2,423,7,26,4,0,8,306,26,1,0,1,1,1,1,7,812,1,near
+21,21,"21 | Narasimhathertham Road, Tirupati",2,446,5,24,8,3,11,355,27,3,0,1,0,1,2,0,886,1,near
+22,22,"22 | Nehru Nagar, Tirupati",2,436,3,29,5,0,5,249,7,1,1,1,0,0,0,4,741,1,near
+23,23,"23 | Nehru Nagar, Tirupati",2,387,3,18,4,1,4,203,8,0,1,1,0,0,0,7,637,1,near
+24,24,"24 | Nehru Nagar, Tirupati",2,407,5,37,3,0,8,334,11,0,0,0,1,1,1,8,816,1,near
+25,25,"25 | Nehru Nagar, Tirupati",2,466,6,30,4,1,12,368,8,3,0,1,1,1,0,6,907,1,near
+26,26,"26 | Nehru Nagar, Tirupati",2,358,4,29,1,3,2,204,11,1,2,0,0,1,0,9,625,1,near
+27,27,"27 | Patnool Street, Tirupati",3,470,2,26,5,1,3,284,6,0,3,1,1,0,2,6,810,1,near
+28,28,"28 | Patnool Street, Tirupati",3,486,3,34,0,1,7,206,7,0,0,1,0,1,0,16,762,1,near
+29,29,"29 | Patnool Street, Tirupati",3,402,8,15,1,2,10,136,1,0,0,0,0,0,0,5,580,1,near
+30,30,"30 | Patnool Street, Tirupati",3,494,6,39,2,6,8,152,2,3,0,1,1,0,1,7,722,1,near
+31,31,"31 | Old Alipiri Road, Tirupati",3,238,3,21,5,0,4,251,5,2,1,0,1,1,0,4,536,1,near
+32,32,"32 | Old Alipiri Road, Tirupati",3,326,3,24,2,1,3,289,4,0,1,0,0,0,2,6,661,1,near
+33,33,"33 | Sarojini Devi Road, Tirupati",3,423,6,32,2,3,2,152,4,1,0,0,0,1,0,9,635,1,near
+34,34,"34 | Sarojini Devi Road, Tirupati",3,312,2,20,3,3,2,210,0,0,0,0,1,0,0,6,559,1,near
+35,35,"35 | Old Alipiri Road, Tirupati",3,246,0,18,3,1,4,130,0,0,0,2,0,0,0,3,407,1,near
+36,36,"36 | Old Alipiri Road, Tirupati",3,194,5,14,1,0,5,118,0,0,0,0,0,0,1,1,339,1,near
+37,37,"37 | Nehru Nagar, Tirupati",3,182,0,17,1,0,2,124,1,0,0,0,0,0,0,5,332,1,near
+38,38,"38 | K T Road, Tirupati",3,468,8,25,1,2,6,217,5,0,0,0,1,0,0,14,747,1,near
+39,39,"39 | K T Road, Tirupati",3,355,3,19,2,1,10,163,1,0,0,0,0,0,0,8,562,1,near
+40,40,"40 | Defence Colony, Tirupati",3,446,6,25,6,1,3,321,5,1,1,0,0,0,1,15,831,1,near
+41,41,"41 | Housing Board Colony, Tirupati",3,318,2,31,2,1,2,206,3,0,1,0,0,1,1,12,580,1,near
+42,42,"42 | Marri Chenna Reddy Colony, Tirupati",3,309,6,36,3,1,6,306,2,1,1,0,1,0,1,8,681,1,near
+43,43,"43 | Marri Chenna Reddy Colony, Tirupati",4,251,0,26,1,3,17,332,2,1,0,0,0,0,0,5,638,1,near
+44,44,"44 | Marri Chenna Reddy Colony, Tirupati",4,326,10,36,3,1,15,466,4,1,0,0,1,0,1,10,874,1,near
+45,45,"45 | Marri Chenna Reddy Colony, Tirupati",4,216,6,27,4,0,8,312,6,0,0,0,0,0,0,6,585,1,near
+46,46,"46 | Marri Chenna Reddy Colony, Tirupati",4,218,1,22,2,2,3,426,2,0,2,0,0,1,0,4,683,1,near
+47,47,"47 | Hare Rama Hare Krishna Road, Tirupati",4,313,3,18,2,1,4,200,2,0,0,0,0,0,1,12,556,1,near
+48,48,"48 | Hare Rama Hare Krishna Road, Tirupati",4,362,3,24,2,0,4,195,2,1,0,0,0,0,0,6,599,1,near
+49,49,"49 | K T Road, Tirupati",4,323,9,17,2,0,4,169,2,1,0,0,0,0,1,5,533,1,near
+50,50,"50 | K T Road, Tirupati",4,313,3,22,2,0,7,222,6,0,0,0,1,0,1,6,583,1,near
+51,51,"51 | Old Metarnity Hospital Road, Tirupati",4,262,3,32,2,2,3,183,5,1,0,0,0,1,1,8,503,1,near
+52,52,"52 | Singalagunta, Tirupati",4,341,8,17,2,1,3,285,11,0,0,1,1,0,0,7,677,1,near
+53,53,"53 | Singalagunta, Tirupati",4,356,2,22,1,0,5,161,7,2,1,0,0,0,0,3,560,1,near
+54,54,"54 | Old Metarnity Hospital Road, Tirupati",4,407,2,30,1,0,6,370,35,1,1,1,1,0,0,8,863,1,near
+55,55,"55 | Old Metarnity Hospital Road, Tirupati",4,393,3,28,2,1,5,387,26,0,0,0,0,1,0,4,850,1,near
+56,56,"56 | Old Metarnity Hospital Road, Tirupati",4,323,2,19,1,1,3,118,2,0,0,0,0,0,0,5,474,1,near
+57,57,"57 | Manchala Veedhi, Tirupati",4,342,2,37,3,4,12,243,2,0,0,0,0,1,1,6,653,1,near
+58,58,"58 | Manchala Veedhi, Tirupati",4,391,9,41,5,1,3,259,2,0,0,0,0,1,12,0,724,1,near
+59,59,"59 | Chinna Bazar Street, Tirupati",5,484,4,36,0,2,4,169,8,1,0,0,1,0,0,11,720,1,near
+60,60,"60 | Chinna Bazar Street, Tirupati",5,465,5,46,2,1,6,228,2,0,0,1,3,1,0,7,767,1,near
+61,61,"61 | Chinna Bazar Street, Tirupati",5,436,2,25,5,3,4,95,2,1,1,0,0,0,1,6,581,1,near
+62,62,"62 | Chinna Bazar Street, Tirupati",5,384,3,28,4,1,6,271,2,0,0,1,0,0,0,8,708,1,near
+63,63,"63 | Gandhi Road, Tirupati",5,541,9,43,2,0,5,236,6,0,1,0,0,0,1,8,852,1,near
+64,64,"64 | Gandhi Road, Tirupati",5,407,0,47,1,0,5,143,2,0,1,0,0,1,0,1,608,1,near
+65,65,"65 | Dodda Puram Street, Tirupati",5,454,8,23,4,0,4,174,2,0,1,0,0,0,1,4,675,1,near
+66,66,"66 | Dodda Puram Street, Tirupati",5,343,1,11,3,1,2,155,1,0,0,0,0,0,0,2,519,1,near
+67,67,"67 | Dodda Puram Street, Tirupati",5,367,2,33,3,1,5,176,2,0,0,1,1,0,0,7,598,1,near
+68,68,"68 | Dodda Puram Street, Tirupati",5,323,5,17,3,0,4,149,0,0,1,0,2,0,0,2,506,1,near
+69,69,"69 | Giridhardas Lane, Tirupati",5,460,13,23,6,2,2,167,1,0,0,0,0,0,0,5,679,1,near
+70,70,"70 | Giridhardas Lane, Tirupati",5,523,6,25,1,2,4,203,4,0,0,0,0,0,0,14,782,1,near
+71,71,"71 | Chinna Kapu Veedhi, Tirupati",5,383,3,24,1,3,5,280,1,0,0,0,0,0,0,13,713,1,near
+72,72,"72 | Chinna Kapu Veedhi, Tirupati",5,504,7,40,2,2,13,277,3,0,0,1,0,0,1,5,855,1,near
+73,73,"73 | Chinna Kapu Veedhi, Tirupati",5,440,7,32,6,1,11,324,3,2,0,0,1,3,1,10,841,1,near
+74,74,"74 | TUDA Office Road, Tirupati",5,407,9,30,1,1,3,309,1,1,0,0,0,0,9,0,771,1,near
+75,75,"75 | Tilak Road, (Municipal office Circle), Tirupati",6,348,5,13,1,0,5,386,7,1,0,0,0,0,3,9,778,1,near
+76,76,"76 | Tilak Road, (Municipal office Circle), Tirupati",6,362,2,33,1,3,13,194,3,0,0,0,0,0,0,3,614,1,near
+77,77,"77 | Tilak Road, (Municipal office Circle), Tirupati",6,398,3,30,1,3,6,200,1,0,1,1,0,0,1,11,656,1,near
+78,78,"78 | Tilak Road, (Municipal office Circle), Tirupati",6,278,6,18,2,2,5,202,5,1,1,0,0,0,0,3,523,1,near
+79,79,"79 | TUDA Office Road, Tirupati",6,381,1,23,3,2,12,376,5,0,0,2,0,2,1,13,821,1,near
+80,80,"80 | TUDA Office Road, Tirupati",6,398,7,20,3,4,4,351,6,2,1,2,0,1,3,7,809,1,near
+81,81,"81 | P K Layout, Tirupati",6,365,1,27,2,7,5,301,3,1,0,0,1,3,1,5,722,1,near
+82,82,"82 | P K Layout, Tirupati",6,356,5,22,0,0,7,297,1,0,0,0,1,0,0,6,695,1,near
+83,83,"83 | P K Layout, Tirupati",6,402,5,30,5,4,6,298,5,1,0,0,0,3,0,10,769,1,near
+84,84,"84 | Tata Nagar, Tirupati",6,569,2,20,1,3,5,273,1,0,3,0,0,0,0,7,884,1,near
+85,85,"85 | Tata Nagar, Tirupati",6,477,6,31,1,1,8,280,4,0,0,0,0,0,0,1,809,1,near
+86,86,"86 | T P Area, Tirupati",6,458,2,18,1,1,4,232,1,0,0,1,1,0,0,8,727,1,near
+87,87,"87 | T P Area, Tirupati",6,435,14,40,2,3,3,267,6,0,1,0,2,2,1,5,781,1,near
+88,88,"88 | Kasturi Bai Street, Tirupati",6,246,1,41,2,0,1,106,6,0,0,0,1,0,0,7,411,1,near
+89,89,"89 | Kasturi Bai Street, Tirupati",6,331,4,66,5,3,5,157,15,0,0,0,1,1,0,4,592,1,near
+90,90,"90 | Vesalamma Gudi veedi, Tirupati",6,516,1,43,1,1,7,384,2,1,0,0,0,0,11,0,967,1,near
+91,91,"91 | Vesalamma Gudi veedi, Tirupati",7,524,4,45,3,0,11,364,7,1,0,0,2,1,0,8,970,1,near
+92,92,"92 | Vesalamma Gudi veedi, Tirupati",7,436,7,30,3,2,6,307,6,0,2,0,0,1,0,11,811,1,near
+93,93,"93 | Khadi Colony, Tirupati",7,395,5,17,0,0,8,152,2,0,1,0,0,0,0,14,594,1,near
+94,94,"94 | Khadi Colony, Tirupati",7,411,3,29,4,0,8,147,1,0,0,0,0,0,1,15,619,1,near
+95,95,"95 | Khadi Colony, Tirupati",7,403,0,21,0,3,5,146,2,0,2,0,0,1,0,11,594,1,near
+96,96,"96 | Khadi Colony, Tirupati",7,487,3,16,1,0,8,208,1,0,1,1,0,0,0,7,733,1,near
+97,97,"97 | K T Road, Tirupati",7,399,16,27,2,1,5,248,4,1,0,1,0,3,0,15,722,1,near
+98,98,"98 | K T Road, Tirupati",7,432,25,18,3,1,5,217,2,0,0,1,1,0,0,7,712,1,near
+99,99,"99 | K T Road, Tirupati",7,507,5,20,2,1,7,267,3,0,1,0,0,0,0,10,823,1,near
+100,100,"100 | Railway Colony, Tirupati",7,522,7,27,4,1,11,353,6,0,0,1,0,1,1,7,941,1,near
+101,101,"101 | Railway Colony, Tirupati",7,513,14,19,5,1,3,337,4,0,0,2,0,1,0,7,906,1,near
+102,102,"102 | Railway Colony, Tirupati",7,409,9,12,2,0,7,233,0,1,0,0,1,0,1,1,676,1,near
+103,103,"103 | Railway Colony, Tirupati",7,461,25,21,7,4,4,232,6,1,0,0,1,1,0,4,767,1,near
+104,104,"104 | K T Road, Tirupati",7,265,4,28,4,0,6,143,2,0,0,0,0,0,0,11,463,1,near
+105,105,"105 | K T Road, Tirupati",7,476,5,39,2,2,10,201,2,0,1,0,0,0,0,13,751,1,near
+106,106,"106 | K T Road, Tirupati",7,321,7,22,3,1,1,121,2,0,0,0,0,1,0,6,485,1,near
+107,107,"107 | K T Road, Tirupati",8,411,4,22,0,3,5,175,1,0,1,0,0,1,0,8,631,1,near
+108,108,"108 | K T Road, Tirupati",8,443,6,34,2,1,5,185,2,0,1,2,2,1,0,11,695,1,near
+109,109,"109 | K T Road, Tirupati",8,477,2,25,1,3,7,209,1,0,0,0,0,0,0,15,740,1,near
+110,110,"110 | K T Road, Tirupati",8,350,3,14,0,1,4,171,1,1,0,0,0,0,0,8,553,1,near
+111,111,"111 | K T Road, Tirupati",8,467,13,21,1,3,3,267,6,1,1,0,0,3,0,6,792,1,near
+112,112,"112 | Madhura Nagar, Tirupati",8,426,5,18,3,1,7,241,6,1,0,1,1,0,1,10,721,1,near
+113,113,"113 | Madhura Nagar, Tirupati",8,471,5,18,0,1,3,233,7,1,1,0,1,0,1,9,751,1,near
+114,114,"114 | Madhura Nagar, Tirupati",8,599,11,14,2,2,0,232,2,2,1,0,1,2,1,7,876,1,near
+115,115,"115 | Madhura Nagar, Tirupati",8,362,15,16,2,4,0,228,4,0,0,0,0,1,0,4,636,1,near
+116,116,"116 | Ashok Nagar, Tirupati",8,545,16,24,0,3,1,264,6,1,0,2,1,1,0,4,868,1,near
+117,117,"117 | Ashok Nagar, Tirupati",8,425,16,24,2,4,10,173,11,1,0,1,0,0,1,3,671,1,near
+118,118,"118 | Ashok Nagar, Tirupati",8,511,7,20,2,1,4,191,24,1,0,1,0,0,0,9,771,1,near
+119,119,"119 | Ashok Nagar, Tirupati",8,451,12,17,5,5,3,232,31,1,0,0,1,0,2,13,773,1,near
+120,120,"120 | Scavengers Colony, Tirupati",8,414,3,13,7,0,4,143,3,2,0,1,0,0,0,3,593,1,near
+121,121,"121 | Scavengers Colony, Tirupati",8,258,4,17,5,1,7,117,8,0,1,0,0,0,0,3,421,1,near
+122,122,"122 | Scavengers Colony, Tirupati",8,467,9,17,12,1,3,192,4,1,0,1,0,0,0,5,712,1,near
+123,123,"123 | Uppangi Mala Wada, Tirupati",9,367,6,44,2,1,11,447,13,1,0,3,0,2,2,6,905,1,near
+124,124,"124 | Postal Colony, Tirupati",9,506,1,24,2,2,8,301,9,1,2,1,0,3,2,5,867,1,near
+125,125,"125 | Srinivasa Puram, Tirupati",9,388,5,21,1,2,1,214,4,1,1,1,0,1,1,7,648,1,near
+126,126,"126 | Srinivasa Puram, Tirupati",9,296,1,16,2,1,2,297,8,0,0,0,0,2,1,2,628,1,near
+127,127,"127 | Srinivasa Puram, Tirupati",9,247,4,12,0,1,4,195,11,0,0,2,0,2,0,2,480,1,near
+128,128,"128 | Lakshmi Puram, Tirupati",9,429,4,26,1,1,8,369,3,0,2,0,0,1,0,8,852,1,near
+129,129,"129 | Lakshmi Puram, Tirupati",9,382,3,14,1,0,2,244,3,0,0,0,0,0,0,7,656,1,near
+130,130,"130 | Lakshmi Puram, Tirupati",9,278,1,14,1,1,2,158,0,0,0,0,0,0,1,8,464,1,near
+131,131,"131 | Kenady Nagar, Tirupati",9,287,5,13,1,0,5,180,0,0,0,0,0,0,1,4,496,1,near
+132,132,"132 | Kenady Nagar, Tirupati",9,368,7,27,2,1,3,184,4,0,1,0,0,0,0,7,604,1,near
+133,133,"133 | Kenady Nagar, Tirupati",9,270,2,10,0,1,4,175,1,0,0,1,0,2,0,11,477,1,near
+134,134,"134 | AIR Bypass Road, Tirupati",9,213,8,13,3,0,2,238,2,1,1,0,0,2,0,2,485,1,near
+135,135,"135 | AIR Bypass Road, Tirupati",9,249,7,9,0,0,3,213,0,0,0,0,0,2,0,1,484,1,near
+136,136,"136 | AIR Bypass Road, Tirupati",9,310,4,20,0,2,9,293,2,0,0,0,0,3,0,7,650,1,near
+137,137,"137 | SGS ARTS College Road, Tirupati",9,405,2,12,2,0,6,185,0,0,0,0,0,0,0,9,621,1,near
+138,138,"138 | SGS ARTS College Road, Tirupati",9,372,10,21,0,2,5,368,5,0,1,0,0,16,0,9,809,1,near
+139,139,"139 | SGS ARTS College Road, Tirupati",10,287,7,17,7,2,11,362,3,0,0,2,0,18,1,9,726,1,near
+140,140,"140 | SGS ARTS College Road, Tirupati",10,315,2,17,2,1,2,210,1,0,0,0,1,0,0,5,556,1,near
+141,141,"141 | STV Nagar, Tirupati",10,244,6,43,3,0,12,346,4,0,3,0,2,6,0,7,676,1,near
+142,142,"142 | STV Nagar, Tirupati",10,392,5,24,0,4,7,342,17,0,0,0,0,5,0,5,801,1,near
+143,143,"143 | STV Nagar, Tirupati",10,346,9,30,6,1,5,381,13,1,0,2,0,2,2,8,806,1,near
+144,144,"144 | Bairagipatteda, Tirupati",10,457,1,22,4,1,3,280,4,0,2,0,0,2,0,9,785,1,near
+145,145,"145 | Bairagipatteda, Tirupati",10,280,1,27,6,0,7,239,1,1,0,0,0,11,1,6,580,1,near
+146,146,"146 | Bairagipatteda, Tirupati",10,286,3,12,0,1,9,229,3,0,0,0,0,0,0,7,550,1,near
+147,147,"147 | Bairagipatteda, Tirupati",10,357,2,12,3,0,8,300,3,0,0,0,1,0,0,6,692,1,near
+148,148,"148 | Bairagipatteda, Tirupati",10,399,3,31,0,1,3,209,3,0,5,0,1,1,0,6,662,1,near
+149,149,"149 | Bairagipatteda, Tirupati",10,371,1,9,2,0,2,177,3,0,0,0,0,1,0,4,570,1,near
+150,150,"150 | SBI Colony, Tirupati",10,433,0,23,3,1,4,253,4,1,0,0,0,1,0,5,728,1,near
+151,151,"151 | SBI Colony, Tirupati",10,401,5,36,0,2,16,340,2,1,0,0,0,0,0,14,817,1,near
+152,152,"152 | Shivaji Nagar, Tirupati",10,353,7,12,1,1,5,230,2,0,0,0,0,2,0,7,620,1,near
+153,153,"153 | Shivaji Nagar, Tirupati",10,352,3,18,1,0,3,296,2,0,0,0,2,1,0,12,690,1,near
+154,154,"154 | Gandhi Puram, Tirupati",10,233,2,22,1,0,10,479,5,0,0,1,1,126,2,10,892,1,near
+155,155,"155 | Dasari Matam, Tirupati",11,183,9,13,1,1,2,175,3,0,0,0,0,1,0,4,392,1,near
+156,156,"156 | Dasari Matam, Tirupati",11,345,3,23,3,2,8,342,11,0,1,0,1,1,1,11,752,1,near
+157,157,"157 | Dasari Matam, Tirupati",11,460,4,21,3,0,8,275,7,1,0,0,0,1,0,4,784,1,near
+158,158,"158 | Thambuvani Gunta, Tirupati",11,334,3,19,2,4,1,171,10,0,1,0,0,1,0,6,552,1,near
+159,159,"159 | Thambuvani Gunta, Tirupati",11,292,5,16,5,1,5,182,10,3,0,0,1,1,0,3,524,1,near
+160,160,160 | Thambuvani Gunta Tirupati,11,311,3,12,2,1,1,166,0,0,2,0,0,0,0,2,500,1,near
+161,161,"161 | Sivajyothi Nagar, Tirupati",11,391,5,15,4,0,5,210,4,0,1,1,0,0,0,4,640,1,near
+162,162,"162 | Sivajyothi Nagar, Tirupati",11,349,4,17,2,2,3,164,2,0,0,0,0,1,0,7,551,1,near
+163,163,163 | Siva Jyothi Nagar,11,381,5,9,2,1,7,182,1,0,0,1,0,0,0,5,594,1,near
+164,164,164 | Siva Jyothi Nagar,11,426,6,10,1,2,3,186,6,1,0,0,1,0,0,10,652,1,near
+165,165,"165 | Maruthi Nagar, Korlagunta, Tirupati",11,492,7,20,0,1,2,212,5,1,0,0,1,0,0,3,744,1,near
+166,166,"166 | Maruthi Nagar, Korlagunta, Tirupati",11,520,19,15,4,1,2,231,5,3,1,0,0,2,0,10,813,1,near
+167,167,"167 | Sanjay Gandhi Colony, Tirupati",11,392,10,53,4,2,3,224,6,1,0,1,1,1,1,12,711,1,near
+168,168,"168 | Sanjay Gandhi Colony, Tirupati",11,461,7,28,0,0,7,308,10,1,1,1,1,0,1,10,836,1,near
+169,169,"169 | Sanjay Gandhi Colony, Tirupati",11,446,9,23,2,0,5,178,4,0,0,0,0,0,0,10,677,1,near
+170,170,"170 | Sanjay Gandhi Colony, Tirupati",11,352,9,17,6,3,5,271,10,1,0,2,0,0,0,5,681,1,near
+171,171,"171 | Sanjay Gandhi Colony, Tirupati",12,509,15,24,4,1,5,331,16,1,3,1,0,1,3,7,921,1,near
+172,172,"172 | Sanjay Gandhi Colony, Tirupati",12,465,8,11,0,0,3,228,9,2,0,0,0,0,0,2,728,1,near
+173,173,"173 | Kotha Palle, Tirupati",12,432,6,25,1,4,2,317,14,1,0,0,1,1,0,9,813,1,near
+174,174,"174 | Kotha Palle, Tirupati",12,321,13,18,1,0,6,471,9,3,1,2,1,1,1,6,854,1,near
+175,175,"175 | Kotha Palle, Tirupati",12,420,5,20,0,0,4,261,3,1,1,1,0,0,0,6,722,1,near
+176,176,"176 | Kotha Palle, Tirupati",12,305,4,19,0,1,2,174,5,0,1,0,0,1,1,10,523,1,near
+177,177,"177 | Kotha Palle, Tirupati",12,316,6,18,4,2,3,224,2,0,1,0,1,3,1,7,588,1,near
+178,178,"178 | Kotha Palle, Tirupati",12,446,2,29,3,2,5,245,8,0,1,0,3,2,0,5,751,1,near
+179,179,"179 | Maruthi Nagar,Korlagunta, Tirupati",12,345,13,19,7,0,4,231,5,0,0,0,1,2,1,6,634,1,near
+180,180,"180 | Maruthi Nagar,Korlagunta, Tirupati",12,382,3,21,2,3,5,227,3,0,0,0,0,1,1,7,655,1,near
+181,181,"181 | Maruthi Nagar,Korlagunta, Tirupati",12,532,7,51,3,3,1,220,5,0,0,0,0,1,2,4,829,1,near
+182,182,"182 | Chintala Chenu, Tirupati",12,275,5,14,0,1,12,318,2,0,0,0,0,0,0,1,628,1,near
+183,183,"183 | Korlagunta, Tirupati",12,386,16,38,5,1,2,248,2,0,0,0,0,0,0,5,703,1,near
+184,184,"184 | Korlagunta, Tirupati",12,453,9,12,1,2,5,253,2,1,0,1,0,0,0,7,746,1,near
+185,185,"185 | Korlagunta, Tirupati",12,374,12,18,0,2,0,247,9,0,0,1,0,2,0,4,669,1,near
+186,186,"186 | Korlagunta, Tirupati",12,403,15,21,1,1,1,233,6,0,1,0,0,1,2,0,685,1,near
+187,187,"187 | Korlagunta, Tirupati",13,371,28,28,4,4,2,233,4,2,0,0,0,1,0,7,684,1,near
+188,188,"188 | Korlagunta, Tirupati",13,375,5,16,2,1,3,249,4,1,0,1,0,0,1,6,664,1,near
+189,189,"189 | Kranthi Nagar, Akkarampalli",13,425,5,31,0,0,5,230,2,0,0,1,1,2,1,4,707,1,near
+190,190,"190 | Kranthi Nagar, Akkarampalli",13,361,3,19,2,2,4,200,1,1,0,1,0,2,0,2,598,1,near
+191,191,"191 | Kranthi Nagar, Akkarampalli",13,239,3,5,2,0,2,133,4,0,1,0,0,0,0,3,392,1,near
+192,192,"192 | Kranthi Nagar, Akkarampalli",13,394,0,20,0,1,7,307,0,2,0,0,1,1,1,5,739,1,near
+193,193,"193 | Kranthi Nagar, Akkarampalli",13,393,1,14,1,3,8,259,2,0,0,0,0,0,0,7,688,1,near
+194,194,"194 | Kranthi Nagar, Akkarampalli",13,429,4,13,0,0,6,328,2,0,0,0,1,2,1,6,792,1,near
+195,195,"195 | Arunodaya Nagar, Akkarampalli",13,366,6,15,7,4,4,235,6,5,1,6,0,2,0,5,662,1,near
+196,196,"196 | Arunodaya Nagar, Akkarampalli",13,405,4,21,3,0,4,279,3,2,0,0,1,1,1,3,727,1,near
+197,197,"197 | Arunodaya Nagar, Akkarampalli",13,328,7,15,4,3,7,237,7,0,1,1,1,0,1,6,618,1,near
+198,198,"198 | Satyanarayana Puram, H/O Akkarampalli",13,389,4,26,3,3,2,239,5,1,1,0,1,7,0,5,686,1,near
+199,199,"199 | Satyanarayana Puram, H/O Akkarampalli",13,537,4,16,1,1,1,224,3,0,0,0,0,0,0,5,792,1,near
+200,200,"200 | Satyanarayana Puram, H/O Akkarampalli",13,397,4,11,2,0,3,217,2,0,1,0,0,1,0,1,639,1,near
+201,201,"201 | Satyanarayana Puram, H/O Akkarampalli",13,328,4,28,3,1,9,309,4,0,1,1,1,0,0,3,692,1,near
+202,202,"202 | Rajiv Gandhi Colony,H/O Akkarampalli",13,384,6,19,6,1,1,204,6,0,1,1,0,1,0,4,634,1,near
+203,203,"203 | Rajiv Gandhi Colony,H/O Akkarampalli",14,458,8,11,11,1,10,166,4,3,0,0,1,0,2,4,679,1,near
+204,204,"204 | Rajiv Gandhi Colony,H/O Akkarampalli",14,366,12,17,4,4,3,219,6,1,0,4,1,1,1,4,643,1,near
+205,205,"205 | Sathyanarayana Puram,H/O Akkarampalli",14,509,12,39,8,3,6,299,5,0,1,0,1,0,2,8,893,1,near
+206,206,206 | Sathyanarayanapuram (Rajiv Nagar),14,557,7,22,5,2,3,277,6,0,3,2,2,0,0,7,893,1,near
+207,207,207 | Sathyanarayanapuram (Rajiv Nagar),14,474,10,31,12,2,7,286,6,0,2,0,2,3,0,8,843,1,near
+208,208,"208 | Govinda Nagar,H/O Akkarampalli",14,351,6,15,2,0,4,161,3,0,0,0,0,2,0,0,544,1,near
+209,209,"209 | Govinda Nagar,H/O Akkarampalli",14,339,2,16,2,0,1,172,3,1,0,0,0,1,1,6,544,1,near
+210,210,"210 | Govinda Nagar,H/O Akkarampalli",14,640,13,28,6,1,4,383,6,1,0,2,1,0,2,8,1095,1,near
+211,211,"211 | Jyothi Leprosy Colony, H/O Akkarampalli",14,56,1,5,0,1,1,182,1,1,0,0,1,0,0,0,249,1,near
+212,212,212 | Akkarmpalle,14,350,5,20,2,3,2,444,4,1,0,0,0,1,0,5,837,1,near
+213,213,213 | Akkarmpalle,14,527,6,29,2,1,10,407,4,4,0,0,0,1,2,13,1006,1,near
+214,214,214 | Thimminaidu Palem Mala Wada,14,437,38,23,5,3,7,384,7,4,0,1,1,4,3,8,925,1,near
+215,215,215 | Thiminaidu Palem,14,226,0,7,1,0,1,101,1,0,1,0,0,0,0,1,339,1,near
+216,216,"216 | Kothapalle, H/O Thimmanaidu Palem",14,339,5,14,4,4,6,465,4,0,1,0,1,3,2,3,851,1,near
+217,217,"217 | Rajeev Gandhi Colony near Auto Nagar, H/O Akkarampalli",14,437,6,13,2,1,7,402,4,1,2,0,2,3,0,4,884,1,near
+218,218,"218 | Rajeev Gandhi Colony near Auto Nagar, H/O Akkarampalli",15,518,3,25,4,4,16,391,3,0,1,0,1,30,0,5,1001,1,near
+219,219,"219 | SBI Colony, Near Cotton Mill, H/O Akkarampalli",15,583,6,31,6,1,9,372,7,0,2,0,1,10,1,6,1035,1,near
+220,220,"220 | SBI Colony, Near Cotton Mill, H/O Akkarampalli",15,241,4,13,1,0,4,373,2,1,0,0,1,1,1,3,645,1,near
+221,221,"221 | Padmavathi Nagar Cotton Mills, H/O Akkarampali",15,394,4,15,2,3,5,378,3,0,0,1,0,5,1,9,820,1,near
+222,222,222 | Korameenugunta H/o Akkarampalli,15,353,2,23,4,5,3,484,4,1,2,1,2,3,3,7,897,1,near
+223,223,223 | Settipalle,15,473,3,16,3,3,7,344,9,0,2,0,1,1,0,3,865,1,near
+224,224,224 | Settipalle,15,485,6,25,3,3,15,481,6,2,3,0,0,3,1,6,1039,1,near
+225,225,225 | Durga Nagar (Muthyalareddy Palle),15,218,9,24,1,0,5,378,6,0,2,0,1,1,1,6,652,1,near
+226,226,226 | Durga Nagar (Muthyalareddy Palle),15,363,1,22,4,1,3,372,5,0,0,1,1,2,1,8,784,1,near
+227,227,227 | Durga Nagar(Muthyalareddy Palle),15,325,0,10,2,0,1,223,1,0,0,0,0,0,0,3,565,1,near
+228,228,228 | Vaikuntapuram (Muthyala Reddy Palle),15,405,7,19,1,2,7,207,1,0,0,0,0,0,1,10,660,1,near
+229,229,"229 | Muthyala Reddy Palle, Tirupati",15,444,2,20,1,0,1,334,4,0,0,1,1,1,0,7,816,1,near
+230,230,"230 | Muthyala Reddy Palle, Tirupati",15,348,8,18,1,3,13,308,7,2,0,0,0,3,0,6,717,1,near
+231,231,"231 | Muthyala Reddy Palle, Tirupati",15,392,4,19,4,2,2,392,6,0,0,0,1,0,0,6,828,1,near
+232,232,"232 | Muthyala Reddy Palle, Tirupati",16,423,3,14,3,4,2,357,2,5,0,1,0,0,0,2,816,1,near
+233,233,"233 | New Maruthi Naar, Tirupati",16,306,1,26,1,2,6,191,7,0,0,0,0,0,0,5,545,1,near
+234,234,"234 | New Maruthi Nagar, Tirupati",16,315,0,23,0,0,7,291,4,0,2,0,1,1,1,12,657,1,near
+235,235,235 | Royal Nagar (Muthyala Reddy Palle),16,274,1,16,1,1,18,156,1,0,0,0,0,0,0,3,471,1,near
+236,236,236 | Royal Cheruvu Road (Muthyala Reddy Palle),16,261,2,22,2,0,1,139,1,0,0,0,0,0,0,7,435,1,near
+237,237,"237 | Balaji Colony Circle, Tirupati",16,506,7,17,3,4,14,261,5,2,2,1,1,0,0,8,831,1,near
+238,238,"238 | Balaji Colony Circle, Tirupati",16,384,3,23,6,0,6,322,7,0,0,0,0,0,0,6,757,1,near
+239,239,"239 | Balaji Colony Circle, Tirupati)",16,399,5,38,1,0,8,369,3,0,0,0,0,0,0,9,832,1,near
+240,240,240 | Santhi Nagar (Muthyalareddy Palle),16,298,6,28,1,1,13,395,5,0,0,1,1,0,1,13,763,1,near
+241,241,241 | L.B.Nagar(Muthyalareddy Palle),16,298,3,20,0,0,8,404,14,0,0,0,1,0,0,3,751,1,near
+242,242,242 | L.B.Nagar(Muthyalareddy Palle),16,216,5,26,8,2,10,496,16,0,1,0,0,0,0,5,785,1,near
+243,243,243 | L.B.Nagar(Muthyalareddy Palle),16,121,2,27,1,1,6,419,3,0,1,0,0,1,0,2,584,1,near
+244,244,244 | Gayathri Nagar (Muthyala Reddy Palle),16,346,7,36,3,2,2,469,3,0,0,1,1,7,0,10,887,1,near
+245,245,245 | Gayathri Nagar (Muthyala Reddy Palle),16,476,7,29,1,0,9,270,1,0,0,0,0,0,1,18,812,1,near

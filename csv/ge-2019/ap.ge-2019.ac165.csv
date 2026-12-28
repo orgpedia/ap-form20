@@ -1,0 +1,242 @@
+row,station,station_as_printed,page,P.V.MIDHUN REDDY (YSRCP),KARIMULLA KHAN PATTAN (NavaP),D A SATHYA PRABHA (TDP),ASADI. VENKATADRI (RKSP),PASUPULETI VENKATARAMANA ROYAL (IND),NARESH KUMAR POOJALA (IND),SYED MUKARRAM (JnP),KHADER VALI SHAIK (IUML),M.SHAJAHAN BASHA (JAHA) (INC),valid_votes,adds_up,check
+1,1,"1 | Mandala Parishath Upper Primary School,yerraguntlapalli",1,461,13,343,6,4,2,27,6,11,873,1,fail
+2,2,2 | Mandala Parishath Primary School ( SOUTH WING ) Nethigutlapalli H/o M C Palli,1,570,7,117,2,1,1,30,1,2,731,1,fail
+3,3,3 | Mandala Parishath Upper Primary School(Nothern wing)Patrapalli,1,411,5,147,3,1,1,69,1,8,646,1,fail
+4,4,"4 | Mandala Parishath UPPER Primary School,(EASTERN WING )PATTRAPALLI",1,233,3,277,5,0,3,91,2,14,628,1,fail
+5,5,5 | Mandal Parishath Primary school(Eastern Side)Edigapalli,1,595,3,313,2,1,0,9,1,1,925,1,fail
+6,6,"6 | Mandala Parishath Primary School,(west side)Edigapalli",1,275,3,138,0,0,0,12,0,0,428,1,fail
+7,7,"7 | Mandal Parishad Primary School,Edigapalli",1,326,9,304,3,1,3,41,1,2,690,1,fail
+8,8,"8 | Mandala Parishath Primary School,North Side,Chandramakulapalli",1,436,6,151,1,0,0,21,0,2,617,1,fail
+9,9,"9 | Mandala Parishath Primary School,South Side,Chandramakulapalli",1,271,3,164,0,2,2,11,1,1,455,1,fail
+10,10,"10 | Mandal Parishath Primary School,South Side,Ontimitta",1,283,1,341,3,0,0,18,0,2,648,1,fail
+11,11,"11 | Mandal Parishath Primary School,North Side,Ontimitta",1,342,2,250,0,1,0,6,1,3,605,1,fail
+12,12,"12 | Government Tribal Welfare Primary School,Sugalimitta,west side Room",1,450,1,43,1,1,1,27,0,4,528,1,fail
+13,13,"13 | Govt.Tribal Welfare Primary School(North Side Room),Sugalimitta",1,362,5,68,1,2,0,37,0,3,478,1,fail
+14,14,"14 | Mandala Parishath Upper Primary School, New Building Palempalli",1,541,13,193,0,0,0,64,1,6,818,1,fail
+15,15,15 | Mandal Parishath Upper Primary School New Building Palempalli,1,508,8,164,2,1,0,43,2,6,734,1,fail
+16,16,"16 | Mandal parishanth Primary School,Modhugulapalli Room No.1",2,315,5,293,0,0,3,108,1,9,734,1,fail
+17,17,"17 | Mandal Parishath Primary School,(Room No.2),Modhugulapalle",2,248,3,153,2,0,1,48,0,4,459,1,fail
+18,18,"18 | Mandal Parishath Upper Primary School D91 (Old Building),Bheemaganipalli",2,240,7,382,3,0,5,98,0,8,743,1,fail
+19,19,"19 | Mandal Parishath Upper primar School New Building,(Bheemaganipalli",2,522,9,403,3,2,6,69,1,9,1024,1,fail
+20,20,"20 | Mandal Parishath Primary School,Bodinayanipalli",2,509,10,308,5,0,3,69,1,7,912,1,fail
+21,21,"21 | Mandal Parishanth Primary School,Kanganellore",2,565,9,280,4,0,4,59,0,13,934,1,fail
+22,22,"22 | Mandal Parishath Upper Primary School,Mangalam",2,379,9,444,4,2,2,13,2,1,856,1,fail
+23,23,"23 | Mandal Parishath Upper Primary School,Mangalam",2,286,5,92,1,0,0,17,3,5,409,1,fail
+24,24,"24 | Mandal Parishath Upper Primary School North Old Building,Etavakili",2,522,3,195,2,0,1,32,0,5,760,1,fail
+25,25,"25 | Mandal Parishath Upper Primary School,(East New Building)Etavakili",2,222,4,243,1,1,0,22,0,1,494,1,fail
+26,26,"26 | Mandal Parishath Primary School,Adavinathunikunta H/o Raganipalli",2,544,9,304,4,5,2,99,4,14,985,1,fail
+27,27,"27 | Mandal Parishath Primary School,Raganipalli",2,440,12,316,2,2,2,24,1,4,803,1,fail
+28,28,"28 | Municipal Upper Primary School (Telugu) N S peta (South BUnited West Side Room,Punganur toWN",2,494,20,385,0,1,1,46,0,2,949,1,fail
+29,29,"29 | Municipal Upper Primary School(urdu)East Side SSA Room,N S Peta,Punganur Town",2,380,10,365,3,1,0,28,1,3,791,1,fail
+30,30,30 | CRC Building Beedi Colony,2,308,9,134,1,1,1,33,1,1,489,1,fail
+31,31,"31 | Municipal Upper Primary School(Telugu)Old Building N S Peta,(South Building East Side Room)Punganur TOwn",2,358,2,385,9,1,201,1,2,2,961,1,fail
+32,32,"32 | Muncipal Elementary School,main Building, Eastern Room ,RAM NAGARam Nagar (Main Building Eastern Room)",2,375,17,422,4,3,2,75,1,5,904,1,fail
+33,33,33 | Zilla parishath Girls High School Brahamin Street,2,301,9,339,1,0,1,67,1,6,725,1,fail
+34,34,34 | Municipal Elementary School Chintala Street Old Building (South Side Room)Punganur Town,3,378,12,438,0,1,2,91,0,6,928,1,fail
+35,35,"35 | Municipal Primary School Chintala Street SSA Building,Punganur Town",3,356,9,339,0,0,1,63,1,2,771,1,fail
+36,36,"36 | Municipal School (HindU)West Side Room,Palace Compound,PUNGANUR TOWN",3,528,25,303,1,0,0,28,2,2,889,1,fail
+37,37,"37 | DR.B.R.Ambedkar Primary School East Peta,Punganur (Anganwadi School)",3,436,15,377,4,2,0,52,0,2,888,1,fail
+38,38,38 | DR.B.R.Ambedkar Primary School East Peta Southern Side West Room-2)Punganur Town,3,515,13,280,1,0,0,76,0,1,886,1,fail
+39,39,39 | DR.B.R.Ambedkar Primary School East Peta (Southern Side West Room 4)Punganur Town,3,417,17,267,3,1,5,67,1,8,786,1,fail
+40,40,40 | Municipal School (Hidhu)Palace Compound (East Side Room),3,365,19,454,0,1,1,52,0,2,894,1,fail
+41,41,41 | Zilla Parishath Girls High School Brahmin Street(Eastern Building)Room No.6,3,393,21,320,0,0,1,52,0,1,788,1,fail
+42,42,"42 | Zilla Parishath Urdu High School,Urdu School Street New Building Room No.1",3,579,24,247,0,0,0,28,0,2,880,1,fail
+43,43,"43 | Zilla Parishath urdu High School,Urdu School Street (Old Building)Room No.7",3,581,10,254,1,0,0,30,1,5,882,1,fail
+44,44,"44 | Basavaraja High School,High School Street (East Side Building(North Side Room)",3,346,14,340,1,0,0,49,0,2,752,1,fail
+45,45,"45 | Municipal Elementary School,Gandhi Nagar (East Side Room)",3,476,19,148,0,0,0,32,2,1,678,1,fail
+46,46,"46 | Lenord Municipal High School(Souther Side)West Room,NAGAPALYAM,PUNGANUR TOWN",3,546,15,232,2,1,2,43,0,7,848,1,fail
+47,47,"47 | Municipal Elementary School T.M.Palyam (South Side Room,Old Building)",3,366,12,525,2,0,1,51,0,4,961,1,fail
+48,48,"48 | BasavaRaja Govt.High School,Punganur Town",3,128,6,216,2,0,1,23,0,1,377,1,fail
+49,49,"49 | Mandal Parishath Development Office,punganur",3,252,10,183,1,0,0,31,2,4,483,1,fail
+50,50,"50 | Velugu Office BUILDING ,PUNGANUR",3,327,1,264,0,1,2,31,0,2,628,1,fail
+51,51,"51 | Municipal Elementary Urdu School U.B.Compound,Punganur",3,529,19,144,2,0,3,14,0,3,714,1,fail
+52,52,"52 | Municipal Elementary School U.B.Compound,Punganur",4,611,31,195,0,0,1,36,0,4,878,1,fail
+53,53,"53 | Mandal Parishath Primary School Building,Chengalapuram Road",4,814,30,167,1,3,2,32,1,1,1051,1,fail
+54,54,"54 | Municipal School South Wing Western ,Yettigadapalyam Side",4,659,13,238,0,1,0,40,3,6,960,1,fail
+55,55,"55 | Municipal High School,Kothaindu (New Building west side Room)",4,471,9,270,4,0,2,67,0,1,824,1,fail
+56,56,"56 | Municipal High School,Kothaindu(New Building East Side Room)",4,430,15,233,1,0,1,78,0,4,762,1,fail
+57,57,"57 | Market Yard,Chowdepalli Road",4,478,13,254,1,1,0,63,0,2,812,1,fail
+58,58,58 | Municipal Elementary School (Urdu)Kothapeta Extension,4,519,9,323,1,1,1,71,0,6,931,1,fail
+59,59,"59 | Agriculture Market Yard,Chowdepalli Road",4,471,13,289,2,0,0,61,0,5,841,1,fail
+60,60,"60 | Municipal High School,Melupatta,punganur Town",4,454,7,221,1,2,1,50,1,2,739,1,fail
+61,61,"61 | Municipal Elementary School,Bhagath Singh Colony",4,439,9,230,0,0,0,17,0,1,696,1,fail
+62,62,"62 | Municipal Elementary School,Melupatta",4,477,10,333,2,2,5,72,4,12,917,1,fail
+63,63,"63 | Municipal High School(old Building)Kothaindu Block I,Punganur Town",4,304,13,288,3,0,2,41,0,2,653,1,fail
+64,64,"64 | Municipal Elementary School,L I C Colony",4,436,13,263,2,0,0,55,2,4,775,1,fail
+65,65,"65 | Mandal Parishath Upper Primary School ,Old Building,Chadalla",4,472,7,185,1,0,2,45,0,1,713,1,fail
+66,66,"66 | Mandal parishath upper Primary School New Building,Chadalla",4,372,5,216,7,0,1,42,4,3,650,1,fail
+67,67,"67 | MANDAL PARISHADH PRIMARY ,School (New Building),BALAGURAVAAH GARI PALLI",4,279,7,303,3,1,1,4,1,3,602,1,fail
+68,68,"68 | Mandal parishath Primary School,Pichagundlapalli",4,536,7,251,4,0,3,39,1,5,846,1,fail
+69,69,"69 | Zilla Parishath High School,Guduruvaripalli",4,388,7,374,4,0,2,47,4,7,833,1,fail
+70,70,70 | MANDAL PARISHADH UPPER PRIMARY SCHOOL (URUD)NAKKABANDA@ISLAM NAGAR,5,657,15,195,1,0,3,85,1,11,968,1,fail
+71,71,"71 | Mandal Parishath Primary School,Singirigunta",5,386,6,288,3,2,2,140,0,7,834,1,fail
+72,72,"72 | Mandal Parishad Primary School,Marlapalli",5,335,5,90,0,0,0,22,0,2,454,1,fail
+73,73,"73 | Mandal Parishath Upper Primary School,(West wing)Melumdoodi",5,312,5,162,1,0,1,43,4,6,534,1,fail
+74,74,"74 | Mandal Parishath Upper Primary School,(East wing)Melumdoodi",5,151,1,251,1,0,0,20,1,2,427,1,fail
+75,75,"75 | Mandal Parishath UpperPrimary School,Maddanapalli",5,380,6,221,1,0,5,89,1,9,712,1,fail
+76,76,"76 | Mandal Parishath UpperPrimary School,Magandlapalli",5,488,6,293,2,1,0,40,1,5,836,1,fail
+77,77,"77 | Mandal Parishath Primary School,Old Building,Basivinayanipalli",5,510,17,140,2,1,4,48,1,5,728,1,fail
+78,78,"78 | Mandal Parishath Primary School,New Building,Basivinayanipalli",5,352,7,210,2,2,5,20,5,3,606,1,fail
+79,79,"79 | Zilla Parishath High School,Western Side vanamaladinne",5,132,2,257,1,0,0,6,3,3,404,1,fail
+80,80,"80 | Zilla Parishath High School,Eastern Side vanamaladinne",5,188,5,481,3,0,2,26,0,5,710,1,fail
+81,81,"81 | Mandal parishath Primary School,Kummaragunta",5,592,11,314,2,2,1,58,6,10,996,1,fail
+82,82,"82 | M.P.U.P.School,ARAADIGUNTA",5,633,7,306,4,1,5,61,0,11,1028,1,fail
+83,83,"83 | Mandal Parishath Primary School,Kuravapalli",5,497,16,299,2,1,5,95,3,17,935,1,fail
+84,84,"84 | Mandal Parishath Primary School,Marrimakulapalli H/o Ethur",5,618,0,108,1,1,0,30,0,1,759,1,fail
+85,85,"85 | Mandal Parishath Primary School,Marrimakulapalli H/o Ethur",5,450,5,176,1,1,0,15,1,2,651,1,fail
+86,86,"86 | Zilla Parishath High School,(Southerns Side)Bandlapalli",5,555,7,76,0,0,2,12,2,0,654,1,fail
+87,87,"87 | Zilla Parishath High School,(Western Side)Bandlapalli",5,441,7,155,1,1,1,15,0,1,622,1,fail
+88,88,"88 | Mandal Parishath Primary School, Nekkondi",6,750,6,275,5,1,0,49,0,1,1087,1,fail
+89,89,"89 | Mandal Parishath Primary School, Nekkondi",6,539,4,158,0,0,1,28,0,0,730,1,fail
+90,90,"90 | Mandal Parishath Primary School Room No.1,Appinepalli",6,287,2,181,0,0,3,19,2,3,497,1,fail
+91,91,"91 | Mandal Parishath Primary School Room No.2,Appinepalli",6,504,4,214,2,0,1,23,1,2,751,1,fail
+92,92,"92 | M.P Primary School Building,KOLIM PALI Chengalapuram Road",6,492,7,350,1,0,5,109,2,7,973,1,fail
+93,93,"93 | Mandal parishath Upper Primary School,Kagathi Room No. 1",6,355,6,266,2,1,2,26,2,2,662,1,fail
+94,94,"94 | MANDAL PARISHADH UPPER PRIMARY SCHOOL KAGATHI,ROOM NO 2",6,287,6,147,4,3,0,5,2,6,460,1,fail
+95,95,"95 | Zilla Parishath High School,Marrimakulapalli",6,497,10,303,3,1,0,54,1,7,876,1,fail
+96,96,"96 | Mandal Parishath Primary School,29A,Room No.1,Chinetamakulapalli",6,403,5,110,1,0,0,53,1,10,583,1,fail
+97,97,"97 | Mandal Parishath Primary School,29A,Room No.2,Chinetamakulapalli",6,495,8,167,0,0,4,59,4,3,740,1,fail
+98,98,"98 | Zilla Parishath High School,Katperi",6,541,9,288,5,1,0,25,1,4,874,1,fail
+99,99,"99 | ZILLA PARISHADH HIGH SCHOOL ,KATIPERI",6,420,7,203,4,1,2,41,0,6,684,1,fail
+100,100,"100 | Mandal Parishath Upper Primary School,Laddigam",6,743,10,189,3,1,3,22,1,2,974,1,fail
+101,101,"101 | Zilla Parishath High School,Room No.1 Pudipatla",6,366,6,193,1,0,0,71,2,6,645,1,fail
+102,102,"102 | Zilla Parishath High School,Room No.2 Pudipatla",6,284,3,220,0,1,0,22,0,1,531,1,fail
+103,103,"103 | Mandal Parishath Upper Primary School,Kondaiahgaripalli",6,467,11,286,0,0,0,26,0,1,791,1,fail
+104,104,"104 | Mandal PArishath Primary School,Peddayellakuntla",6,396,7,304,1,4,6,68,3,8,797,1,fail
+105,105,"105 | Zilla Parishath High School,Chowdepalli",6,368,10,322,1,1,0,18,0,1,721,1,fail
+106,124,"124 | Zilla Parishath High School,Room No.2 Charala",7,359,6,212,1,2,1,14,3,2,600,1,fail
+107,125,"125 | Mandal Parishath Primary School,Harijanawada Colony,Charala",7,299,8,138,9,1,1,16,0,2,474,1,fail
+108,126,"126 | Mandal Parishath Primary School,South Dugrasamudram",7,557,6,246,2,0,0,10,0,1,822,1,fail
+109,127,"127 | MANDAL PARISHADH UPPER PRIMARY(URDHU) SCHOOL,DADEPALLI ROOM NO 1,DURGASAMUDRAM",7,381,9,325,1,0,0,31,0,2,749,1,fail
+110,128,"128 | Mandal Parishath Upper Primary School (URDHU),DadePalle",7,307,0,65,0,0,0,9,0,0,381,1,fail
+111,129,"129 | Zilla Parishath High School,A.Kothakota",7,631,3,268,3,1,2,40,2,3,953,1,fail
+112,130,"130 | Zilla Parishath High School,A.Kothakota",7,319,5,252,1,2,0,31,1,2,613,1,fail
+113,131,131 | MANDAL PARISHADH PRIMARY SCHOOL OLD BUILDING KAMMAPALLI,7,140,1,305,3,2,0,3,0,1,455,1,fail
+114,132,132 | Panchayathi Office Thaminayani palle,7,466,1,206,1,1,0,15,3,3,696,1,fail
+115,133,"133 | Mandal Parishadh Upper Primary School, Thaminayanipalle",7,440,11,326,6,5,1,10,4,5,808,1,fail
+116,134,"134 | Zillal Parishadh High School, Kanduru",7,424,9,301,5,1,1,23,0,3,767,1,fail
+117,135,"135 | Zillal Parishadh High School, Kanduru",7,385,9,311,7,0,0,17,1,2,732,1,fail
+118,136,"136 | Zillal Parishadh High School, Kanduru",7,429,9,279,1,1,0,9,1,2,731,1,fail
+119,137,"137 | Zillal Parishadh High School, Kanduru",7,392,20,387,10,4,2,12,1,0,828,1,fail
+120,138,"138 | Mandal Parishadh Upper Primary School, Kothapalle",7,398,10,409,3,1,1,38,1,7,868,1,fail
+121,139,"139 | Mandal Parishadh Primary School, Danduvaripalle",7,516,4,233,2,0,3,44,0,2,804,1,fail
+122,140,140 | Mandal Parishadh Primary School Kamireddivaripalle,7,455,8,232,4,2,2,20,1,1,725,1,fail
+123,141,"141 | Mandal Parishadh Upper Primary School, Nelliamanda",7,537,12,350,0,2,1,26,1,3,932,1,fail
+124,142,"142 | Mandal Parishadh Upper Primary School, Nellimanda",8,365,10,480,3,0,0,15,1,3,877,1,fail
+125,143,"143 | Mandal Parishadh Upper Primary School, Yarranagulavaripalli",8,264,9,481,0,2,0,6,0,0,762,1,fail
+126,144,"144 | Mandal Parishadh Upper Primary School, Irikipenta",8,312,6,397,4,1,1,25,0,4,750,1,fail
+127,145,"145 | Mandai Parishadh Upper Primary School, Irikipenta",8,362,7,308,4,0,1,9,5,3,699,1,fail
+128,146,146 | Zillal Parishadh High School Somala Block-1,8,291,9,204,3,0,0,33,1,4,545,1,fail
+129,147,147 | Zillal ParishadhHigh School Somala Block-2,8,257,4,194,2,0,4,19,0,1,481,1,fail
+130,148,148 | Zillal ParishadhHigh School Somala Block-1,8,457,10,271,2,2,3,43,2,1,791,1,fail
+131,149,"149 | Zillal Parishadh High School Somala, Block-2",8,529,4,299,2,3,1,41,2,1,882,1,fail
+132,150,150 | MANDAL PARISHADH PRIMARY SCHOOL SOMALA,8,252,9,220,7,2,3,58,3,6,560,1,fail
+133,151,"151 | Mandal Parishadh PrimarySchool, Room II, Somala",8,299,8,179,5,0,1,58,2,7,559,1,fail
+134,152,"152 | Zillal Parishadh High School, East wing, Suraiahgaripalle",8,396,5,193,1,0,1,80,2,5,683,1,fail
+135,153,"153 | Zillal ParishadhHigh School, West wing, Suraiahgaripalleide)",8,221,5,123,0,1,1,38,1,0,390,1,fail
+136,154,154 | Mandal Parishadh Primary School Podalakuntapalle,8,671,6,273,3,0,0,8,1,2,964,1,fail
+137,155,"155 | Zilla Parishadh High School, Nanjampeta",8,648,8,232,2,0,2,7,0,1,900,1,fail
+138,156,"156 | Zilla Parishadh High School, Nanjampeta",8,642,9,258,3,2,1,27,5,7,954,1,fail
+139,157,"157 | MANDAL PARISHADH UPPER PRIMARY SCHOOL,KAMMAPALLE",8,482,17,496,5,3,0,17,2,2,1024,1,fail
+140,158,"158 | Mandal Parishadh Upper Primary School, Gattuvaripalle",8,588,11,265,4,0,4,71,2,12,957,1,fail
+141,159,159 | Mandal Parishadh Primary School Rampalle,8,469,7,239,2,0,0,10,2,4,733,1,fail
+142,160,160 | Mandal Parishadh Primary School Patrapalle,9,528,6,150,1,1,0,27,1,1,715,1,fail
+143,161,161 | Mandal Parishadh Primary School Avulapalle,9,498,2,125,1,0,0,3,0,0,629,1,fail
+144,162,162 | Mandal Parishadh Primary School Ramakrishnapuram,9,266,5,173,0,0,0,4,1,1,450,1,fail
+145,163,"163 | Zilal Parishadh High School, Pedda Upparapalle",9,642,16,197,1,0,1,21,1,1,880,1,fail
+146,164,164 | Zilal Parishadh High School Pedda Upparapalle,9,598,11,257,3,1,2,77,3,6,958,1,fail
+147,165,"165 | Mandal Parishadh Primary School, Room No.I, Peddauparapalle",9,390,4,424,4,1,2,15,4,6,850,1,fail
+148,166,"166 | Mandal Parishadh Primary School Room No.II, Peddauparapalle",9,269,3,294,2,1,3,36,0,2,610,1,fail
+149,167,167 | Mandal Parishadh Primary School Peturu,9,433,4,182,2,0,1,16,0,3,641,1,fail
+150,168,168 | Mandal Parishadh Primary School T.M Gollapalle,9,637,8,348,4,1,2,12,0,3,1015,1,fail
+151,169,169 | Mandal Parishadh Primary School Guttameedha palli,9,390,7,207,1,0,1,16,1,2,625,1,fail
+152,170,"170 | Mandal Parishadh Primary School, Vootupalle",9,336,1,219,2,1,1,3,2,3,568,1,fail
+153,171,"171 | Grama panchayath Office, Vootupalle",9,324,5,262,2,0,0,10,4,0,607,1,fail
+154,172,"172 | Mandal Parishadh Primary School, Chinthalavariapalle",9,581,9,249,2,0,4,7,3,8,863,1,fail
+155,173,"173 | Zilla Parishadh High School, Palamanda 10 th class room, Palamanda",9,356,4,201,0,1,0,1,0,0,563,1,fail
+156,174,"174 | Zilla Parishadh High School, 9th class room Palamanda",9,350,4,256,3,0,0,2,3,0,618,1,fail
+157,175,"175 | ""Mandal Parishadh upper Primary School, (Eastern side). Gandlapalle """,9,601,8,282,5,0,2,28,3,6,935,1,fail
+158,176,176 | MANDAL PARISHADH UPPER PRIMARY SCHOOL EAST SIDE GANDLA PALLI,9,529,6,293,0,0,0,2,1,3,834,1,fail
+159,177,"177 | MANDAL PARISHADH PRIMARY SCHOOL ,THATIGUNTA PALEM",9,309,4,306,2,1,1,9,0,2,634,1,fail
+160,178,"178 | Mandal Parishadh Primary SchoolSchool, (Eastern side) Thatiguntapalem",10,237,6,206,1,2,0,3,0,1,456,1,fail
+161,179,"179 | Mandal Parishadh Upper Primary School,, Reddyvaripalle",10,592,2,329,2,1,1,7,0,1,935,1,fail
+162,180,"180 | MANDAL PARISHADH PRIMARY SCHOOL ,AMMAGARI PALLI",10,319,3,153,2,0,0,14,1,2,494,1,fail
+163,181,"181 | M.P.P SCHOOL,EAST SIDE ,AMMAGARI PALLI",10,425,3,238,5,0,0,10,3,3,687,1,fail
+164,182,"182 | MANDAL PARISHADH PRIMARY SCHOOL,GONGIVARI PALLI",10,521,7,166,1,0,0,9,3,0,707,1,fail
+165,183,"183 | Mandal Parishadh Primary School (Northern Side), Gongivaripalle",10,321,6,99,2,0,0,4,1,0,433,1,fail
+166,184,184 | ZILLA PARISHATH HIGH SCHOOL SADUM BLOCK NO 1,10,499,5,304,1,0,1,8,0,1,819,1,fail
+167,185,"185 | Zilla ParishadhHigh School, Sodam Block II",10,486,6,220,0,0,0,19,0,1,732,1,fail
+168,186,"186 | Zilla ParishadhHigh School, North side Sodam Block II",10,356,6,213,0,0,1,9,0,2,587,1,fail
+169,187,"187 | Zilla ParishadhHigh School, North Side Block I, Sodam",10,418,10,218,0,1,2,8,0,0,657,1,fail
+170,188,"188 | Zilla ParishadhHigh School, East side Block III Sodam",10,516,7,208,1,0,0,23,0,2,757,1,fail
+171,189,"189 | Zilla ParishadhHigh School, West side Block III Sodam",10,367,4,169,1,0,0,14,0,2,557,1,fail
+172,190,"190 | MANDAL PARISHATH PRIMARY SCHOOL NEW BUILDING ,GODLAVARI PALLI",10,331,2,71,1,0,1,3,1,2,412,1,fail
+173,191,"191 | Mandal Parishadh Primary SchoolSchool, Yerrathivaripalle",10,897,0,3,0,1,0,0,0,0,901,1,fail
+174,192,"192 | Mandal Parishadh Primary SchoolSchool, Western side) Booragamanda",10,531,5,357,6,0,0,17,1,4,921,1,fail
+175,193,"193 | Mandal Parishadh Primary SchoolSchool, (Eastern side) Booragamanda",10,208,6,80,1,1,1,23,2,4,326,1,fail
+176,194,"194 | Mandal Parishadh Primary SchoolSchool, Booragamanda",10,446,12,262,1,0,1,15,0,3,740,1,fail
+177,195,"195 | Mandal Parishadh upper Primary School,, Cheekalachenu",10,234,5,300,7,0,0,13,0,3,562,1,fail
+178,196,"196 | Mandal Parishadh upper Primary School,, 6th Class Room, Nadigadda",11,482,18,245,1,2,2,13,3,3,769,1,fail
+179,197,"197 | Mandal Parishadh upper Primary School,, 7th Class Room, Nadigadda",11,208,2,110,0,1,1,10,0,0,332,1,fail
+180,198,"198 | ""Mandal Parishadh Upper Primary School,, West side Thimmanayani palle""",11,573,15,216,3,0,2,29,2,11,851,1,fail
+181,199,"199 | ""Mandal Parishadh Upper Primary School,, East side Thimmanayanipalle""",11,431,8,158,0,0,1,11,0,1,610,1,fail
+182,200,200 | Mandal Parishadh Primary School (New Building) (Westrn Side) Cherukuvaripalli,11,500,5,207,5,1,1,10,1,1,731,1,fail
+183,201,"201 | MANDAL PARISHADH PRIMARY SCHOOL WEST SIDE ,CHERUKUVARI PALLI",11,407,7,152,0,0,0,6,0,2,574,1,fail
+184,202,"202 | Mandal Parishath Upper Primary School,JOGIVAARI PALLI",11,545,2,176,0,0,0,7,0,1,731,1,fail
+185,203,"203 | Mandal Parishath Upper Primary School, (EAST SIDE )JOGIVAARI PALLI",11,251,5,128,1,1,1,12,2,3,404,1,fail
+186,204,"204 | MANDAL PARISHADH PRIMARY SCHOOL,CHALLAMPALLI",11,344,4,247,1,1,1,8,0,0,606,1,fail
+187,205,"205 | ZILLA PARISHADH HIGH School,(WESTERN SIDE) GANUGACHINTA",11,377,5,172,3,0,0,4,1,0,562,1,fail
+188,206,"206 | Zilla Parishadh High School, (Eastern Side ) Ganugachinta",11,308,1,198,0,0,0,7,2,0,516,1,fail
+189,207,"207 | Mandal Parishadh Primary School, vankamaddi varipalli",11,236,14,216,1,1,10,10,0,2,490,1,fail
+190,208,"208 | Mandal Parishadh Primary School, Gundluru varipalli",11,386,3,113,0,0,0,1,0,1,504,1,fail
+191,209,"209 | Mandal Parishadh Primary School, chichilivaripalli",11,380,5,124,0,0,2,11,3,1,526,1,fail
+192,210,"210 | Mandal Parishadh Primary School, Nadimpalli",11,150,5,423,6,0,7,1,0,1,593,1,fail
+193,211,"211 | Mandal Parishadh Primary School, Ravillavaripalli",11,179,1,222,5,0,35,2,0,0,444,1,fail
+194,212,"212 | Mandal Parishadh Primary School, Pedda Mallela Kaspa",11,424,11,290,0,0,1,6,3,0,735,1,fail
+195,213,"213 | Mandal Parishadh Primary School, Jandavaripalli",11,386,6,114,4,0,0,2,3,0,515,1,fail
+196,214,"214 | MANDAL PARISHADH PRIMARY SCHOOL,(WESTERN SIDE ) VANKIREDDYGARI PALLI",12,402,8,156,0,0,0,35,3,2,606,1,fail
+197,215,"215 | Mandal Parishadh Primary School ,Sadaran Side ,Vanki reddy garipalli",12,350,10,117,1,0,0,9,1,3,491,1,fail
+198,216,"216 | Mandal Parishadh Primary School ,East Side ,Motumallelapallii",12,480,3,147,0,0,0,9,0,0,639,1,fail
+199,217,"217 | Mandal Parishadh Primary School ,Sadaran Side ,Motumallelapalli",12,337,3,125,0,0,0,4,1,0,470,1,fail
+200,218,"218 | MANDAL PARISHADH PRIMARY SCHOOL,BODIPATIVARI PALLI",12,366,10,408,1,0,0,4,1,1,791,1,fail
+201,219,"219 | Mandal Parishadh Primary School ,East side ,Rompicherla",12,384,1,224,2,1,0,10,0,3,625,1,fail
+202,220,"220 | Mandal Parishadh Primary School ,North side, Rompicherla",12,255,2,118,1,0,0,13,0,1,390,1,fail
+203,221,"221 | Mandal Parishadh Primary School ,Rompicherla",12,335,5,166,0,1,1,7,0,3,518,1,fail
+204,222,"222 | MPP SCHOOL(South Room), Rompicherla",12,263,6,215,1,0,0,12,0,1,498,1,fail
+205,223,"223 | ZILLA PARISHADH HIGH SCHOOL (BOYS ) EAST SIDE ,ROMPICHRLA",12,291,19,174,1,0,1,3,0,0,489,1,fail
+206,224,"224 | Zilla Parishadh Boys High School, Weast , Rompicherla",12,412,15,214,0,0,0,5,0,0,646,1,fail
+207,225,"225 | Zilla Parishadh Boys High School, Rompicherla",12,326,10,224,0,2,0,6,0,0,568,1,fail
+208,226,"226 | Zilla Parishadh Boys High School, Rompicherla",12,376,13,202,0,0,1,4,1,0,597,1,fail
+209,227,"227 | Mandal Parishadh New Building , Chencha reddi garipalli",12,599,5,366,6,0,1,7,1,1,986,1,fail
+210,228,"228 | Mandal Parishath Upper Primary School,BANDAKINDHA PALLI",12,642,11,260,2,0,0,7,0,0,922,1,fail
+211,229,"229 | Mandal Parishadh Primary School,Sreenadha puram",12,516,4,392,3,0,0,12,0,0,927,1,fail
+212,230,"230 | MANDAL PARISHADH PRIMARY SCHOOL,BOMMAIAH GARI PALLI CROSS ROAD",12,354,5,408,3,0,0,18,2,2,792,1,fail
+213,231,"231 | Mandal Parishadh Primary School,Bommayyagaripalli",12,401,5,307,3,0,2,9,1,4,732,1,fail
+214,252,252 | 498,13,556,391,369,414,323,456,511,321,673,278,0,fail
+215,11,11 | 11,13,12,7,6,4,7,2,11,10,5,4,0,fail
+216,179,179 | 199,13,245,177,184,144,186,105,291,212,117,224,0,fail
+217,0,0 | 0,13,0,0,1,0,3,0,0,0,0,4,1,fail
+218,1,1 | 1,13,0,1,1,1,2,0,4,1,1,2,0,fail
+219,0,0 | 0,13,0,0,1,1,0,0,4,1,1,2,0,fail
+220,18,18 | 0,13,6,10,24,24,22,5,21,24,21,22,0,fail
+221,0,0 | 1,13,0,1,2,3,0,1,2,4,5,2,0,fail
+222,2,2 | 1,13,3,1,3,4,5,1,4,2,2,1,0,fail
+223,458,458 | 731,13,838,583,573,526,573,551,853,573,802,707,0,fail
+224,,,14,598,3,209,1,0,2,9,2,2,826,1,fail
+225,,,14,346,2,380,4,0,1,11,2,3,749,1,fail
+226,,,14,377,2,210,3,1,0,12,1,2,608,1,fail
+227,,,14,329,10,437,3,0,0,26,1,0,806,1,fail
+228,,,14,376,5,221,0,1,0,9,1,2,615,1,fail
+229,,,14,691,6,179,1,2,4,25,0,3,911,1,fail
+230,,,14,501,12,216,5,2,4,23,0,0,763,1,fail
+231,,,14,253,5,128,2,0,0,8,0,1,397,1,fail
+232,,,14,491,11,145,3,0,3,19,0,3,675,1,fail
+233,,,14,498,5,221,1,1,4,37,2,1,770,1,fail
+234,,,14,457,4,179,0,0,0,31,1,3,675,1,fail
+235,,,14,503,5,105,3,0,0,8,1,2,627,1,fail
+236,,,14,262,0,119,0,0,0,6,0,0,387,1,fail
+237,,,14,126,5,250,1,0,0,9,0,0,391,1,fail
+238,,,14,314,5,303,4,0,0,14,0,4,644,1,fail
+239,,,14,392,10,187,5,3,5,40,4,4,650,1,fail
+240,,,14,426,7,189,0,0,0,19,0,1,642,1,fail
+241,,,14,335,0,111,0,1,0,12,1,1,461,1,fail

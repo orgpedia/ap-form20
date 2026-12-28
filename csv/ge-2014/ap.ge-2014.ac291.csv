@@ -1,0 +1,184 @@
+row,station,station_as_printed,page,JITHENDRA KUMAR.DHANDU (BSP),NARAMALLI SIVAPRASAD (TDP),DR.B.RAJAGOPAL (INC),UDAYA C.S (PPOI),P. PUSHPA RAJ (JaSPa),G.SAMANYAKIRAN (YSRCP),S. ANJAPPA (IND),valid_votes,adds_up,check
+1,1,"1 | 1-Mangasamudram School, Mangasamudram (Housing Colony, Room No.1)",1,7,431,11,2,12,627,7,1097,1,fail
+2,2,"2 | 2-Obanapalli, PRIMARY AGI, WING",1,5,386,2,2,8,414,2,819,1,fail
+3,3,"3 | 3-Obanapalli, PRIMARY AGI, CO-OP SO LT OBANPALLI, North Wing",1,9,274,8,1,5,414,6,717,1,fail
+4,4,"4 | 4-Parampalli, Mandal Printed Primary School, Parampalli",1,13,308,5,2,4,265,0,597,1,fail
+5,9,"9 | 9-Murakambattu Agraharam, Z P H S , AGRAHARAM, South wing",2,15,410,6,2,9,525,6,973,1,fail
+6,10,"10 | 10-Doddipalli, ZPH SCHOOL, DODDIPALLI, West wing",2,10,644,2,2,1,265,0,924,1,fail
+7,11,"11 | 11-Doddipalli, ZPH SCHOOL, DODDIPALLI, East wing",2,6,496,3,0,3,220,0,728,1,fail
+8,12,"12 | 12-T.Chavatapalli Ho Thimmasamudram, Municipal Corporation CRC Building, T.Chavatapalli",2,2,599,6,3,6,564,1,1181,1,fail
+9,13,"13 | 13-D.Venganapalli Ho Thimmasamudram, MPP School, D.Venganapalli, North wing",2,9,542,13,1,2,359,6,932,1,fail
+10,14,"14 | 14-D.Venganapalli Ho Thimmasamudram, M P P SCHOOL,D.VENGANAPALLI, South wing",2,3,497,3,4,5,307,3,822,1,fail
+11,15,"15 | 15-Kattamanchi Ward No.1, Municipal Corporation Primary School, Kattamanchi, North wing",2,6,202,5,1,1,445,1,661,1,fail
+12,16,"16 | 15(A)-Kattamanchi Ward No.1, Municipal CorporationHigh School, Kattamanchi,Room No.2",2,2,318,2,1,3,321,0,647,1,fail
+13,17,"17 | 16-Chittoor Municipality Ward No.1, Municipal Corporation High School, Kattamanchi, South Wing",2,5,243,5,6,5,288,2,554,1,fail
+14,18,"18 | 17-Chennayakampalli Ho Kattamanchi, MPUP School, New Building, C.K.Palli",2,7,287,7,2,5,453,1,762,1,fail
+15,,,3,10,353,8,3,3,219,1,597,1,fail
+16,,,3,6,357,3,0,2,214,0,582,1,fail
+17,,,3,5,561,6,3,6,414,2,997,1,fail
+18,,,3,7,315,5,0,2,196,0,525,1,fail
+19,,,3,4,569,8,1,6,418,1,1007,1,fail
+20,,,3,2,494,10,5,7,405,2,925,1,fail
+21,,,3,0,147,3,1,3,75,1,230,1,fail
+22,,,3,2,549,7,5,6,456,3,1028,1,fail
+23,,,4,10,503,5,6,3,423,5,955,1,fail
+24,,,4,6,425,2,1,7,278,2,721,1,fail
+25,,,4,7,733,5,3,4,220,3,975,1,fail
+26,,,4,2,621,11,2,1,382,3,1022,1,fail
+27,,,4,1,332,5,1,4,213,5,561,1,fail
+28,,,4,3,601,9,5,9,279,3,909,1,fail
+29,,,5,1,428,2,3,6,202,4,646,1,fail
+30,,,5,7,938,12,5,6,247,0,1215,1,fail
+31,,,5,2,340,9,1,12,224,2,590,1,fail
+32,,,5,3,449,7,3,9,402,6,879,1,fail
+33,,,5,13,270,3,1,2,206,3,498,1,fail
+34,,,5,5,393,6,2,7,497,4,914,1,fail
+35,,,5,5,531,8,4,3,246,1,798,1,fail
+36,,,6,0,243,3,1,2,172,2,423,1,fail
+37,,,6,3,324,3,2,7,126,2,467,1,fail
+38,,,6,9,351,3,0,3,371,1,738,1,fail
+39,,,6,5,475,6,2,2,525,0,1015,1,fail
+40,,,6,5,301,1,4,4,291,1,607,1,fail
+41,,,6,5,470,10,7,7,461,6,966,1,fail
+42,,,6,2,377,5,2,4,175,1,566,1,fail
+43,,,6,7,459,3,1,3,143,0,616,1,fail
+44,4,4 | 601,7,8,5,2,180,1,801,10,811,0,fail
+45,9,9 | 452,7,11,1,6,462,5,946,11,957,0,fail
+46,2,2 | 356,7,3,4,10,338,1,714,4,718,0,fail
+47,4,4 | 285,7,6,1,3,273,5,577,8,585,0,fail
+48,8,8 | 391,7,7,2,6,215,4,633,2,635,0,fail
+49,5,5 | 262,7,6,2,2,174,1,452,5,457,0,fail
+50,2,2 | 344,8,6,7,3,335,5,702,0,4,0,fail
+51,3,3 | 633,8,2,0,11,223,6,878,0,8,0,fail
+52,4,4 | 233,8,0,1,1,187,0,426,0,3,0,fail
+53,0,0 | 367,8,4,0,3,143,0,517,0,8,0,fail
+54,1,1 | 242,8,3,0,5,221,9,481,0,3,0,fail
+55,4,4 | 260,8,7,2,9,317,2,601,0,4,0,fail
+56,7,7 | 543,8,9,3,6,327,1,896,0,10,0,fail
+57,5,5 | 471,8,2,0,7,242,3,730,0,2,0,fail
+58,,,9,0,212,4,1,3,238,1,459,1,fail
+59,,,9,2,497,8,0,14,355,1,877,1,fail
+60,,,9,2,393,8,1,13,353,1,771,1,fail
+61,,,9,0,173,2,0,2,189,1,367,1,fail
+62,,,9,3,142,7,2,6,201,0,361,1,fail
+63,,,9,4,327,5,1,3,131,0,471,1,fail
+64,,,9,3,553,6,2,5,207,3,779,1,fail
+65,,,9,4,574,10,0,3,216,1,808,1,fail
+66,70,"70 | WARD NO SEVENTEEN, B2 HIGH SCHOOL Room No.12",10,5,381,7,0,4,241,2,640,1,fail
+67,71,"71 | 69-Ganganapalle, Mpp SCHOOL, GANGANPALLI",10,9,764,3,6,333,8,1126,3,0,fail
+68,72,"72 | 70-GANGANPALLI, Mpp SCHOOL, GANGANPALLI",10,3,489,8,4,1,325,2,832,1,fail
+69,73,"73 | MEDIUM SCHOOL Staff Room, Room No.1, South Wing, Ganganapalle 72-CHERLOPALLI HO Cheriopalle, West wing",10,2,399,3,2,10,323,9,748,1,fail
+70,74,"74 | 73-CHERLOPALLI HO THENBANDA, MUP School, Cheriopalle, East wing",10,4,207,5,1,4,416,4,641,1,fail
+71,75,"75 | 75-THENBANDA, MUP School, 74-ENUGUNTA PALLI HO Parshed Primary School, ENUGUNTRAPALLI",10,3,427,0,1,4,196,0,631,1,fail
+72,76,"76 | 76-THENBANDA, Mandal Parshed Primary School, THENBANDA, MUP School, THENBANDA North Wing",10,4,317,1,1,2,286,1,612,1,fail
+73,77,"77 | 77-SCHOOL,THENBANDA, MUP School,THENBANDA New Building, North West Room",10,7,624,7,2,0,180,2,822,1,fail
+74,78,"78 | 78-SCHOOL,THENBANDA New Building, North West Room",10,1,391,6,2,2,339,2,743,1,fail
+75,79,"79 | 77-P.KOTHURU HO THENBANDA, Mandal Parshad Primary School, P.KOTHURU, New Building",10,3,183,2,1,3,247,0,439,1,fail
+76,3,3 | 242,11,1,0,1,254,1,502,0,2,0,fail
+77,4,4 | 415,11,6,1,3,302,5,736,0,5,0,fail
+78,2,2 | 562,11,12,1,8,523,4,1112,0,12,0,fail
+79,5,5 | 478,11,11,1,4,401,1,901,0,7,0,fail
+80,2,2 | 248,11,3,1,4,190,0,448,0,1,0,fail
+81,1,1 | 532,11,6,3,9,198,1,750,0,1,0,fail
+82,3,3 | 530,11,7,0,9,450,3,1002,0,9,0,fail
+83,6,6 | 374,12,4,2,11,339,2,738,0,4,0,fail
+84,2,2 | 353,12,11,0,10,363,2,741,0,5,0,fail
+85,5,5 | 304,12,2,1,2,304,1,619,0,3,0,fail
+86,1,1 | 423,12,2,1,3,266,1,697,0,4,0,fail
+87,6,6 | 422,12,8,1,1,349,1,788,0,2,0,fail
+88,7,7 | 533,12,4,1,14,383,2,944,0,2,0,fail
+89,1,1 | 328,12,10,4,8,581,2,934,0,6,0,fail
+90,,,13,7,404,9,3,2,307,4,736,1,fail
+91,,,13,11,407,2,2,8,121,2,553,1,fail
+92,,,13,3,358,0,4,4,375,1,745,1,fail
+93,,,13,0,363,2,4,8,464,3,844,1,fail
+94,,,13,10,408,11,3,3,331,5,771,1,fail
+95,,,13,1,362,6,4,2,183,1,559,1,fail
+96,,,13,5,469,6,1,3,588,3,1075,1,fail
+97,,,13,1,249,2,1,2,94,1,350,1,fail
+98,,,13,3,527,3,2,1,353,1,890,1,fail
+99,4,4 | 467,14,7,4,3,357,2,844,0,3,0,fail
+100,4,4 | 305,14,3,2,3,256,1,574,0,3,0,fail
+101,3,3 | 224,14,3,2,6,242,2,482,0,3,0,fail
+102,7,7 | 424,14,12,7,5,539,10,1004,0,9,0,fail
+103,1,1 | 259,14,3,1,9,275,3,551,0,3,0,fail
+104,4,4 | 380,14,3,2,2,299,2,692,0,6,0,fail
+105,13,13 | 354,14,8,2,9,261,2,649,0,2,0,fail
+106,4,4 | 365,15,7,2,7,480,1,866,3,869,0,fail
+107,1,1 | 226,15,4,0,0,116,1,348,6,354,0,fail
+108,1,1 | 374,15,4,3,6,275,1,664,7,671,0,fail
+109,1,1 | 331,15,2,2,5,296,1,638,4,642,0,fail
+110,5,5 | 411,15,12,3,14,238,1,684,11,695,0,fail
+111,0,0 | 432,15,10,6,11,308,2,769,11,780,0,fail
+112,116,"116 | 114-CHITTOOR MUNICIPAL WARD NO THREE, Municipal Corporation PrimarySchool, New Building, Greempet, West Wing",16,4,407,4,4,348,1,772,10,0,fail
+113,117,"117 | 115-JANAKRAPALL HO CHITTOOR, MJPU SCHOOL, JANAKRAPALL, North Wing",16,7,302,7,3,330,1,656,1,0,fail
+114,118,"118 | 116-JANAKRAPALL HO CHITTOOR, MJPU SCHOOL, JANAKRAPALL, South Wing",16,7,393,6,2,418,3,832,1,0,fail
+115,119,"119 | 117-JANAKRAPALL HO CHITTOOR, MJPU SCHOOL, JANAKRAPALL, North wing Tamil",16,6,437,5,2,178,1,635,1,0,fail
+116,125,"125 | Municipal Corporation Primary School, Dunganagar Colony, Greenpet",17,5,643,13,2,8,364,1,1036,1,fail
+117,126,"126 | WARD NO FOUR, Municipal Corporation Primary School, Vidyuthanagar, Greenpet",17,13,499,9,2,12,495,4,1034,1,fail
+118,127,"127 | MUNSIPALIITY WARD NO.4, SUB REGISTRARS OFFICE, GREAMS PET, Staff Room",17,6,339,7,4,7,358,0,721,1,fail
+119,128,"128 | FOUR, SUB REGISTRARS OFFICE, GREAMS PET, Staff Room",17,1,384,7,3,3,301,3,702,1,fail
+120,129,"129 | Mandal Parishad Primary SCHOOL, DIGUVAMASPALI, SCHOOL, DIGUVAMASPALI",17,3,529,3,1,0,203,0,739,1,fail
+121,130,"130 | Parshed Primary School, PACHANA PALLI",17,3,418,6,4,2,460,5,898,1,fail
+122,131,"131 | 129-KURCHIVEDU, Gram Panchayat Office, Kurichvedu",17,4,651,7,5,6,405,1,1079,1,fail
+123,132,"132 | Mandek Parishad Primary SCHOOL, NEW BUILDING, JAMBUGOI,PALI",17,6,290,4,0,3,361,2,666,1,fail
+124,133,"133 | 131-BANDAPALLI, MPP SCHOOL, 194 BANDAPALLI",17,2,258,3,1,1,202,2,469,1,fail
+125,134,"134 | SCHOO, 133-REDBYUNTA HO Reddigurba Ho Greenmaster",18,5,304,6,2,4,467,3,791,1,fail
+126,135,"135 | GREMSPET, MPUP School, 134-PRASANTH NAGARHO",18,12,649,5,3,4,358,0,1031,1,fail
+127,136,"136 | GIRIM PETA, Mandal Parishad Nager",18,4,478,6,2,3,317,0,810,1,fail
+128,137,"137 | PRIMAY SCHOOL, Paranth Nagar, New Building, North wing",18,5,536,2,0,3,213,1,760,1,fail
+129,138,"138 | Mandal Parishad Upper Primary School, NEW BUILDING, L.B. PURAM",18,4,427,5,3,4,433,2,878,1,fail
+130,139,"139 | High School, Siddanpalli, 10th Class Room,",18,4,367,7,1,3,157,1,540,1,fail
+131,140,"140 | Parished Primary School, GUWAKALLU",18,6,350,8,2,2,352,2,722,1,fail
+132,141,"141 | Mandal Parishad Primary SCHOOL, PERUMALA KANDIGA, 140-",18,4,275,4,0,1,188,0,472,1,fail
+133,142,"142 | 1. Manek Parishad Primary SCHOOL, ALLAVENKATAHGARPIALL ARIPALLI",18,1,277,4,1,1,191,1,476,1,fail
+134,143,"143 | 141-THALAMBEDU, Z.P. High School, Thaliambedu, Kti Class Room.",18,9,477,1,0,3,492,2,984,1,fail
+135,144,"144 | School, Thalambedu 10th Class Room",19,3,233,2,2,292,0,534,1,0,fail
+136,145,"145 | 143-NARIGAPALLI, Mpp SCHOOL, NARIGAPALLI",19,10,430,3,0,6,405,5,859,1,fail
+137,146,"146 | 144-ANUPPALLI, Mpp SCHOOL, ANUPPALLI, West Wining",19,2,465,2,1,1,279,1,751,1,fail
+138,147,"147 | 145-ANUPPALLI, Mpp 145-ANUPPALLI, East Wining",19,7,573,6,2,2,477,1,1068,1,fail
+139,148,"148 | School, Maptakshi, North Wining, 9th Class Room.",19,17,516,3,2,2,166,1,707,1,fail
+140,149,"149 | School, Maptakshi, South Wining, 6th Class Room.",19,6,234,3,3,3,565,2,816,1,fail
+141,150,"150 | 148-SESHACHALAPURAM, Mpp School",19,0,86,1,1,2,313,1,404,1,fail
+142,151,"151 | 149-THUMNIDA, ZP HIGH SCHOOL, THUMNIDA",19,13,526,6,1,3,211,2,762,1,fail
+143,152,"152 | 150-THUMNIDA, ZP, High School, Thumnida, 10th Class Room",19,5,504,4,2,2,206,0,723,1,fail
+144,153,"153 | 151-THUMNIDA, ZP High SCHOOL, THUMNIDA",19,21,520,14,2,10,460,7,1034,1,fail
+145,154,"154 | 152-NAVANICHERUVV, Mandal Presired Primary SCHOOL, WAVANI CHERUVU",19,7,576,3,3,1,160,1,751,1,fail
+146,155,"155 | Mandal Presired Primary SCHOOL, NEW BUILDING, NAVANICHERUVV",19,16,539,10,5,4,177,1,752,1,fail
+147,156,"156 | 154-Ramabhadrapuram, Mpps, Ramabhadrapuram",19,2,333,3,3,1,166,1,509,1,fail
+148,157,"157 | 155-190.Ramapuram, , MPPS, 190.Ramapuram",20,13,606,7,4,4,515,3,1152,1,fail
+149,158,"158 | 156-Papisettipalli Ho Mogarallapalli, MPUPS, Teacherss Centre, Papisettypalle",20,9,448,3,3,2,314,2,781,1,fail
+150,159,"159 | 157-Papisettipalle, MPUPS, Papisettipalle",20,6,429,8,1,2,280,1,727,1,fail
+151,160,"160 | 158- Cheelapalle, MPUPS School, New Building, Cheelapalle",20,6,406,3,2,2,222,2,643,1,fail
+152,161,"161 | 159- Rasanapalle, MPP School,Telugu (Closed school building) Rasanapalle",20,4,469,2,0,0,204,2,681,1,fail
+153,162,"162 | 160-Sreerangampalle, ZPHS, Sreerangampalle",20,5,477,3,2,2,275,2,766,1,fail
+154,163,"163 | 161-MPPS,189 Kothapalle(East wing), MPPS,189 Kothapalle(South central wing)",20,14,245,6,2,3,267,1,538,1,fail
+155,164,"164 | 162-189 Kothapalle, MPPS, (North wing) 189 Kothapalle",20,3,348,5,1,1,255,2,615,1,fail
+156,165,"165 | 162A-189 Kothapalle, MPPS, (South - West Corner Room) 189 Kothapalle",20,4,119,9,2,2,418,4,558,1,fail
+157,166,"166 | 163- Kattakindapalle, MPPS, Kattakindapalle",20,4,421,7,3,3,505,3,946,1,fail
+158,167,"167 | 164- Kothakota, MPP School, Kothakota HW",20,3,134,7,2,1,236,2,385,1,fail
+159,168,"168 | 165-Naragallu, MPPS, Naragallu",20,6,349,4,1,6,369,2,737,1,fail
+160,169,"169 | 166- 196 Thimmepalle , ZPH School, New builidng, Kammathimmaiah palle",20,4,499,4,1,0,135,1,644,1,fail
+161,173,"173 | 170- 13 Gallaipal, Mpps, 13 Gallaipal",21,3,296,3,1,1,88,1,393,1,fail
+162,174,"174 | School, East Wing, 197 Ramapuram",21,4,550,10,6,1,372,0,943,1,fail
+163,175,"175 | School East wing, 197 Ramapuram",21,12,274,14,4,2,490,4,800,1,fail
+164,176,"176 | Vasanthapuram, MppSchool, @ Vasanthapuram",21,4,236,3,1,1,263,1,509,1,fail
+165,177,"177 | Eastwing Room, Vasanthapuram, Mpps",21,3,329,3,4,2,295,4,640,1,fail
+166,178,"178 | 174- Pasumda, Mpps, Pasumda",21,2,290,3,4,2,149,1,451,1,fail
+167,179,"179 | 175- Gudiapal, Mpps East Wing, Gudiapal",21,3,319,0,1,2,239,2,566,1,fail
+168,180,180 | South WingRoom Gudiapal,21,4,460,6,2,2,136,0,610,1,fail
+169,181,"181 | 176-Pillairkuppam, Mpps, Northwing, Pillairkuppam",21,4,198,5,4,6,614,0,831,1,fail
+170,182,"182 | 177-Pillairkuppam, Mpps, Southwing, Pillairkuppam",21,13,376,7,5,3,440,4,848,1,fail
+171,183,"183 | 178-C.Bandapalle, Mpps, East Wing, C.Bandapalle",21,4,345,5,0,0,321,1,676,1,fail
+172,170,"170 | 2P High School, 9th class Adilkeshmanabapuram",21,2,406,0,0,0,20,1,429,1,fail
+173,171,"171 | 168-Chruvundara Kandiga, MPPs,",21,5,130,2,0,3,131,1,272,1,fail
+174,172,"172 | 169-Kaluganikandiga, MPPs, Kaluganikandiga",21,9,274,1,1,1,378,2,666,1,fail
+175,187,"187 | 182-Bommasamudram, MPPS, New Building, Bommasamudram",22,5,352,11,3,2,604,4,981,1,fail
+176,188,"188 | 183-Nangamangalam, MPPS,New Buildings, Nangamangalam",22,4,233,6,0,3,551,3,800,1,fail
+177,189,"189 | 184-Gatralamitta, MPP School, Gattrallamitta Ho Nangamangalam",22,14,259,8,3,7,445,6,742,1,fail
+178,190,"190 | 185- Mandikrishnapuram, MPP School, Telugu, OldBuilding Mandikrishnapuram",22,7,221,10,0,3,397,4,642,1,fail
+179,191,"191 | 186-Gollamadugu, MPPS,Gollamadugu",22,1,214,5,3,3,198,2,426,1,fail
+180,192,"192 | 187-Chittapara, MPPS,North Wing, Chittapara",22,8,381,6,4,3,339,1,742,1,fail
+181,193,"193 | 188-Chittapara, MPPS,South Wing, Chittapara",22,6,304,1,2,0,305,1,619,1,fail
+182,194,"194 | 189-Panatoor, MPUPS,north wing, Panatoor",22,3,191,9,1,5,611,1,821,1,fail
+183,195,"195 | 190-Panatoor, MPUPS,south wing, Panatoor",22,14,361,5,3,9,638,5,1035,1,fail

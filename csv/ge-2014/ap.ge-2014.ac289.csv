@@ -1,0 +1,177 @@
+row,station,station_as_printed,page,JITHENDRA KUMAR.DHANDU (BSP),G.SAMANYAKIRAN (YSRCP),DR.B.RAJAGOPAL (INC),UDAYA C.S (PPOI),S. ANJAPPA (IND),NARAMALLI SIVAPRASAD (TDP),P. PUSHPA RAJ (JaSPa),valid_votes,adds_up,check
+1,1,1 | P.S.No. 1 | Kayam,1,27,337,20,6,3,601,3,997,1,fail
+2,2,2 | P.S.No.2 | Pudi,1,2,143,2,0,0,412,1,560,1,fail
+3,3,3 | P.S.No. 3 | Kadirimangalam,1,6,361,8,1,2,224,1,603,1,fail
+4,4,4 | P.S.No. 4 | Kalluru,1,4,238,6,0,1,210,0,459,1,fail
+5,5,5 | P.S.No. 5 | T.C Agraharam,1,11,409,5,0,3,450,0,878,1,fail
+6,6,6 | P.S.No. 6 | Thatneri,1,1,168,10,0,2,224,1,406,1,fail
+7,7,7 | P.S.No. 7 | Padiredu,1,13,771,6,1,3,383,2,1179,1,fail
+8,8,8 | P.S.No. 8 | nasamudram Yandi In,1,11,387,7,4,4,433,4,850,1,fail
+9,9,9 | P.S.No. 9 | Vadamalapet,1,15,468,11,3,9,348,1,855,1,fail
+10,10,10 | P.S.No. 10 | Vadamalapet,1,9,296,3,0,1,368,3,680,1,fail
+11,11,11 | P.S.No. 11 | Vadamalapet,1,43,470,23,5,8,504,6,1059,1,fail
+12,12,12 | P.S.No. 12 | OBR Kandriga,1,13,416,6,2,1,492,2,932,1,fail
+13,13,13 | P.S.No. 13 | Vemapuram,1,3,221,6,1,1,234,3,469,1,fail
+14,14,14 | P.S.No. 14 | Tirumandyam,1,3,287,14,1,3,447,3,758,1,fail
+15,15,15 | P.S.No.15 | Pathi Puttur,1,8,500,29,3,7,529,8,1084,1,fail
+16,16,16 | P.S.No.16 | Ayyannagari palli,1,4,23,4,0,1,213,1,246,1,fail
+17,17,17 | P.S.No.17 | Appalayagunta,1,10,441,17,3,4,373,2,850,1,fail
+18,18,18 | P.S.No.18 | Enamalapalem,1,13,250,7,1,6,426,3,706,1,fail
+19,19,19 | P.S.No.19 | S V Puram,1,23,615,13,3,6,537,4,1201,1,fail
+20,20,20 | P.S.No.20 | M.Puram @ Abbikandri,1,7,234,3,0,1,291,3,539,1,fail
+21,21,21 | P.S.No.21 | kandriga @ Narayanar,1,10,205,4,2,2,315,0,538,1,fail
+22,22,22 | P.S.No.22 | Seetharampauram,1,11,575,7,1,2,374,4,974,1,fail
+23,23,23 | P.S.No.23 | uruvenkata reddy kar,1,6,100,4,2,0,359,1,472,1,fail
+24,24,24 | P.S.No.24 | Bangareddy kandriga,1,9,202,1,2,3,473,5,695,1,fail
+25,25,25 | P.S.No.25 | SBR Puram,1,6,277,1,3,2,168,0,457,1,fail
+26,26,26 | P.S.No.25A | SBR Puram,1,7,369,6,4,3,203,0,592,1,fail
+27,27,27 | P.S.No.26 | SBR Puram HW,1,4,186,6,0,4,686,7,893,1,fail
+28,28,28 | P.S.No.27 | Sirugurajupalem,1,10,271,4,0,2,257,0,544,1,fail
+29,29,29 | P.S.No.28 | Taduku,1,10,363,7,0,4,561,5,950,1,fail
+30,30,30 | P.S.No.29 | Venugopalapuram,1,13,430,11,2,4,629,5,1094,1,fail
+31,31,31 | P.S.No.30 | Chandrappanaidu kandriga,1,9,361,7,2,2,249,1,631,1,fail
+32,32,32 | P.S.No.31 | Gollapalli,1,5,437,6,4,1,349,1,803,1,fail
+33,33,33 | P.S.No.32 | K M Agraharam,1,18,486,4,3,8,451,2,972,1,fail
+34,34,34 | P.S.No.33 | K M Agraharam,1,15,368,6,3,4,423,1,820,1,fail
+35,35,35 | P.S.No.34 | Eswarapu:am,1,15,288,13,2,1,356,3,678,1,fail
+36,36,36 | P.S.No.35 | Eswarapuram,1,11,572,10,2,2,178,1,776,1,fail
+37,37,37 | P.S.No.36 | Puttur,1,6,453,5,2,2,344,0,812,1,fail
+38,38,38 | P.S.No.37 | Puttur,1,33,444,10,1,5,321,1,815,1,fail
+39,39,39 | P.S.No.38 | Paidipalli,1,9,183,8,4,2,337,1,544,1,fail
+40,40,40 | P.S.No.39 | Thorur,1,29,439,4,1,5,414,2,894,1,fail
+41,41,41 | P.S.No.40 | Gopalakrishna puram,2,7,324,7,0,2,239,2,581,1,fail
+42,42,42 | P.S.No.41 | Gattu,2,14,447,12,10,5,290,5,783,1,fail
+43,43,43 | P.S.No.42 | Nesanur,2,3,127,3,2,4,331,2,472,1,fail
+44,44,44 | P.S.No.43 | Choutur,2,3,226,13,2,3,339,1,587,1,fail
+45,45,45 | P.S.No.44 | Pillaripattu,2,12,552,8,2,6,495,7,1082,1,fail
+46,46,46 | P.S.No.45 | Puttur,2,3,250,5,3,3,320,3,587,1,fail
+47,47,47 | P.S.No.46 | Puttur,2,21,426,7,1,4,489,3,951,1,fail
+48,48,48 | P.S.No.47 | Puttur,2,5,246,7,0,1,262,1,522,1,fail
+49,49,49 | P.S.No.48 | Puttur,2,4,390,3,1,2,475,4,879,1,fail
+50,50,50 | P.S.No.49 | Puttur,2,12,416,6,2,3,364,0,803,1,fail
+51,51,51 | P.S.No.50 | Puttur,2,7,373,8,0,1,458,2,849,1,fail
+52,52,52 | P.S.No.51 | Puttur,2,6,381,11,0,0,222,1,621,1,fail
+53,53,53 | P.S.No.52 | Puttur,2,4,268,9,1,4,301,0,587,1,fail
+54,54,54 | P.S.No.53 | Puttur,2,5,533,11,4,5,298,0,856,1,fail
+55,55,55 | P.S.No.54 | Puttur,2,10,459,11,2,6,436,0,924,1,fail
+56,56,56 | P.S.No.55 | Puttur,2,7,224,5,2,2,143,0,383,1,fail
+57,57,57 | P.S.No.56 | Puttur,2,18,496,13,5,0,424,2,958,1,fail
+58,58,58 | P.S.No.57 | Puttur,2,4,303,17,1,1,230,0,556,1,fail
+59,59,59 | P.S.No.58 | Cherlopalli,2,6,340,4,2,0,390,1,743,1,fail
+60,60,60 | P.S.No.59 | Chinnarajakuppam,2,10,344,3,3,5,303,0,668,1,fail
+61,61,61 | P.S.No.60 | Netham,2,18,418,4,3,2,325,1,771,1,fail
+62,62,62 | P.S.No.61 | Kalyanapuram,2,9,453,7,1,1,487,1,959,1,fail
+63,63,63 | P.S.No.62 | Kalyanapuram,2,7,472,9,0,3,210,4,705,1,fail
+64,64,64 | P.S.No.63 | Puttur,2,11,561,6,0,4,270,0,852,1,fail
+65,65,65 | P.S.No.64 | Puttur,2,9,520,10,0,8,313,0,860,1,fail
+66,66,66 | P.S.No.65 | Puttur H.W,2,16,362,8,3,1,205,2,597,1,fail
+67,67,67 | P.S.No.66 | Puttur,2,13,503,8,1,3,489,2,1019,1,fail
+68,68,68 | P.S.No.67 | Puttur,2,3,278,13,2,1,167,2,466,1,fail
+69,69,69 | P.S.No.68 | Puttur,2,9,411,8,1,0,338,3,770,1,fail
+70,70,70 | P.S.No.69 | Puttur,2,11,398,22,0,3,346,1,781,1,fail
+71,71,71 | P.S.No.70 | Veerappareddipalem,2,12,304,4,1,1,101,0,423,1,fail
+72,72,72 | P.S.No.71 | Nandimangalam,2,10,310,8,0,3,409,3,743,1,fail
+73,73,73 | P.S.No.72 | Nandimangalam,2,3,300,1,3,1,230,0,538,1,fail
+74,74,74 | P.S.No.73 | Amaram kandriga,2,13,315,8,4,5,364,3,712,1,fail
+75,75,75 | P.S.No.74 | Nandimangalam HW,2,6,227,6,4,4,369,2,618,1,fail
+76,76,76 | P.S.No.75 | Chinnabba Naidu kandriga,2,19,551,7,1,3,250,3,834,1,fail
+77,77,77 | P.S.No.76 | Dakshnapukandriga @ Kanakampalem,2,13,477,10,1,2,446,2,951,1,fail
+78,78,78 | P.S.No.77 | Parameswara mangalam,2,5,399,10,4,2,303,3,726,1,fail
+79,79,79 | P.S.No.78 | Parameswara mangalam,2,11,356,6,5,3,419,7,807,1,fail
+80,80,80 | P.S.No.79 | Krishnasamudram,2,10,183,7,2,1,544,3,750,1,fail
+81,81,81 | P.S.No.80 | Ramasamudram,2,8,428,8,1,4,320,4,773,1,fail
+82,82,82 | P.S.No.81 | Aliemelumangapura m @ Vepagunta,2,18,549,5,1,1,591,3,1168,1,fail
+83,83,83 | P.S.No.82 | Tirumalakuppam,2,22,477,8,1,3,505,7,1023,1,fail
+84,113,113 | P.S.No.112 | Ekambarakuppam,3,6,352,23,0,0,327,2,710,1,fail
+85,114,114 | P.S.No.113 | Ekambarakuppam,3,10,394,31,2,2,222,1,662,1,fail
+86,115,115 | P.S.No.114 | Ekambarakuppam,3,2,444,25,0,2,245,0,718,1,fail
+87,116,116 | P.S.No.115 | Ekambarakuppam,3,15,438,13,3,2,434,5,910,1,fail
+88,117,117 | P.S.No.116 | Ekambarakuppam,3,22,556,63,3,7,613,1,1265,1,fail
+89,118,118 | P.S.No.117 | Pudupeta,3,11,456,29,2,7,617,3,1125,1,fail
+90,119,119 | P.S.No.118 | Pudupeta,3,9,333,6,0,3,351,2,704,1,fail
+91,120,120 | P.S.No.119 | Pudupeta,3,2,276,12,1,2,131,0,424,1,fail
+92,121,121 | P.S.No.120 | Pudupeta,3,5,544,16,2,1,285,5,858,1,fail
+93,122,122 | P.S.No.121 | Pudupeta,3,8,461,43,1,1,203,1,718,1,fail
+94,123,123 | P.S.No.122 | Pudupeta,3,13,369,17,2,0,644,4,1049,1,fail
+95,124,124 | P.S.No.123 | Nagari,3,8,416,19,1,3,676,3,1126,1,fail
+96,125,125 | P.S.No.124 | Nagari,3,6,166,8,2,1,242,3,428,1,fail
+97,126,126 | P.S.No.125 | Nagari,3,3,304,8,0,2,155,1,473,1,fail
+98,127,127 | P.S.No.126 | Nagari,3,9,331,19,3,4,277,0,643,1,fail
+99,128,128 | P.S.No.127 | Nagari,3,14,344,39,1,2,229,1,630,1,fail
+100,129,129 | P.S.No.128 | Nagari,3,5,299,108,2,2,182,2,600,1,fail
+101,130,130 | P.S.No.129 | T.R.Kandriga,4,5,374,51,1,1,278,1,711,1,fail
+102,131,131 | P.S.No.130 | Munagamakula Kothuru,4,17,524,22,3,9,374,3,952,1,fail
+103,132,132 | P.S.No.131 | Ananthappanaidu kandriga,4,8,228,30,3,6,324,1,600,1,fail
+104,133,133 | P.S.No.132 | Bugga Agraharam,4,11,462,8,1,5,368,4,859,1,fail
+105,134,134 | P.S.No.133 | Velavadi,4,15,404,9,0,3,390,2,823,1,fail
+106,135,135 | P.S.No.134 | Krishnaramapuram,4,10,409,125,3,4,343,3,897,1,fail
+107,136,136 | P.S.No.135 | Chinnaluru,4,3,146,7,0,0,352,3,511,1,fail
+108,137,137 | P.S.No.136 | Agaram,4,4,119,138,5,2,382,5,655,1,fail
+109,138,138 | P.S.No.137 | Damarapakam,4,23,392,14,2,5,440,4,880,1,fail
+110,139,139 | P.S.No.138 | Ayanambakam,4,14,397,3,1,2,85,0,502,1,fail
+111,140,140 | P.S.No.139 | Keelapattu HW,4,7,240,5,1,1,282,1,537,1,fail
+112,141,141 | P.S.No.140 | Keelapattu,4,24,465,8,2,2,562,7,1070,1,fail
+113,142,142 | P.S.No.141 | Melapattu,4,9,319,7,1,2,321,3,662,1,fail
+114,143,143 | P.S.No.142 | Therani,4,6,224,48,1,3,419,7,708,1,fail
+115,144,144 | P.S.No.143 | Mittapalem,4,2,438,16,2,3,608,2,1071,1,fail
+116,145,145 | P.S.No.144 | Moolanatham,4,14,466,4,2,2,204,1,693,1,fail
+117,146,146 | P.S.No.145 | Mudipalli,4,24,399,15,1,2,377,5,823,1,fail
+118,147,147 | P.S.No.146 | Mudipalli,4,19,391,22,3,1,496,1,933,1,fail
+119,148,148 | P.S.No.147 | Nethamkandiga,4,12,351,11,1,7,922,1,1305,1,fail
+120,149,149 | P.S.No.148 | Nagarajukuppam,4,13,465,96,1,4,494,4,1077,1,fail
+121,150,150 | P.S.No.149 | Beerakuppam,4,11,190,16,1,4,349,0,571,1,fail
+122,151,151 | P.S.No.150 | Veerakaveriraja puram,4,14,536,26,1,6,255,3,841,1,fail
+123,152,152 | P.S.No.151 | Muneppanaidu kandriga,4,15,286,7,2,4,377,3,694,1,fail
+124,153,153 | P.S.No.152 | Thadukupeta,4,23,512,9,2,1,280,1,828,1,fail
+125,154,154 | P.S.No.153 | Thadukupeta. Yanadi Colony,4,6,167,5,1,2,271,3,455,1,fail
+126,155,155 | P.S.No.154 | Thaduku,4,9,138,4,1,2,478,3,635,1,fail
+127,156,156 | P.S.No.155 | Oranthangalgollakup pam,4,4,328,14,1,1,413,3,764,1,fail
+128,157,157 | P.S.No.156 | K.G.Kuppam,4,8,209,1,0,2,161,1,382,1,fail
+129,158,158 | P.S.No.157 | Krishnapuram,4,10,146,3,1,0,378,3,541,1,fail
+130,159,159 | P.S.No.158 | Kavanur,4,14,415,30,1,2,147,1,610,1,fail
+131,160,160 | P.S.No.159 | Kavanur H.W.,4,6,325,36,0,1,165,2,535,1,fail
+132,161,161 | P.S.No.160 | Sriramapuram,4,18,477,5,3,6,317,1,827,1,fail
+133,162,162 | P.S.No.161 | Koppedu HW,4,19,330,55,1,3,389,0,797,1,fail
+134,163,163 | P.S.No.162 | Koppedu,4,7,60,83,0,2,464,5,621,1,fail
+135,164,164 | P.S.No.163 | M.S.V.M.Puram,4,2,251,22,0,2,288,1,566,1,fail
+136,165,165 | P.S.No.164 | Elakatur,4,20,424,19,2,2,452,0,919,1,fail
+137,166,166 | P.S.No.165 | Elakatur HW,4,4,145,67,0,0,154,1,371,1,fail
+138,167,167 | P.S.No.166 | Nindra,4,5,269,9,1,2,196,2,484,1,fail
+139,168,168 | P.S.No.166A | Nindra,4,4,286,12,4,5,277,2,590,1,fail
+140,169,169 | P.S.No.167 | Nindra,4,8,274,20,0,2,232,3,539,1,fail
+141,170,170 | P.S.No.167A | Nindra,5,12,270,23,1,1,344,4,655,1,fail
+142,171,171 | P.S.No.168 | Melambakam,5,5,110,0,1,2,261,1,380,1,fail
+143,172,172 | P.S.No.169 | Patha Aruru,5,21,350,36,2,4,280,2,695,1,fail
+144,173,173 | P.S.No.170 | Kotha Aruru,5,9,300,23,0,0,208,2,542,1,fail
+145,174,174 | P.S.No.171 | Iruguvoi,5,13,318,4,4,6,177,1,523,1,fail
+146,175,175 | P.S.No.172 | Iruguvoi,5,8,306,66,0,6,562,9,957,1,fail
+147,176,176 | P.S.No.173 | Padiri,5,26,546,12,4,4,256,4,852,1,fail
+148,177,177 | P.S.No.174 | Padiri Harijanawada,5,3,72,21,0,3,280,3,382,1,fail
+149,178,178 | P.S.No.175 | Chavarambakam,5,9,408,26,2,0,251,1,697,1,fail
+150,179,179 | P.S.No.176 | Kacharavedu,5,3,229,17,1,0,154,1,405,1,fail
+151,180,180 | P.S.No.177 | Kunamarajupalem,5,8,217,15,1,5,267,3,516,1,fail
+152,181,181 | P.S.No.178 | Netteri,5,6,329,6,2,0,190,1,534,1,fail
+153,182,182 | P.S.No.179 | Agaram,5,35,491,47,2,5,354,3,937,1,fail
+154,183,183 | P.S.No.180 | Athuru,5,18,494,39,2,6,385,1,945,1,fail
+155,184,184 | P.S.No.181 | Orurupeta,5,20,621,5,3,2,144,0,795,1,fail
+156,185,185 | P.S.No.182 | Alapakam,5,21,292,48,2,4,403,7,777,1,fail
+157,186,186 | P.S.No.183 | Alapakamkandriga,5,6,195,9,2,0,192,1,405,1,fail
+158,187,187 | P.S.No.184 | Kammakandriga,5,6,161,5,0,0,11,0,183,1,fail
+159,188,188 | P.S.No.185 | Muthappareddy Kandriga,5,2,29,5,0,0,152,1,189,1,fail
+160,189,189 | P.S.No.186 | Madhavaram,5,16,452,26,0,3,373,1,871,1,fail
+161,190,190 | P.S.No.187 | Buchivanatham,5,14,390,29,1,0,362,3,799,1,fail
+162,191,191 | P.S.No.188 | Kalikapuram,5,14,292,95,5,0,274,1,681,1,fail
+163,192,192 | P.S.No.189 | Gangamambapuram,5,13,427,6,0,0,181,1,628,1,fail
+164,193,193 | P.S.No.190 | Kaliambakam,5,32,467,49,2,8,627,9,1194,1,fail
+165,194,194 | P.S.No.191 | Pannur,5,19,402,28,5,6,320,6,786,1,fail
+166,195,195 | P.S.No.192 | Pannur HW,5,62,475,14,0,3,501,3,1058,1,fail
+167,196,196 | P.S.No.193 | Kothur Venkatapuram,5,25,495,35,3,4,379,4,945,1,fail
+168,197,197 | P.S.No.194 | Manchineela Agaram,5,2,172,144,2,1,120,0,441,1,fail
+169,198,198 | P.S.No.195 | Pothulrajukandriga,5,3,272,3,0,0,37,0,315,1,fail
+170,199,199 | P.S.No.196 | Muthyalareddy kadriga,5,7,192,3,1,0,290,1,494,1,fail
+171,200,200 | P.S.No.197 | Jagannadhapuram,5,21,446,7,2,1,183,2,662,1,fail
+172,201,201 | P.S.No.198 | Kshurikapuram,5,14,435,21,0,1,237,6,714,1,fail
+173,202,202 | P.S.No.199 | Vijayapuram,5,11,294,6,2,1,264,4,582,1,fail
+174,203,203 | P.S.No.200 | Vijayapuram,5,26,488,12,3,2,271,3,805,1,fail
+175,204,204 | P.S.No.201 | Ellathur,5,24,415,24,2,1,605,3,1074,1,fail
+176,205,205 | P.S.No.202 | Kosalanagaram,5,9,394,38,3,2,287,1,734,1,fail

@@ -13,5 +13,7 @@ elections:
   ge-2004: {"topic": "Lok Sabha 2004"}
   ae-2009: {"topic": "Andhra Pradesh Assembly 2009", "constituencies": 294}
   ge-2009: {"topic": "Lok Sabha 2009"}
+  ge-2014: {"topic": "Lok Sabha 2014", "constituencies": 175}
   ae-2019: {"topic": "Andhra Pradesh Assembly 2019"}
   ge-2019: {"topic": "Lok Sabha 2019"}
+  ge-2024: {"topic": "Lok Sabha 2024", "constituencies": 175, "counted_on": "2024-06-04"}

@@ -1,0 +1,166 @@
+file,unit,constituency,stations,valid_votes,check,why,stations_adding_up,stations_unread,our_votes,official_votes,source,source_url
+ap.ge-2014.ac120.csv,ac120,Ichchapuram,267,159580,near,misread_number,266,0,159580,159592,form20,https://ceoaperolls.ap.gov.in/form20scan/ap_pc_report.aspx#19/GridView1$ctl02$lnkview
+ap.ge-2014.ac121.csv,ac121,Palasa,264,136549,pass,,264,0,136549,136549,form20,https://ceoaperolls.ap.gov.in/form20scan/ap_pc_report.aspx#19/GridView1$ctl03$lnkview
+ap.ge-2014.ac122.csv,ac122,Tekkali,289,158399,pass,,289,0,158399,158399,form20,https://ceoaperolls.ap.gov.in/form20scan/ap_pc_report.aspx#19/GridView1$ctl04$lnkview
+ap.ge-2014.ac123.csv,ac123,Pathapatnam,210,110379,fail,misread_number,203,0,110379,139769,form20,https://ceoaperolls.ap.gov.in/form20scan/ap_pc_report.aspx#19/GridView1$ctl05$lnkview
+ap.ge-2014.ac124.csv,ac124,Srikakulam,233,163688,near,misread_number,232,0,163688,163685,form20,https://ceoaperolls.ap.gov.in/form20scan/ap_pc_report.aspx#19/GridView1$ctl06$lnkview
+ap.ge-2014.ac125.csv,ac125,Amadalavalasa,230,130417,near,misread_number,230,1,130417,131382,form20,https://ceoaperolls.ap.gov.in/form20scan/ap_pc_report.aspx#19/GridView1$ctl07$lnkview
+ap.ge-2014.ac126.csv,ac126,Etcherla,257,169562,pass,,257,0,169562,169562,form20,https://ceoaperolls.ap.gov.in/form20scan/ap_pc_report.aspx#20/GridView1$ctl02$lnkview
+ap.ge-2014.ac127.csv,ac127,Narasannapeta,223,140914,fail,misread_number,204,0,140914,154065,form20,https://ceoaperolls.ap.gov.in/form20scan/ap_pc_report.aspx#19/GridView1$ctl08$lnkview
+ap.ge-2014.ac128.csv,ac128,Rajam,245,300362,fail,misread_number,232,0,300362,146127,form20,https://ceoaperolls.ap.gov.in/form20scan/ap_pc_report.aspx#20/GridView1$ctl03$lnkview
+ap.ge-2014.ac129.csv,ac129,Palakonda,264,120618,fail,misread_number,245,0,120618,118029,form20,https://ceoaperolls.ap.gov.in/form20scan/ap_pc_report.aspx#18/GridView1$ctl02$lnkview
+ap.ge-2014.ac130.csv,ac130,Kurupam,252,139014,fail,misread_number,231,0,139014,129126,form20,https://ceoaperolls.ap.gov.in/form20scan/ap_pc_report.aspx#18/GridView1$ctl03$lnkview
+ap.ge-2014.ac131.csv,ac131,Parvathipuram,211,128468,near,unclear,211,0,128468,128468,form20,https://ceoaperolls.ap.gov.in/form20scan/ap_pc_report.aspx#18/GridView1$ctl04$lnkview
+ap.ge-2014.ac132.csv,ac132,Salur,213,134223,fail,misread_number,192,0,134223,133060,form20,https://ceoaperolls.ap.gov.in/form20scan/ap_pc_report.aspx#18/GridView1$ctl05$lnkview
+ap.ge-2014.ac133.csv,ac133,Bobbili,247,161334,fail,misread_number,238,5,161334,164738,form20,https://ceoaperolls.ap.gov.in/form20scan/ap_pc_report.aspx#20/GridView1$ctl04$lnkview
+ap.ge-2014.ac134.csv,ac134,Cheepurupalle,228,153454,pass,,228,0,153454,153454,form20,https://ceoaperolls.ap.gov.in/form20scan/ap_pc_report.aspx#20/GridView1$ctl05$lnkview
+ap.ge-2014.ac135.csv,ac135,Gajapathinagaram,233,159173,pass,,233,0,159173,159173,form20,https://ceoaperolls.ap.gov.in/form20scan/ap_pc_report.aspx#20/GridView1$ctl06$lnkview
+ap.ge-2014.ac136.csv,ac136,Nellimarla,212,155804,fail,rows_missed,212,0,155804,165720,form20,https://ceoaperolls.ap.gov.in/form20scan/ap_pc_report.aspx#20/GridView1$ctl07$lnkview
+ap.ge-2014.ac137.csv,ac137,Vizianagaram,225,154755,near,misread_number,224,0,154755,154188,form20,https://ceoaperolls.ap.gov.in/form20scan/ap_pc_report.aspx#20/GridView1$ctl08$lnkview
+ap.ge-2014.ac138.csv,ac138,Srungavarapukota,247,202257,fail,candidate_count,247,0,202257,171097,form20,https://ceoaperolls.ap.gov.in/form20scan/ap_pc_report.aspx#21/GridView1$ctl02$lnkview
+ap.ge-2014.ac139.csv,ac139,Bhimli,298,208881,fail,misread_number,297,0,208881,209937,form20,https://ceoaperolls.ap.gov.in/form20scan/ap_pc_report.aspx#21/GridView1$ctl03$lnkview
+ap.ge-2014.ac140.csv,ac140,Visakhapatnam East,240,164040,near,columns_shifted,234,0,164040,164044,form20,https://ceoaperolls.ap.gov.in/form20scan/ap_pc_report.aspx#21/GridView1$ctl04$lnkview
+ap.ge-2014.ac141.csv,ac141,Visakhapatnam South,235,128297,fail,candidate_count,235,0,128297,128404,form20,https://ceoaperolls.ap.gov.in/form20scan/ap_pc_report.aspx#21/GridView1$ctl05$lnkview
+ap.ge-2014.ac142.csv,ac142,Visakhapatnam North,258,156810,near,columns_shifted,258,0,156810,158125,form20,https://ceoaperolls.ap.gov.in/form20scan/ap_pc_report.aspx#21/GridView1$ctl06$lnkview
+,ac143,Visakhapatnam West,0,0,cannot,no_table,0,0,,,form20,https://ceoaperolls.ap.gov.in/form20scan/ap_pc_report.aspx#21/GridView1$ctl07$lnkview
+ap.ge-2014.ac144.csv,ac144,Gajuwaka,280,178395,fail,candidate_count,279,0,178395,186305,form20,https://ceoaperolls.ap.gov.in/form20scan/ap_pc_report.aspx#21/GridView1$ctl08$lnkview
+ap.ge-2014.ac147.csv,ac147,Araku valley,242,148975,pass,,242,0,148975,148975,form20,https://ceoaperolls.ap.gov.in/form20scan/ap_pc_report.aspx#18/GridView1$ctl06$lnkview
+ap.ge-2014.ac148.csv,ac148,Paderu,250,124147,near,misread_number,249,0,124147,123848,form20,https://ceoaperolls.ap.gov.in/form20scan/ap_pc_report.aspx#18/GridView1$ctl07$lnkview
+ap.ge-2014.ac154.csv,ac154,Tuni,210,159759,near,columns_shifted,208,0,159759,159760,form20,https://ceoaperolls.ap.gov.in/form20scan/ap_pc_report.aspx#23/GridView1$ctl02$lnkview
+ap.ge-2014.ac155.csv,ac155,Prathipadu,201,148347,near,columns_shifted,197,0,148347,147348,form20,https://ceoaperolls.ap.gov.in/form20scan/ap_pc_report.aspx#23/GridView1$ctl03$lnkview
+ap.ge-2014.ac156.csv,ac156,Pithapuram,210,160047,fail,misread_number,210,0,160047,167711,form20,https://ceoaperolls.ap.gov.in/form20scan/ap_pc_report.aspx#23/GridView1$ctl04$lnkview
+ap.ge-2014.ac157.csv,ac157,Kakinada Rural,225,163164,near,columns_shifted,224,0,163164,162419,form20,https://ceoaperolls.ap.gov.in/form20scan/ap_pc_report.aspx#23/GridView1$ctl05$lnkview
+ap.ge-2014.ac158.csv,ac158,Peddapuram,203,150800,fail,columns_shifted,201,0,150800,149142,form20,https://ceoaperolls.ap.gov.in/form20scan/ap_pc_report.aspx#23/GridView1$ctl06$lnkview
+ap.ge-2014.ac159.csv,ac159,Anaparthy,205,169316,fail,columns_shifted,203,0,169316,173460,form20,https://ceoaperolls.ap.gov.in/form20scan/ap_pc_report.aspx#25/GridView1$ctl02$lnkview
+ap.ge-2014.ac160.csv,ac160,Kakinada City,210,136402,fail,columns_shifted,208,0,136402,137939,form20,https://ceoaperolls.ap.gov.in/form20scan/ap_pc_report.aspx#23/GridView1$ctl07$lnkview
+ap.ge-2014.ac161.csv,ac161,Ramachandrapuram,216,159741,fail,columns_shifted,216,0,159741,158122,form20,https://ceoaperolls.ap.gov.in/form20scan/ap_pc_report.aspx#24/GridView1$ctl02$lnkview
+ap.ge-2014.ac162.csv,ac162,Mummidivaram,262,201010,fail,columns_shifted,262,0,201010,171548,form20,https://ceoaperolls.ap.gov.in/form20scan/ap_pc_report.aspx#24/GridView1$ctl03$lnkview
+ap.ge-2014.ac163.csv,ac163,Amalapuram,262,184340,fail,columns_shifted,262,0,184340,147475,form20,https://ceoaperolls.ap.gov.in/form20scan/ap_pc_report.aspx#24/GridView1$ctl04$lnkview
+ap.ge-2014.ac164.csv,ac164,Razole,224,159440,fail,columns_shifted,223,0,159440,133459,form20,https://ceoaperolls.ap.gov.in/form20scan/ap_pc_report.aspx#24/GridView1$ctl05$lnkview
+ap.ge-2014.ac165.csv,ac165,Gannavaram,224,152252,fail,columns_shifted,223,0,152252,140994,form20,https://ceoaperolls.ap.gov.in/form20scan/ap_pc_report.aspx#24/GridView1$ctl06$lnkview
+ap.ge-2014.ac166.csv,ac166,Kothapeta,300,227724,fail,columns_shifted,300,0,227724,186347,form20,https://ceoaperolls.ap.gov.in/form20scan/ap_pc_report.aspx#24/GridView1$ctl07$lnkview
+ap.ge-2014.ac167.csv,ac167,Mandapeta,228,186582,fail,columns_shifted,228,0,186582,169977,form20,https://ceoaperolls.ap.gov.in/form20scan/ap_pc_report.aspx#24/GridView1$ctl08$lnkview
+ap.ge-2014.ac168.csv,ac168,Rajanagaram,201,158527,near,stations_missing,201,0,158527,159448,form20,https://ceoaperolls.ap.gov.in/form20scan/ap_pc_report.aspx#25/GridView1$ctl03$lnkview
+ap.ge-2014.ac169.csv,ac169,Rajahmundry City,210,156863,fail,columns_shifted,208,0,156863,157069,form20,https://ceoaperolls.ap.gov.in/form20scan/ap_pc_report.aspx#25/GridView1$ctl04$lnkview
+ap.ge-2014.ac170.csv,ac170,Rajamundry Rural,221,162933,fail,columns_shifted,218,0,162933,165483,form20,https://ceoaperolls.ap.gov.in/form20scan/ap_pc_report.aspx#25/GridView1$ctl05$lnkview
+ap.ge-2014.ac172.csv,ac172,Rampachodavaram,211,113369,near,rows_missed,211,0,113369,113902,form20,https://ceoaperolls.ap.gov.in/form20scan/ap_pc_report.aspx#18/GridView1$ctl08$lnkview
+ap.ge-2014.ac173.csv,ac173,Kovvur,174,142216,near,unclear,174,0,142216,142216,form20,https://ceoaperolls.ap.gov.in/form20scan/ap_pc_report.aspx#25/GridView1$ctl06$lnkview
+ap.ge-2014.ac174.csv,ac174,Nidadavole,194,160271,near,stations_missing,194,0,160271,161743,form20,https://ceoaperolls.ap.gov.in/form20scan/ap_pc_report.aspx#25/GridView1$ctl07$lnkview
+ap.ge-2014.ac175.csv,ac175,Achanta,173,128796,pass,,173,0,128796,128796,form20,https://ceoaperolls.ap.gov.in/form20scan/ap_pc_report.aspx#26/GridView1$ctl02$lnkview
+ap.ge-2014.ac176.csv,ac176,Palacole,39,30145,fail,misread_number,30,1,30145,139743,form20,https://ceoaperolls.ap.gov.in/form20scan/ap_pc_report.aspx#26/GridView1$ctl03$lnkview
+ap.ge-2014.ac177.csv,ac177,Narasapuram,181,244486,fail,columns_shifted,178,0,244486,128846,form20,https://ceoaperolls.ap.gov.in/form20scan/ap_pc_report.aspx#26/GridView1$ctl04$lnkview
+ap.ge-2014.ac178.csv,ac178,Bhimavaram,218,172434,fail,misread_number,214,0,172434,174177,form20,https://ceoaperolls.ap.gov.in/form20scan/ap_pc_report.aspx#26/GridView1$ctl05$lnkview
+ap.ge-2014.ac179.csv,ac179,Undi,206,167752,fail,misread_number,205,0,167752,172949,form20,https://ceoaperolls.ap.gov.in/form20scan/ap_pc_report.aspx#26/GridView1$ctl06$lnkview
+ap.ge-2014.ac180.csv,ac180,TANUKU,211,167816,fail,misread_number,211,1,167816,176511,form20,https://ceoaperolls.ap.gov.in/form20scan/ap_pc_report.aspx#26/GridView1$ctl07$lnkview
+ap.ge-2014.ac181.csv,ac181,Tadepalligudem,200,156617,fail,misread_number,197,0,156617,155132,form20,https://ceoaperolls.ap.gov.in/form20scan/ap_pc_report.aspx#26/GridView1$ctl08$lnkview
+ap.ge-2014.ac182.csv,ac182,Unguturu,205,162385,near,misread_number,203,0,162385,161813,form20,https://ceoaperolls.ap.gov.in/form20scan/ap_pc_report.aspx#27/GridView1$ctl02$lnkview
+ap.ge-2014.ac183.csv,ac183,Denduluru,217,170235,near,columns_shifted,217,0,170235,170235,form20,https://ceoaperolls.ap.gov.in/form20scan/ap_pc_report.aspx#27/GridView1$ctl03$lnkview
+ap.ge-2014.ac184.csv,ac184,Eluru,199,145051,near,columns_shifted,199,0,145051,145051,form20,https://ceoaperolls.ap.gov.in/form20scan/ap_pc_report.aspx#27/GridView1$ctl04$lnkview
+ap.ge-2014.ac185.csv,ac185,Gopalapuram,216,184305,pass,,216,0,184305,184305,form20,https://ceoaperolls.ap.gov.in/form20scan/ap_pc_report.aspx#25/GridView1$ctl08$lnkview
+ap.ge-2014.ac186.csv,ac186,Polavaram,229,161862,fail,misread_number,207,0,161862,161735,form20,https://ceoaperolls.ap.gov.in/form20scan/ap_pc_report.aspx#27/GridView1$ctl05$lnkview
+ap.ge-2014.ac187.csv,ac187,Chintalapudi,245,201434,near,columns_shifted,244,0,201434,200542,form20,https://ceoaperolls.ap.gov.in/form20scan/ap_pc_report.aspx#27/GridView1$ctl06$lnkview
+ap.ge-2014.ac188.csv,ac188,Tiruvuru,201,161854,near,columns_shifted,200,0,161854,161856,form20,https://ceoaperolls.ap.gov.in/form20scan/ap_pc_report.aspx#29/GridView1$ctl02$lnkview
+ap.ge-2014.ac189.csv,ac189,Nuzvid,230,571201,fail,misread_number,186,0,571201,186926,form20,https://ceoaperolls.ap.gov.in/form20scan/ap_pc_report.aspx#27/GridView1$ctl07$lnkview
+ap.ge-2014.ac190.csv,ac190,Gannavaram,252,197795,pass,,252,0,197795,197795,form20,https://ceoaperolls.ap.gov.in/form20scan/ap_pc_report.aspx#28/GridView1$ctl02$lnkview
+ap.ge-2014.ac191.csv,ac191,Gudivada,172,131495,fail,misread_number,172,0,131495,157279,form20,https://ceoaperolls.ap.gov.in/form20scan/ap_pc_report.aspx#28/GridView1$ctl03$lnkview
+ap.ge-2014.ac192.csv,ac192,Kaikalur,219,161718,near,misread_number,217,0,161718,162080,form20,https://ceoaperolls.ap.gov.in/form20scan/ap_pc_report.aspx#27/GridView1$ctl08$lnkview
+ap.ge-2014.ac193.csv,ac193,Pedana,200,133698,pass,,200,0,133698,133698,form20,https://ceoaperolls.ap.gov.in/form20scan/ap_pc_report.aspx#28/GridView1$ctl04$lnkview
+ap.ge-2014.ac194.csv,ac194,Machilipatnam,192,136850,pass,,192,0,136850,136850,form20,https://ceoaperolls.ap.gov.in/form20scan/ap_pc_report.aspx#28/GridView1$ctl05$lnkview
+ap.ge-2014.ac195.csv,ac195,Avanigadda,239,163659,fail,misread_number,238,0,163659,165355,form20,https://ceoaperolls.ap.gov.in/form20scan/ap_pc_report.aspx#28/GridView1$ctl06$lnkview
+ap.ge-2014.ac196.csv,ac196,Pamarru,211,150012,pass,,211,0,150012,150012,form20,https://ceoaperolls.ap.gov.in/form20scan/ap_pc_report.aspx#28/GridView1$ctl07$lnkview
+ap.ge-2014.ac197.csv,ac197,Penamaluru,235,185375,pass,,235,0,185375,185375,form20,https://ceoaperolls.ap.gov.in/form20scan/ap_pc_report.aspx#28/GridView1$ctl08$lnkview
+ap.ge-2014.ac198.csv,ac198,Vijaywada West,231,151736,near,columns_shifted,230,0,151736,151737,form20,https://ceoaperolls.ap.gov.in/form20scan/ap_pc_report.aspx#29/GridView1$ctl03$lnkview
+ap.ge-2014.ac199.csv,ac199,Vijayawada central,235,167297,fail,columns_shifted,192,1,167297,168500,form20,https://ceoaperolls.ap.gov.in/form20scan/ap_pc_report.aspx#29/GridView1$ctl04$lnkview
+ap.ge-2014.ac200.csv,ac200,Vijayawada East,258,175940,fail,columns_shifted,246,0,175940,182514,form20,https://ceoaperolls.ap.gov.in/form20scan/ap_pc_report.aspx#29/GridView1$ctl05$lnkview
+ap.ge-2014.ac201.csv,ac201,Mylavaram,238,200885,near,columns_shifted,210,0,200885,200327,form20,https://ceoaperolls.ap.gov.in/form20scan/ap_pc_report.aspx#29/GridView1$ctl06$lnkview
+ap.ge-2014.ac202.csv,ac202,Nandigama,200,156038,fail,unclear,200,0,156038,156038,form20,https://ceoaperolls.ap.gov.in/form20scan/ap_pc_report.aspx#29/GridView1$ctl07$lnkview
+,ac203,Jaggayyapeta,0,0,cannot,no_total_column,0,0,,,form20,https://ceoaperolls.ap.gov.in/form20scan/ap_pc_report.aspx#29/GridView1$ctl08$lnkview
+ap.ge-2014.ac204.csv,ac204,Pedakurapadu,226,178121,pass,,226,0,178121,178121,form20,https://ceoaperolls.ap.gov.in/form20scan/ap_pc_report.aspx#31/GridView1$ctl02$lnkview
+ap.ge-2014.ac205.csv,ac205,Tadikonda (SC),195,158200,pass,,195,0,158200,158200,form20,https://ceoaperolls.ap.gov.in/form20scan/ap_pc_report.aspx#30/GridView1$ctl02$lnkview
+ap.ge-2014.ac206.csv,ac206,Mangalagiri,117,102200,fail,columns_shifted,117,0,102200,198047,form20,https://ceoaperolls.ap.gov.in/form20scan/ap_pc_report.aspx#30/GridView1$ctl03$lnkview
+ap.ge-2014.ac207.csv,ac207,Ponnur,222,190081,fail,misread_number,200,0,190081,174409,form20,https://ceoaperolls.ap.gov.in/form20scan/ap_pc_report.aspx#30/GridView1$ctl04$lnkview
+ap.ge-2014.ac208.csv,ac208,Vemuru (SC),209,155695,fail,misread_number,208,1,155695,157331,form20,https://ceoaperolls.ap.gov.in/form20scan/ap_pc_report.aspx#32/GridView1$ctl02$lnkview
+ap.ge-2014.ac209.csv,ac209,Repalle,239,177408,fail,columns_shifted,218,0,177408,173217,form20,https://ceoaperolls.ap.gov.in/form20scan/ap_pc_report.aspx#32/GridView1$ctl03$lnkview
+ap.ge-2014.ac210.csv,ac210,Tenali,223,179185,fail,stations_missing,223,0,179185,188487,form20,https://ceoaperolls.ap.gov.in/form20scan/ap_pc_report.aspx#30/GridView1$ctl05$lnkview
+ap.ge-2014.ac211.csv,ac211,Bapatla,61,34517,fail,candidate_count,36,0,34517,139910,form20,https://ceoaperolls.ap.gov.in/form20scan/ap_pc_report.aspx#32/GridView1$ctl04$lnkview
+ap.ge-2014.ac212.csv,ac212,Prathipadu (SC),245,191666,pass,,245,0,191666,191666,form20,https://ceoaperolls.ap.gov.in/form20scan/ap_pc_report.aspx#30/GridView1$ctl06$lnkview
+ap.ge-2014.ac213.csv,ac213,Guntur West,244,167190,pass,,244,0,167190,167190,form20,https://ceoaperolls.ap.gov.in/form20scan/ap_pc_report.aspx#30/GridView1$ctl07$lnkview
+ap.ge-2014.ac214.csv,ac214,Guntur East,223,153294,pass,,223,1,153294,153294,form20,https://ceoaperolls.ap.gov.in/form20scan/ap_pc_report.aspx#30/GridView1$ctl08$lnkview
+ap.ge-2014.ac215.csv,ac215,Chilakaluripet,219,172727,near,columns_shifted,219,0,172727,172727,form20,https://ceoaperolls.ap.gov.in/form20scan/ap_pc_report.aspx#31/GridView1$ctl03$lnkview
+ap.ge-2014.ac216.csv,ac216,Narasaraopet,208,163641,fail,columns_shifted,208,0,163641,163765,form20,https://ceoaperolls.ap.gov.in/form20scan/ap_pc_report.aspx#31/GridView1$ctl04$lnkview
+ap.ge-2014.ac217.csv,ac217,Sattenapalli,359,285089,fail,misread_number,347,2,285089,176130,form20,https://ceoaperolls.ap.gov.in/form20scan/ap_pc_report.aspx#31/GridView1$ctl05$lnkview
+ap.ge-2014.ac218.csv,ac218,Vinukonda,264,208183,fail,columns_shifted,241,1,208183,196936,form20,https://ceoaperolls.ap.gov.in/form20scan/ap_pc_report.aspx#31/GridView1$ctl06$lnkview
+ap.ge-2014.ac219.csv,ac219,Gurazala,252,193697,near,columns_shifted,251,0,193697,192579,form20,https://ceoaperolls.ap.gov.in/form20scan/ap_pc_report.aspx#31/GridView1$ctl07$lnkview
+ap.ge-2014.ac220.csv,ac220,Macherla,245,191400,pass,,245,10,191400,191400,form20,https://ceoaperolls.ap.gov.in/form20scan/ap_pc_report.aspx#31/GridView1$ctl08$lnkview
+ap.ge-2014.ac221.csv,ac221,Yerragondapalem,246,90366,fail,candidate_count,119,0,90366,156439,form20,https://ceoaperolls.ap.gov.in/form20scan/ap_pc_report.aspx#33/GridView1$ctl02$lnkview
+ap.ge-2014.ac222.csv,ac222,Darsi,231,196646,fail,misread_number,222,0,196646,180150,form20,https://ceoaperolls.ap.gov.in/form20scan/ap_pc_report.aspx#33/GridView1$ctl03$lnkview
+ap.ge-2014.ac223.csv,ac223,Parchur,258,207665,fail,columns_shifted,220,0,207665,187678,form20,https://ceoaperolls.ap.gov.in/form20scan/ap_pc_report.aspx#32/GridView1$ctl05$lnkview
+ap.ge-2014.ac224.csv,ac224,Addanki,254,197736,near,columns_shifted,254,0,197736,197736,form20,https://ceoaperolls.ap.gov.in/form20scan/ap_pc_report.aspx#32/GridView1$ctl06$lnkview
+ap.ge-2014.ac225.csv,ac225,Chirala,207,153590,near,columns_shifted,207,0,153590,153590,form20,https://ceoaperolls.ap.gov.in/form20scan/ap_pc_report.aspx#32/GridView1$ctl07$lnkview
+ap.ge-2014.ac226.csv,ac226,Santhanuthalapadu,235,166942,near,columns_shifted,235,0,166942,166942,form20,https://ceoaperolls.ap.gov.in/form20scan/ap_pc_report.aspx#32/GridView1$ctl08$lnkview
+ap.ge-2014.ac227.csv,ac227,Ongole,251,177359,near,columns_shifted,251,0,177359,177804,form20,https://ceoaperolls.ap.gov.in/form20scan/ap_pc_report.aspx#33/GridView1$ctl04$lnkview
+ap.ge-2014.ac228.csv,ac228,Kandukur,220,172576,near,misread_number,219,0,172576,171750,form20,https://ceoaperolls.ap.gov.in/form20scan/ap_pc_report.aspx#39/GridView1$ctl02$lnkview
+ap.ge-2014.ac229.csv,ac229,Kondapi,255,181552,near,columns_shifted,255,0,181552,181552,form20,https://ceoaperolls.ap.gov.in/form20scan/ap_pc_report.aspx#33/GridView1$ctl05$lnkview
+ap.ge-2014.ac230.csv,ac230,Markapuram,224,160110,near,columns_shifted,224,0,160110,160110,form20,https://ceoaperolls.ap.gov.in/form20scan/ap_pc_report.aspx#33/GridView1$ctl06$lnkview
+ap.ge-2014.ac231.csv,ac231,Giddalur,244,179535,near,columns_shifted,236,0,179535,179058,form20,https://ceoaperolls.ap.gov.in/form20scan/ap_pc_report.aspx#33/GridView1$ctl07$lnkview
+ap.ge-2014.ac232.csv,ac232,Kanigiri,266,160787,fail,columns_shifted,260,0,160787,156978,form20,https://ceoaperolls.ap.gov.in/form20scan/ap_pc_report.aspx#33/GridView1$ctl08$lnkview
+ap.ge-2014.ac233.csv,ac233,Kavali,251,181709,near,columns_shifted,250,0,181709,180742,form20,https://ceoaperolls.ap.gov.in/form20scan/ap_pc_report.aspx#39/GridView1$ctl03$lnkview
+ap.ge-2014.ac234.csv,ac234,Atmakur,250,160814,near,columns_shifted,250,0,160814,162007,form20,https://ceoaperolls.ap.gov.in/form20scan/ap_pc_report.aspx#39/GridView1$ctl04$lnkview
+ap.ge-2014.ac235.csv,ac235,Kovur,275,191650,near,columns_shifted,275,0,191650,192142,form20,https://ceoaperolls.ap.gov.in/form20scan/ap_pc_report.aspx#39/GridView1$ctl05$lnkview
+ap.ge-2014.ac236.csv,ac236,Nellore City,239,134643,fail,columns_shifted,237,0,134643,138328,form20,https://ceoaperolls.ap.gov.in/form20scan/ap_pc_report.aspx#39/GridView1$ctl06$lnkview
+ap.ge-2014.ac237.csv,ac237,Nellore Rural,275,157298,near,columns_shifted,275,0,157298,157298,form20,https://ceoaperolls.ap.gov.in/form20scan/ap_pc_report.aspx#39/GridView1$ctl07$lnkview
+ap.ge-2014.ac238.csv,ac238,Sarvepalli,236,172931,near,columns_shifted,235,0,172931,171987,form20,https://ceoaperolls.ap.gov.in/form20scan/ap_pc_report.aspx#40/GridView1$ctl02$lnkview
+ap.ge-2014.ac239.csv,ac239,Gudur,254,172904,fail,misread_number,245,0,172904,166295,form20,https://ceoaperolls.ap.gov.in/form20scan/ap_pc_report.aspx#40/GridView1$ctl03$lnkview
+ap.ge-2014.ac240.csv,ac240,Sullurpeta,256,185662,fail,misread_number,229,0,185662,175602,form20,https://ceoaperolls.ap.gov.in/form20scan/ap_pc_report.aspx#40/GridView1$ctl04$lnkview
+ap.ge-2014.ac241.csv,ac241,Venkatagiri,268,175200,near,columns_shifted,267,0,175200,174200,form20,https://ceoaperolls.ap.gov.in/form20scan/ap_pc_report.aspx#40/GridView1$ctl05$lnkview
+ap.ge-2014.ac242.csv,ac242,Udayagiri,277,174390,near,columns_shifted,277,0,174390,174390,form20,https://ceoaperolls.ap.gov.in/form20scan/ap_pc_report.aspx#39/GridView1$ctl08$lnkview
+ap.ge-2014.ac243.csv,ac243,Badvel,193,120780,fail,misread_number,192,0,120780,154294,form20,https://ceoaperolls.ap.gov.in/form20scan/ap_pc_report.aspx#38/GridView1$ctl02$lnkview
+ap.ge-2014.ac244.csv,ac244,Rajampet,229,151926,fail,rows_missed,229,0,151926,163962,form20,https://ceoaperolls.ap.gov.in/form20scan/ap_pc_report.aspx#41/GridView1$ctl02$lnkview
+ap.ge-2014.ac245.csv,ac245,Kadapa,258,159460,pass,,258,0,159460,159460,form20,https://ceoaperolls.ap.gov.in/form20scan/ap_pc_report.aspx#38/GridView1$ctl03$lnkview
+ap.ge-2014.ac246.csv,ac246,Kodur,238,135691,pass,,238,0,135691,135691,form20,https://ceoaperolls.ap.gov.in/form20scan/ap_pc_report.aspx#41/GridView1$ctl03$lnkview
+ap.ge-2014.ac247.csv,ac247,Rayachoti,255,170516,pass,,255,0,170516,170516,form20,https://ceoaperolls.ap.gov.in/form20scan/ap_pc_report.aspx#41/GridView1$ctl04$lnkview
+ap.ge-2014.ac248.csv,ac248,Pulivendla,221,149670,fail,misread_number,220,0,149670,178697,form20,https://ceoaperolls.ap.gov.in/form20scan/ap_pc_report.aspx#38/GridView1$ctl04$lnkview
+ap.ge-2014.ac249.csv,ac249,Kamalapuram,229,157840,near,columns_shifted,228,0,157840,156938,form20,https://ceoaperolls.ap.gov.in/form20scan/ap_pc_report.aspx#38/GridView1$ctl05$lnkview
+ap.ge-2014.ac250.csv,ac250,Jammalamadugu,285,193697,near,columns_shifted,284,1,193697,193957,form20,https://ceoaperolls.ap.gov.in/form20scan/ap_pc_report.aspx#38/GridView1$ctl06$lnkview
+ap.ge-2014.ac251.csv,ac251,Proddatur,258,179602,pass,,258,0,179602,179602,form20,https://ceoaperolls.ap.gov.in/form20scan/ap_pc_report.aspx#38/GridView1$ctl07$lnkview
+ap.ge-2014.ac252.csv,ac252,Mydukur,240,156081,fail,misread_number,240,4,156081,162984,form20,https://ceoaperolls.ap.gov.in/form20scan/ap_pc_report.aspx#38/GridView1$ctl08$lnkview
+ap.ge-2014.ac253.csv,ac253,Allagadda,267,172022,near,columns_shifted,267,0,172022,172022,form20,https://ceoaperolls.ap.gov.in/form20scan/ap_pc_report.aspx#34/GridView1$ctl02$lnkview
+ap.ge-2014.ac254.csv,ac254,Srisailam,201,145233,fail,misread_number,199,3,145233,147568,form20,https://ceoaperolls.ap.gov.in/form20scan/ap_pc_report.aspx#34/GridView1$ctl03$lnkview
+ap.ge-2014.ac255.csv,ac255,Nandikotkur,229,158469,near,columns_shifted,229,0,158469,158469,form20,https://ceoaperolls.ap.gov.in/form20scan/ap_pc_report.aspx#34/GridView1$ctl04$lnkview
+ap.ge-2014.ac256.csv,ac256,Kurnool,214,141531,pass,,214,0,141531,141531,form20,https://ceoaperolls.ap.gov.in/form20scan/ap_pc_report.aspx#35/GridView1$ctl02$lnkview
+,ac257,Panyam,0,0,cannot,no_total_column,0,0,,,form20,https://ceoaperolls.ap.gov.in/form20scan/ap_pc_report.aspx#34/GridView1$ctl05$lnkview
+ap.ge-2014.ac258.csv,ac258,Nandyal,238,180786,fail,columns_shifted,228,0,180786,173258,form20,https://ceoaperolls.ap.gov.in/form20scan/ap_pc_report.aspx#34/GridView1$ctl06$lnkview
+ap.ge-2014.ac259.csv,ac259,Banaganapalle,250,180841,fail,columns_shifted,245,1,180841,177654,form20,https://ceoaperolls.ap.gov.in/form20scan/ap_pc_report.aspx#34/GridView1$ctl07$lnkview
+ap.ge-2014.ac260.csv,ac260,Dhone,259,166389,near,columns_shifted,259,1,166389,167017,form20,https://ceoaperolls.ap.gov.in/form20scan/ap_pc_report.aspx#34/GridView1$ctl08$lnkview
+ap.ge-2014.ac261.csv,ac261,Pattikonda,220,154882,fail,misread_number,220,0,154882,157371,form20,https://ceoaperolls.ap.gov.in/form20scan/ap_pc_report.aspx#35/GridView1$ctl03$lnkview
+ap.ge-2014.ac262.csv,ac262,Kodumur,228,181356,fail,misread_number,175,0,181356,150257,form20,https://ceoaperolls.ap.gov.in/form20scan/ap_pc_report.aspx#35/GridView1$ctl04$lnkview
+,ac263,Yemmiganur,0,0,cannot,no_total_column,0,0,,,form20,https://ceoaperolls.ap.gov.in/form20scan/ap_pc_report.aspx#35/GridView1$ctl05$lnkview
+ap.ge-2014.ac264.csv,ac264,Mantralayam,214,139056,near,misread_number,213,0,139056,138637,form20,https://ceoaperolls.ap.gov.in/form20scan/ap_pc_report.aspx#35/GridView1$ctl06$lnkview
+ap.ge-2014.ac265.csv,ac265,Adoni,202,137048,pass,,202,0,137048,137048,form20,https://ceoaperolls.ap.gov.in/form20scan/ap_pc_report.aspx#35/GridView1$ctl07$lnkview
+ap.ge-2014.ac266.csv,ac266,Alur,264,169665,fail,misread_number,252,0,169665,166150,form20,https://ceoaperolls.ap.gov.in/form20scan/ap_pc_report.aspx#35/GridView1$ctl08$lnkview
+ap.ge-2014.ac267.csv,ac267,Rayadurg,201,155265,fail,unclear,201,0,155265,190835,form20,https://ceoaperolls.ap.gov.in/form20scan/ap_pc_report.aspx#36/GridView1$ctl02$lnkview
+ap.ge-2014.ac268.csv,ac268,Uravakonda,177,150190,fail,misread_number,134,0,150190,164115,form20,https://ceoaperolls.ap.gov.in/form20scan/ap_pc_report.aspx#36/GridView1$ctl03$lnkview
+ap.ge-2014.ac269.csv,ac269,Guntakal,242,178325,fail,misread_number,220,0,178325,170554,form20,https://ceoaperolls.ap.gov.in/form20scan/ap_pc_report.aspx#36/GridView1$ctl04$lnkview
+ap.ge-2014.ac270.csv,ac270,Tadipatri,246,180523,fail,misread_number,242,0,180523,178356,form20,https://ceoaperolls.ap.gov.in/form20scan/ap_pc_report.aspx#36/GridView1$ctl05$lnkview
+ap.ge-2014.ac271.csv,ac271,Singanamala,219,165456,fail,candidate_count,219,0,165456,175593,form20,https://ceoaperolls.ap.gov.in/form20scan/ap_pc_report.aspx#36/GridView1$ctl06$lnkview
+ap.ge-2014.ac274.csv,ac274,Raptadu,221,177146,near,misread_number,219,0,177146,177724,form20,https://ceoaperolls.ap.gov.in/form20scan/ap_pc_report.aspx#37/GridView1$ctl02$lnkview
+ap.ge-2014.ac275.csv,ac275,Madakasira,221,166059,fail,misread_number,206,0,166059,156809,form20,https://ceoaperolls.ap.gov.in/form20scan/ap_pc_report.aspx#37/GridView1$ctl03$lnkview
+ap.ge-2014.ac276.csv,ac276,Hindupur,228,164506,fail,misread_number,200,2,164506,157713,form20,https://ceoaperolls.ap.gov.in/form20scan/ap_pc_report.aspx#37/GridView1$ctl04$lnkview
+ap.ge-2014.ac277.csv,ac277,Penukonda,248,167750,fail,misread_number,245,0,167750,165898,form20,https://ceoaperolls.ap.gov.in/form20scan/ap_pc_report.aspx#37/GridView1$ctl05$lnkview
+ap.ge-2014.ac278.csv,ac278,Puttaparthi,217,150508,pass,,217,0,150508,150508,form20,https://ceoaperolls.ap.gov.in/form20scan/ap_pc_report.aspx#37/GridView1$ctl06$lnkview
+ap.ge-2014.ac279.csv,ac279,Dharmavaram,260,188165,near,columns_shifted,259,0,188165,188045,form20,https://ceoaperolls.ap.gov.in/form20scan/ap_pc_report.aspx#37/GridView1$ctl07$lnkview
+ap.ge-2014.ac280.csv,ac280,Kadiri,263,165531,near,misread_number,263,0,165531,165972,form20,https://ceoaperolls.ap.gov.in/form20scan/ap_pc_report.aspx#37/GridView1$ctl08$lnkview
+ap.ge-2014.ac281.csv,ac281,Thamballapalle,220,162820,near,misread_number,219,0,162820,162660,form20,https://ceoaperolls.ap.gov.in/form20scan/ap_pc_report.aspx#41/GridView1$ctl05$lnkview
+ap.ge-2014.ac282.csv,ac282,Pileru,240,166647,near,stations_missing,240,0,166647,167310,form20,https://ceoaperolls.ap.gov.in/form20scan/ap_pc_report.aspx#41/GridView1$ctl06$lnkview
+ap.ge-2014.ac283.csv,ac283,Madanapalle,240,166713,pass,,240,0,166713,166713,form20,https://ceoaperolls.ap.gov.in/form20scan/ap_pc_report.aspx#41/GridView1$ctl07$lnkview
+ap.ge-2014.ac284.csv,ac284,Punganur,237,182935,pass,,237,0,182935,182935,form20,https://ceoaperolls.ap.gov.in/form20scan/ap_pc_report.aspx#41/GridView1$ctl08$lnkview
+ap.ge-2014.ac285.csv,ac285,Chandragiri,257,224432,fail,misread_number,208,13,224432,205276,form20,https://ceoaperolls.ap.gov.in/form20scan/ap_pc_report.aspx#42/GridView1$ctl02$lnkview
+ap.ge-2014.ac286.csv,ac286,Tirupati,245,169839,near,columns_shifted,245,0,169839,171103,form20,https://ceoaperolls.ap.gov.in/form20scan/ap_pc_report.aspx#40/GridView1$ctl06$lnkview
+ap.ge-2014.ac287.csv,ac287,Srikalahasti,274,186587,fail,misread_number,247,0,186587,183083,form20,https://ceoaperolls.ap.gov.in/form20scan/ap_pc_report.aspx#40/GridView1$ctl07$lnkview
+ap.ge-2014.ac288.csv,ac288,Satyavedu,240,160645,pass,,240,0,160645,160645,form20,https://ceoaperolls.ap.gov.in/form20scan/ap_pc_report.aspx#40/GridView1$ctl08$lnkview
+ap.ge-2014.ac289.csv,ac289,Nagari,176,128537,fail,misread_number,176,0,128537,156344,form20,https://ceoaperolls.ap.gov.in/form20scan/ap_pc_report.aspx#42/GridView1$ctl03$lnkview
+ap.ge-2014.ac290.csv,ac290,Gangadhara Nellore,218,153628,pass,,218,0,153628,153628,form20,https://ceoaperolls.ap.gov.in/form20scan/ap_pc_report.aspx#42/GridView1$ctl04$lnkview
+ap.ge-2014.ac291.csv,ac291,Chittoor,183,150809,fail,misread_number,136,0,150809,143240,form20,https://ceoaperolls.ap.gov.in/form20scan/ap_pc_report.aspx#42/GridView1$ctl05$lnkview
+ap.ge-2014.ac292.csv,ac292,Puthalapattu,221,170065,pass,,221,0,170065,170065,form20,https://ceoaperolls.ap.gov.in/form20scan/ap_pc_report.aspx#42/GridView1$ctl06$lnkview
+ap.ge-2014.ac293.csv,ac293,Palamaner,248,195599,pass,,248,0,195599,195599,form20,https://ceoaperolls.ap.gov.in/form20scan/ap_pc_report.aspx#42/GridView1$ctl07$lnkview
+ap.ge-2014.ac294.csv,ac294,Kuppam,210,158601,fail,stations_missing,210,0,158601,163071,form20,https://ceoaperolls.ap.gov.in/form20scan/ap_pc_report.aspx#42/GridView1$ctl08$lnkview

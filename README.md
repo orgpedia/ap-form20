@@ -16,9 +16,35 @@ The sources and the GovDoc files are on the HuggingFace dataset
 
 The elections are in `state.yml`; what this state decides for itself is in `SPEC.md`.
 
+<!-- csv:start -->
+## The votes, as CSV
+
+`csv/<election>/` has a file a constituency: a line a polling station, a column a candidate. Every line says whether the constituency's
+votes agree with the Election Commission's (`check`: `pass`, `near` within 1%, `fail`, `cannot`). [csv/README.md](csv/README.md) has the columns.
+
+| Election | Constituencies | Polling stations | Verified (pass or near) |
+|---|---:|---:|---:|
+| [Lok Sabha 2014](csv/ge-2014/summary.csv) | 165 | 36,963 | 19,626 |
+| [Lok Sabha 2019](csv/ge-2019/summary.csv) | 161 | 35,514 | 20,132 |
+
+<!-- csv:end -->
+
 ## Status
 
 <!-- status:start -->
+| Election | Counted on | Sources | Downloaded | On the dataset | archive.org | Wayback |
+|---|---|---:|---:|---:|---:|---:|
+| Andhra Pradesh Assembly 2004 |  | 294 | 292 | 292 | 0 | 0 |
+| Andhra Pradesh Assembly 2009 |  | 294 | 294 | 294 | 0 | 0 |
+| Andhra Pradesh Assembly 2019 |  | 175 | 175 | 1 | 0 | 0 |
+| Lok Sabha 2004 |  | 292 | 0 | 0 | 0 | 0 |
+| Lok Sabha 2009 |  | 283 | 0 | 0 | 0 | 0 |
+| Lok Sabha 2014 |  | 175 | 175 | 175 | 0 | 0 |
+| Lok Sabha 2019 |  | 200 | 200 | 200 | 0 | 0 |
+| Lok Sabha 2024 | 2024-06-04 | 25 | 25 | 25 | 0 | 0 |
+| **all** | | **1738** | **1161** | **987** | **0** | **0** |
+
+_Written by `make status`._
 <!-- status:end -->
 
 **Licences.** The Form 20s are the Election Commission's and the Chief Electoral Officers' publications. The text of

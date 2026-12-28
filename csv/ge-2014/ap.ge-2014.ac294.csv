@@ -1,0 +1,211 @@
+row,station,station_as_printed,page,JITHENDRA KUMAR.DHANDU (BSP),NARAMALLI SIVAPRASAD (TDP),DR.B.RAJAGOPAL (INC),UDAYA C.S (PPOI),P. PUSHPA RAJ (JaSPa),G.SAMANYAKIRAN (YSRCP),S. ANJAPPA (IND),valid_votes,adds_up,check
+1,1,1 | 1 | Vadagandlapalle,1,22,553,20,2,6,422,4,1029,1,fail
+2,2,2 | 2 | Nallappareddiyuru,1,2,318,6,1,0,408,1,736,1,fail
+3,3,3 | 3 | Regadadinnepalle,1,4,114,3,0,2,154,1,278,1,fail
+4,4,4 | 4 | Mulluru H/o Krishnapuram,1,14,605,6,2,7,371,0,1005,1,fail
+5,5,5 | 5 | Krishnapuram,1,8,234,4,2,3,201,1,453,1,fail
+6,6,6 | 6 | Gundisettipalle,1,4,488,6,0,2,271,1,772,1,fail
+7,7,7 | 7 | Mattam H/o Gudisettipalle,1,35,373,11,2,12,387,1,821,1,fail
+8,8,8 | 8 | Kutheganipalle H/o Sonneganipalle,1,16,409,8,0,1,181,2,617,1,fail
+9,9,9 | 9 | Santuru H/o Sonneganiapalle,1,42,521,9,0,1,231,2,806,1,fail
+10,10,10 | 10 | Kodithipalle Mitta,1,12,238,9,0,2,278,2,541,1,fail
+11,11,11 | 11 | Boyanapalle,1,10,375,8,2,1,344,1,741,1,fail
+12,12,12 | 12 | Santhipuram H/o Arimuthanapalle,1,18,598,13,2,3,306,7,947,1,fail
+13,13,13 | 13 | Sogadaballe,1,30,349,11,1,2,292,0,685,1,fail
+14,14,14 | 14 | Venkatepalli,1,6,305,7,0,0,259,1,578,1,fail
+15,15,15 | 15 | Konerukuppam,1,9,446,13,0,6,311,4,789,1,fail
+16,16,16 | 16 | 11-Pedduru,1,3,380,9,0,2,277,1,672,1,fail
+17,17,17 | 17 | Chenguballa H/o Settiballa,1,57,460,12,4,9,280,1,823,1,fail
+18,18,18 | 18 | Kenamakulapalle,1,23,477,6,2,6,516,7,1037,1,fail
+19,19,19 | 19 | Chowdampalle,1,16,328,8,3,6,215,3,579,1,fail
+20,20,20 | 20 | Dandikuppam,1,35,482,5,2,16,227,2,769,1,fail
+21,21,21 | 21 | Kolamadugu,1,24,645,14,2,7,397,3,1092,1,fail
+22,22,22 | 22 | Reddlapalle,2,11,467,10,0,7,554,5,1054,1,fail
+23,23,23 | 23 | Abakaladoddi H/o Donkumanipalle,2,10,438,11,1,3,341,7,811,1,fail
+24,24,24 | 24 | Peddabommanapalle H/o Donkumanipalle,2,10,679,13,6,5,419,6,1138,1,fail
+25,25,25 | 25 | Thumsi,2,9,383,4,1,2,192,1,592,1,fail
+26,26,26 | 26 | Gunjarlapalle,2,33,373,5,3,2,273,1,690,1,fail
+27,27,27 | 27 | Nadimpalle H/o Morasanapalle,2,30,514,8,1,5,446,1,1005,1,fail
+28,28,28 | 28 | Morasanapalle,2,25,674,13,2,2,279,5,1000,1,fail
+29,29,29 | 29 | Kothapeta H/o Chinnaridoddi,2,20,461,14,2,2,251,3,753,1,fail
+30,30,30 | 30 | Rallabuduguru,2,6,327,7,3,0,284,1,628,1,fail
+31,31,31 | 30A | Rallabuduguru,2,11,324,7,0,2,279,4,627,1,fail
+32,32,32 | 31 | Rallabuduguru,2,30,669,11,2,7,342,7,1068,1,fail
+33,33,33 | 32 | Sathu,2,13,380,7,0,4,279,4,687,1,fail
+34,34,34 | 33 | 64-Pedduru H/o Muddanapalle,2,23,658,18,3,4,319,6,1031,1,fail
+35,35,35 | 34 | 64-Pedduru H/o Muddanapalle,2,29,532,12,5,8,234,5,825,1,fail
+36,36,36 | 35 | C.Bandapalle H/o Muddanapalle,2,73,715,5,2,3,209,0,1007,1,fail
+37,37,37 | 36 | Karlagatta,2,9,537,25,2,3,502,6,1084,1,fail
+38,38,38 | 37 | Karlagatta,2,17,509,7,4,1,181,9,728,1,fail
+39,39,39 | 38 | Kadapalle,2,25,535,15,6,5,479,5,1070,1,fail
+40,40,40 | 39 | Kadapalle,2,6,409,7,2,2,163,2,591,1,fail
+41,41,41 | 40 | Thimmarajupalle,2,24,501,10,3,3,269,4,814,1,fail
+42,42,42 | 41 | Veduruguttapalle,2,0,202,12,0,5,317,6,542,1,fail
+43,43,43 | 42 | Sivaramapuram,3,12,579,14,1,8,439,7,1060,1,fail
+44,44,44 | 43 | Nanjampeta,3,15,569,13,2,2,399,4,1004,1,fail
+45,45,45 | 44 | Konganapalle,3,9,534,15,0,3,314,0,875,1,fail
+46,46,46 | 45 | Kollupalli,3,26,378,5,1,1,163,1,575,1,fail
+47,47,47 | 46 | Cheldiganiapalli,3,6,415,6,2,1,330,3,763,1,fail
+48,48,48 | 47 | Baiparedlapalle,3,12,308,5,0,5,238,3,571,1,fail
+49,49,49 | 48 | Kempasamudram,3,55,607,1,0,2,166,1,832,1,fail
+50,50,50 | 49 | Gorivimakulapalle,3,28,704,15,1,1,326,6,1081,1,fail
+51,51,51 | 50 | Peddagerigipalle,3,11,419,11,1,5,369,4,820,1,fail
+52,52,52 | 51 | Pandyalamadugu,3,5,316,5,2,5,381,2,716,1,fail
+53,53,53 | 52 | Pallikuppam,3,13,293,6,3,2,374,2,693,1,fail
+54,54,54 | 53 | S.Gollapalle,3,16,490,5,0,8,213,5,737,1,fail
+55,55,55 | 54 | Kanchidasanapalle,3,40,476,6,1,3,227,4,757,1,fail
+56,56,56 | 55 | Gadduru,3,14,434,8,2,1,189,3,651,1,fail
+57,57,57 | 56 | Bandarlapalle,3,13,628,11,0,5,423,7,1087,1,fail
+58,58,58 | 57 | Bagalanatham,3,13,428,9,1,2,303,1,757,1,fail
+59,59,59 | 58 | Mittapalle H/o Ramakuppam,3,53,665,16,0,7,368,0,1109,1,fail
+60,60,60 | 59 | Ramakuppam,3,16,491,5,2,5,243,1,763,1,fail
+61,61,61 | 60 | rama kuppam,3,3,325,4,0,4,141,1,478,1,fail
+62,62,62 | 61 | Ramakuppam,3,26,363,3,1,2,320,5,720,1,fail
+63,63,63 | 62 | Ramakuppam,3,22,273,8,1,8,300,0,612,1,fail
+64,64,64 | 63 | Muddanapalle,4,23,731,12,3,12,424,4,1209,1,fail
+65,65,65 | 64 | Narayanapuram Thanda,4,18,213,3,1,1,63,1,300,1,fail
+66,66,66 | 65 | Giddapalle,4,11,413,8,2,5,310,4,753,1,fail
+67,67,67 | 66 | Naniyala H/o 89-Pedduru,4,41,540,6,1,5,246,1,840,1,fail
+68,68,68 | 67 | 89-Pedduru,4,20,670,8,4,2,227,2,933,1,fail
+69,69,69 | 68 | Arimanupenta,4,26,705,2,1,2,69,0,805,1,fail
+70,70,70 | 69 | Singasamudram,4,37,481,9,2,3,402,2,936,1,fail
+71,71,71 | 70 | Singasamudram,4,14,297,3,1,1,93,3,412,1,fail
+72,72,72 | 71 | Kenchanaballa,4,14,463,6,1,2,436,4,926,1,fail
+73,73,73 | 72 | Kenchanaballa,4,17,445,8,1,5,279,6,761,1,fail
+74,74,74 | 73 | Gandhinagaram H/WBondalagunta,4,24,351,0,1,5,425,5,811,1,fail
+75,75,75 | 74 | Athikuppam,4,4,261,2,1,1,208,3,480,1,fail
+76,76,76 | 75 | Manendram,4,76,631,4,3,7,372,0,1093,1,fail
+77,77,77 | 76 | Vijalapuram,4,12,366,11,3,2,374,4,772,1,fail
+78,78,78 | 77 | Vijalapuram,4,21,446,7,2,7,293,2,778,1,fail
+79,79,79 | 78 | Aniganuru H/o Unsiganipalle,4,30,646,5,2,1,405,3,1092,1,fail
+80,80,80 | 79 | Aniganuru H/o Unsiganipalle,4,20,550,13,2,6,521,3,1115,1,fail
+81,81,81 | 80 | Balla,4,30,418,15,2,5,434,3,907,1,fail
+82,82,82 | 81 | Balla,4,4,186,5,0,1,159,1,356,1,fail
+83,83,83 | 82 | Peddakurabalapalle,4,30,432,0,3,5,286,3,759,1,fail
+84,84,84 | 83 | Veernamala,4,13,646,7,0,1,81,0,748,1,fail
+85,85,85 | 84 | Veernamala,5,18,707,10,3,3,137,4,882,1,fail
+86,86,86 | 85 | Veernamala Thanda,5,21,581,17,3,8,252,3,885,1,fail
+87,87,87 | 86 | Chikkapalle Thanda,5,22,234,7,0,3,170,1,437,1,fail
+88,88,88 | 87 | Bisanatham,5,6,245,2,0,5,176,0,434,1,fail
+89,89,89 | 88 | Athinatham,5,6,170,9,0,3,174,0,362,1,fail
+90,90,90 | 89 | Pogurupalle,5,11,467,23,4,9,295,3,812,1,fail
+91,91,91 | 90 | Dasimanipalle,5,19,409,12,2,2,220,9,673,1,fail
+92,92,92 | 91 | Kuppiganipalle,5,64,712,29,7,6,308,4,1130,1,fail
+93,93,93 | 92 | Agaram,5,79,660,18,4,3,215,11,990,1,fail
+94,94,94 | 93 | Peddabadanavada,5,13,309,3,3,3,146,1,478,1,fail
+95,95,95 | 94 | KAMMAGUTTAPALLI,5,18,754,11,2,1,130,6,922,1,fail
+96,96,96 | 95 | Gudikothuru H/o Nalagampalle,5,33,823,17,2,3,296,7,1181,1,fail
+97,97,97 | 96 | Kanchibandarlapalle ane 114 Settipalle,5,13,400,32,5,6,165,2,623,1,fail
+98,98,98 | 96A | Kanchibandarlapalle ane 114 Settipalle,5,42,425,10,3,11,147,4,642,1,fail
+99,99,99 | 97 | 115-Settipalle,5,59,532,13,1,5,314,2,926,1,fail
+100,100,100 | 98 | Nalagampalle,5,21,534,8,0,4,272,7,846,1,fail
+101,101,101 | 99 | Beggilipalle,5,7,293,5,0,5,340,3,653,1,fail
+102,102,102 | 100 | bandakotthuru,5,16,317,4,1,3,244,2,587,1,fail
+103,103,103 | 101 | Gundlasagaram,5,30,717,10,2,2,368,3,1132,1,fail
+104,104,104 | 102 | Kotapalle,5,9,415,13,4,2,74,7,524,1,fail
+105,105,105 | 103 | Kanamanapalle,5,19,637,7,4,0,420,6,1093,1,fail
+106,106,106 | 104 | Yamiganipalle,6,36,414,5,0,3,179,2,639,1,fail
+107,107,107 | 105 | yamaganipalli,6,24,521,15,4,4,141,3,712,1,fail
+108,108,108 | 106 | ADAVIBAJANAWADA,6,23,248,3,0,0,88,1,363,1,fail
+109,109,109 | 107 | Kodatanapalle,6,63,732,11,2,3,185,5,1001,1,fail
+110,110,110 | 108 | Gudupalle,6,5,428,7,2,4,154,1,601,1,fail
+111,111,111 | 108 A | Gudupalle,6,12,436,12,1,2,113,3,579,1,fail
+112,112,112 | 109 | MITTOOR,6,26,413,9,4,14,108,4,578,1,fail
+113,113,113 | 110 | Sirigiripalle,6,9,437,11,5,7,189,2,660,1,fail
+114,114,114 | 111 | Cheekatipalle,6,3,196,5,1,3,229,2,439,1,fail
+115,115,115 | 112 | Kakinayanicheegarlapalle,6,19,402,17,5,4,128,3,578,1,fail
+116,116,116 | 113 | Maldepalle,6,14,414,5,0,3,67,4,507,1,fail
+117,117,117 | 114 | Sodiganipalle,6,27,693,10,1,8,237,3,979,1,fail
+118,118,118 | 115 | Alugumanipalle,6,18,449,13,2,3,232,2,719,1,fail
+119,119,119 | 116 | Chinnagollapalle,6,5,472,11,1,2,251,2,744,1,fail
+120,120,120 | 117 | Malavanikothuru,6,14,328,4,1,1,91,0,439,1,fail
+121,121,121 | 118 | Sanganapalle,6,12,313,17,1,2,308,6,659,1,fail
+122,122,122 | 119 | Sanganapalle,6,28,533,11,4,8,275,8,867,1,fail
+123,123,123 | 120 | Peddaparthikunta,6,18,269,5,2,2,121,1,418,1,fail
+124,124,124 | 121 | Tali Agraharam,6,3,306,12,0,4,181,2,508,1,fail
+125,125,125 | 122 | O N Kothuru,6,15,464,7,2,3,217,2,710,1,fail
+126,126,126 | 123 | Krishnapuram H/o Kangundhi R.F,6,6,301,10,2,2,353,1,675,1,fail
+127,127,127 | 124 | Kangundi,7,37,542,13,3,11,360,2,968,1,fail
+128,128,128 | 125 | Kangundi,7,49,705,4,2,5,282,1,1048,1,fail
+129,129,129 | 126 | Devarajapuram H/o Kangundi R.F,7,35,432,12,0,11,279,0,769,1,fail
+130,130,130 | 127 | Peddavanka H/o Kangundi R.F,7,24,264,0,0,3,108,0,399,1,fail
+131,131,131 | 128 | Bramhadevarachenlu H/o Kangundi R.F,7,12,337,4,2,3,203,1,562,1,fail
+132,132,132 | 129 | Nayanuru H/o Kangundi R.F,7,5,359,5,2,2,257,3,633,1,fail
+133,133,133 | 130 | Dasegownuru,7,14,714,9,1,4,356,3,1101,1,fail
+134,134,134 | 131 | Boggupalle,7,36,567,6,2,3,259,2,875,1,fail
+135,135,135 | 132 | Seegalapalle,7,22,736,7,0,7,154,3,929,1,fail
+136,136,136 | 133 | Samaguttapalle,7,38,354,14,1,3,350,3,763,1,fail
+137,137,137 | 134 | Samaguttapalle,7,29,429,11,1,7,224,1,702,1,fail
+138,138,138 | 135 | Chimanayanapalle(Lakshmipuram) H/o Bairuganapalle,7,52,606,7,1,2,182,2,852,1,fail
+139,139,139 | 136 | Chimanayanapalle(Lakshmipuram) H/o Bairuganapalle,7,13,473,12,0,2,221,4,725,1,fail
+140,140,140 | 137 | Kuppam,7,13,586,4,1,1,231,2,838,1,fail
+141,141,141 | 138 | Kuppam,7,3,271,7,0,2,352,3,638,1,fail
+142,142,142 | 139 | Kuppam,7,9,433,6,1,0,164,2,615,1,fail
+143,143,143 | 140 | Kuppam,7,9,717,16,2,3,240,1,988,1,fail
+144,144,144 | 141 | Kuppam,7,2,186,2,0,0,96,0,286,1,fail
+145,145,145 | 141 A | Kuppam,7,7,310,7,0,3,127,0,454,1,fail
+146,146,146 | 142 | Kuppam,7,1,407,5,1,4,180,1,599,1,fail
+147,147,147 | 143 | Kuppam,7,27,438,6,0,5,226,2,704,1,fail
+148,148,148 | 144 | Kuppam,8,1,324,13,0,1,185,2,526,1,fail
+149,149,149 | 145 | Kuppam,8,7,431,8,0,1,193,1,641,1,fail
+150,150,150 | 146 | Kuppam,8,5,384,10,1,1,103,1,505,1,fail
+151,151,151 | 147 | Kuppam,8,7,484,14,1,3,244,4,757,1,fail
+152,152,152 | 148 | Kuppam,8,9,546,11,0,2,194,0,762,1,fail
+153,153,153 | 149 | Kuppam,8,11,328,10,2,1,148,0,500,1,fail
+154,154,154 | 149 A | Kuppam,8,8,398,5,2,1,126,2,542,1,fail
+155,155,155 | 150 | Kuppam,8,9,481,4,1,1,105,0,601,1,fail
+156,156,156 | 151 | Kuppam,8,5,337,13,0,6,446,1,808,1,fail
+157,157,157 | 152 | NTR Colony H/o Chinnakurabalapalle,8,50,778,16,2,4,184,4,1038,1,fail
+158,158,158 | 153 | Dalavaikothapalle H/o Chinnakurabalapalle,8,20,598,12,2,1,166,3,802,1,fail
+159,159,159 | 154 | Dalavaikothapalle H/o Chinnakurabalapalle,8,9,500,10,1,5,219,2,746,1,fail
+160,160,160 | 155 | Dalavaikothapalle H/o Chinnakurabalapalle,8,35,450,7,1,5,232,2,732,1,fail
+161,161,161 | 156 | Model Colony H/o Chinnakurabalapalle,8,11,457,9,0,2,146,1,626,1,fail
+162,162,162 | 157 | Mattarlapalle H/o Yanadhipalle,8,68,612,12,4,6,205,3,910,1,fail
+163,163,163 | 158 | Krishnadasanapalle,8,24,697,11,1,1,225,4,963,1,fail
+164,164,164 | 159 | Gudlanayanapalle,8,28,722,12,4,3,166,1,936,1,fail
+165,165,165 | 160 | Jarugu,8,40,574,11,1,8,303,8,945,1,fail
+166,166,166 | 161 | Paramasamudram H/o Palarlapalle,8,73,466,10,1,3,252,0,805,1,fail
+167,167,167 | 162 | Cheelepalle H/o Bevanapalle,8,11,262,10,0,2,105,0,390,1,fail
+168,168,168 | 163 | Vaddipalle H/o Bevanapalle,8,37,331,12,1,3,421,1,806,1,fail
+169,169,169 | 164 | Animiganipalle H/o Bevanapalle,9,29,682,12,1,7,216,6,953,1,fail
+170,170,170 | 165 | Animiganipalle H/o Bevanapalle,9,4,287,2,0,2,60,1,356,1,fail
+171,171,171 | 166 | Thambiganipalle H/o Ekarlapalle,9,32,656,10,2,2,275,2,979,1,fail
+172,172,172 | 167 | Gullepalle H/o Ekarlapalle,9,8,214,20,0,1,135,0,378,1,fail
+173,173,173 | 168 | Kamathamuru,9,13,551,9,3,3,246,5,830,1,fail
+174,174,174 | 169 | Kothaindlu H/o Ekarlapalle,9,16,586,7,4,2,213,3,831,1,fail
+175,175,175 | 170 | Kothaindlu H/o Ekarlapalle,9,13,355,11,4,3,298,6,690,1,fail
+176,176,176 | 171 | Noolukunta,9,17,436,7,4,5,377,2,848,1,fail
+177,177,177 | 172 | Noolukunta,9,16,535,7,5,5,168,1,737,1,fail
+178,178,178 | 173 | Sajjalapalle,9,11,169,3,1,1,149,2,336,1,fail
+179,179,179 | 174 | Kothapalle,9,42,644,6,5,4,164,3,868,1,fail
+180,180,180 | 175 | Garigacheenepalle H/o N.Kothapalle,9,15,454,5,0,8,316,2,800,1,fail
+181,181,181 | 176 | Garigacheenepalle H/o N.Kothapalle,9,26,360,10,0,1,316,5,718,1,fail
+182,182,182 | 177 | V.Mittapalle,9,39,308,15,3,9,445,0,819,1,fail
+183,183,183 | 178 | V.Mittapalle,9,18,574,9,1,2,271,2,877,1,fail
+184,184,184 | 179 | Avulanatham,9,9,423,3,5,4,236,1,681,1,fail
+185,185,185 | 180 | Peddabangarunatham,9,4,493,8,2,3,281,3,794,1,fail
+186,186,186 | 181 | Marvada,9,23,516,5,2,2,118,2,668,1,fail
+187,187,187 | 182 | Peddagopanapalle,9,23,525,9,2,8,258,1,826,1,fail
+188,188,188 | 183 | Vendugampalle,9,16,483,8,5,5,212,1,730,1,fail
+189,189,189 | 184 | Vendugampalle,9,32,406,4,3,7,284,2,738,1,fail
+190,190,190 | 185 | Gonuguru,10,33,769,14,2,5,258,2,1083,1,fail
+191,191,191 | 186 | Urlaobanapalle,10,21,769,9,2,3,147,3,954,1,fail
+192,192,192 | 187 | Nadimuru,10,31,587,10,0,3,155,0,786,1,fail
+193,193,193 | 188 | Nadimuru,10,18,525,12,2,5,146,1,709,1,fail
+194,194,194 | 189 | Vasanadu,10,17,296,1,0,6,215,2,537,1,fail
+195,195,195 | 190 | Vasanadu,10,9,521,9,1,3,158,5,706,1,fail
+196,196,196 | 191 | Mankaladoddi,10,13,467,8,3,8,608,3,1110,1,fail
+197,197,197 | 192 | Paipalyam,10,29,706,22,4,9,350,6,1126,1,fail
+198,198,198 | 193 | Paipalyam,10,30,601,12,6,7,216,6,878,1,fail
+199,199,199 | 194 | Vanaguttapalle H/o Chekkunatham,10,29,400,4,1,7,246,1,688,1,fail
+200,200,200 | 195 | Ragimanumitta,10,4,252,7,2,5,237,1,508,1,fail
+201,201,201 | 196 | Chekkunatham,10,11,309,4,4,4,190,3,525,1,fail
+202,202,202 | 197 | Chekkunatham,10,28,487,7,4,5,248,6,785,1,fail
+203,203,203 | 198 | Motlachenu H/o Chinnaobba,10,33,383,6,0,4,247,1,674,1,fail
+204,204,204 | 199 | Valuru,10,3,261,6,1,2,188,3,464,1,fail
+205,205,205 | 200 | T-Chadumuru,10,28,640,13,3,2,271,2,959,1,fail
+206,206,206 | 201 | Singarapuram,10,7,154,5,3,2,359,2,532,1,fail
+207,207,207 | 202 | Mallanuru,10,36,401,9,0,8,300,2,756,1,fail
+208,208,208 | 203 | Ponnanguru,10,18,410,12,0,3,280,1,724,1,fail
+209,209,209 | 204 | Ponnanguru,10,12,284,6,2,4,197,2,507,1,fail
+210,210,210 | 205 | Parthichenu,10,27,593,11,1,7,153,3,795,1,fail

@@ -1,0 +1,106 @@
+{
+  "name": "ap.ge-2014.ac268.form20.pdf",
+  "file_id": "f_dbc5fb60f3cf0c18",
+  "source": {
+    "path": "input/pdfs/ap/form20/ge-2014/ap.ge-2014.ac268.form20.pdf",
+    "sha256": "dbc5fb60f3cf0c18836def635f0bc687668b5de5c8ea4c3c9996231cc0615ba2",
+    "sha1": "S4VM363NYMSYQFPC4QSTPMCUPGMZYXKV"
+  },
+  "state": {
+    "last_revision": 10,
+    "edits_file": "ap.ge-2014.ac268.form20.pdf.edits.yml",
+    "edits_hash": "",
+    "steps": {},
+    "steps_seen": {
+      "import": "dbc5fb60f3cf0c18836def635f0bc687668b5de5c8ea4c3c9996231cc0615ba2 dbc5fb60f3cf0c18836def635f0bc687668b5de5c8ea4c3c9996231cc0615ba2 1",
+      "text": "cc1a7862377ce672 0067382f3a349a99 1",
+      "layer_kind": "e8cfcc3dcd8090be 00a175f2a6136fca 1",
+      "lines": "1cd124642ef578a9 a0ab9cdde2398d56 1",
+      "page_kind": "59456ef2c12d001b f583c7dfebb28963 1",
+      "layout": "e652899adfaea88a 850f358ab006fa74 1",
+      "tables": "211a890d3daacdb0 0dc2330053845dfa 1",
+      "table_check": "3773d6e44228de74 70ad101d69ffa0a8 1",
+      "scan_split": "7f10021615580932 f7689d516a0163d5 1",
+      "check": "54fbede1ad983d9a 9a4564b88ee76637 1"
+    }
+  },
+  "status": "done",
+  "issues": {
+    "total": 49,
+    "by_code": {
+      "core:text_left": {
+        "severity": "info",
+        "count": 8,
+        "step": "text"
+      },
+      "f20:row_sum": {
+        "severity": "error",
+        "count": 40,
+        "step": "check"
+      },
+      "f20:rows_checked": {
+        "severity": "info",
+        "count": 1,
+        "step": "check"
+      }
+    }
+  },
+  "versions": {
+    "text": {
+      "task": "pdf_words",
+      "version": "1",
+      "config_hash": "8235e3d841edaf7b"
+    },
+    "layer_kind": {
+      "task": "text_layer_kind",
+      "version": "1",
+      "config_hash": "7270d04f1d999b93"
+    },
+    "lines": {
+      "task": "f20_lines",
+      "version": "1",
+      "config_hash": "c5c54e180733e131"
+    },
+    "page_kind": {
+      "task": "f20_page_kind",
+      "version": "1",
+      "config_hash": "748091a93e1e0cee"
+    },
+    "layout": {
+      "task": "pdftable_finder",
+      "version": "4",
+      "config_hash": "0ff3bed0fd4c59f7"
+    },
+    "tables": {
+      "task": "pdftable_cells",
+      "version": "4",
+      "config_hash": "72f23fc8b5a37767"
+    },
+    "table_check": {
+      "task": "ruled_table_check",
+      "version": "1",
+      "config_hash": "5b96d77c36af9378"
+    },
+    "scan_split": {
+      "task": "f20_scan_tables",
+      "version": "6",
+      "config_hash": "56c6a1afb7bb30a0"
+    },
+    "check": {
+      "task": "f20_check",
+      "version": "3",
+      "config_hash": "dd856fadb525c2b1"
+    }
+  },
+  "pages": 8,
+  "image_pages": 0,
+  "output": {
+    "path": "../../../export/form20/build_doc_/ap.ge-2014.ac268.form20.pdf.govdoc.json.zst",
+    "sha256": "848e147d31c2962e48d287a20a00a281857c09ec4b36e0410386dda02dc5a6e6",
+    "sha1": "WFOWBKVPRRJXWNJZRSMUXZDDJIEP6YDT",
+    "size": 83693,
+    "revision": 10
+  },
+  "fingerprint_applies": "b3613dad65126f77",
+  "fingerprint": "3033b5b0ca9e9722"
+}

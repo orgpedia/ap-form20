@@ -1,0 +1,106 @@
+{
+  "name": "ap.ae-2009.ac174.form20.pdf",
+  "file_id": "f_18b2c983d46d8c01",
+  "source": {
+    "path": "input/pdfs/ap/form20/ae-2009/ap.ae-2009.ac174.form20.pdf",
+    "sha256": "18b2c983d46d8c017c0053fc52a12d2992f7f93a0a8f64baf428e2ff52e50cfd",
+    "sha1": "CNWIOJDYQXP2NYRUXLXZE65AUZ7RAA5J"
+  },
+  "state": {
+    "last_revision": 12,
+    "edits_file": "ap.ae-2009.ac174.form20.pdf.edits.yml",
+    "edits_hash": "",
+    "steps": {},
+    "steps_seen": {
+      "import": "18b2c983d46d8c017c0053fc52a12d2992f7f93a0a8f64baf428e2ff52e50cfd 18b2c983d46d8c017c0053fc52a12d2992f7f93a0a8f64baf428e2ff52e50cfd 1",
+      "text": "b2d69539c197342b 7af8c37c60e0c701 1",
+      "layer_kind": "0e5178791f9fb8e7 310593ce4bf90c63 1",
+      "lines": "80e86dcd1967134f 167f0957b49c1fe8 1",
+      "page_kind": "659ab93f67aee0a3 9ab593836689f31f 1",
+      "layout": "89d0cb395ba50071 bb30265b374d3eed 1",
+      "tables": "d6ef962c03bab71d 77e8cdbf763ad99a 1",
+      "table_check": "995a76f7e0cd6761 2634d1d9efe392e8 1",
+      "scan_split": "59652dd44d3eca62 dfc94d3e2784f484 1",
+      "check": "d1ac7eedb65273d4 1c72a2c3031cb3f6 1"
+    }
+  },
+  "status": "done",
+  "issues": {
+    "total": 5,
+    "by_code": {
+      "core:table_total": {
+        "severity": "warning",
+        "count": 3,
+        "step": "table_check"
+      },
+      "f20:column_sum": {
+        "severity": "error",
+        "count": 1,
+        "step": "check"
+      },
+      "f20:rows_checked": {
+        "severity": "info",
+        "count": 1,
+        "step": "check"
+      }
+    }
+  },
+  "versions": {
+    "text": {
+      "task": "pdf_words",
+      "version": "1",
+      "config_hash": "8235e3d841edaf7b"
+    },
+    "layer_kind": {
+      "task": "text_layer_kind",
+      "version": "1",
+      "config_hash": "7270d04f1d999b93"
+    },
+    "lines": {
+      "task": "f20_lines",
+      "version": "1",
+      "config_hash": "c5c54e180733e131"
+    },
+    "page_kind": {
+      "task": "f20_page_kind",
+      "version": "1",
+      "config_hash": "748091a93e1e0cee"
+    },
+    "layout": {
+      "task": "pdftable_finder",
+      "version": "4",
+      "config_hash": "0ff3bed0fd4c59f7"
+    },
+    "tables": {
+      "task": "pdftable_cells",
+      "version": "4",
+      "config_hash": "72f23fc8b5a37767"
+    },
+    "table_check": {
+      "task": "ruled_table_check",
+      "version": "1",
+      "config_hash": "5b96d77c36af9378"
+    },
+    "scan_split": {
+      "task": "f20_scan_tables",
+      "version": "6",
+      "config_hash": "56c6a1afb7bb30a0"
+    },
+    "check": {
+      "task": "f20_check",
+      "version": "3",
+      "config_hash": "dd856fadb525c2b1"
+    }
+  },
+  "pages": 6,
+  "image_pages": 0,
+  "output": {
+    "path": "../../../export/form20/build_doc_/ap.ae-2009.ac174.form20.pdf.govdoc.json.zst",
+    "sha256": "9f9056654f53a7017ee6a49f0c3af523427c055e45c65a818775f4963c68614b",
+    "sha1": "FGNZIWQLODN5WWBCBTRXAFLAX7GHIJMR",
+    "size": 68563,
+    "revision": 12
+  },
+  "fingerprint_applies": "b3613dad65126f77",
+  "fingerprint": "3033b5b0ca9e9722"
+}

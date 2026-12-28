@@ -1,0 +1,219 @@
+row,station,station_as_printed,page,JITHENDRA KUMAR.DHANDU (BSP),NARAMALLI SIVAPRASAD (TDP),DR.B.RAJAGOPAL (INC),UDAYA C.S (PPOI),P. PUSHPA RAJ (JaSPa),G.SAMANYAKIRAN (YSRCP),S. ANJAPPA (IND),valid_votes,adds_up,check
+1,1,"1 | 1 | M P Primary School, Thurpu Palle",1,11,200,5,0,1,337,3,557,1,pass
+2,2,"2 | 2 | M P Primary School, Gopalapuram",1,13,416,12,2,1,367,1,812,1,pass
+3,3,"3 | 3 | M P Primary School, Gobbilla Mitta",1,9,237,1,2,0,138,0,387,1,pass
+4,4,"4 | 4 | M P Upper Primary School, Chippara Palle",1,2,197,6,1,0,397,0,603,1,pass
+5,5,"5 | 5 | M P Primary School, Puttagani Palle",1,6,277,5,0,1,423,5,717,1,pass
+6,6,"6 | 6 | M P Primary School , Ontillu Harijana Wada,",1,7,332,6,0,3,354,1,703,1,pass
+7,7,"7 | 7 | M.P.Upper.Primary .School, . Kamachinnaiah Palle",1,1,302,2,1,2,101,1,410,1,pass
+8,8,"8 | 8 | M P Primary School, Gollapalle Harijana Wada",1,2,264,3,0,1,339,3,612,1,pass
+9,9,"9 | 9 | M P Primary.School West Wing, Tirivireddipalle",2,5,500,6,1,1,401,4,918,1,pass
+10,10,"10 | 10 | M P Primary School, Penumuru",2,7,284,9,2,1,425,0,728,1,pass
+11,11,"11 | 11 | Z.P.H.School, Penumuru",2,12,380,0,1,3,481,1,878,1,pass
+12,12,"12 | 12 | Z.P.H.School South Wing, Penumuru",2,13,446,5,0,2,332,0,798,1,pass
+13,13,"13 | 13 | M P Primary School, Srinivasapuram",2,5,157,5,0,2,601,2,772,1,pass
+14,14,"14 | 14 | M P Primary School (old), Manikarayani Palle",2,15,383,4,2,6,423,1,834,1,pass
+15,15,"15 | 15 | M P Primary School, Bandakinda Palle",2,5,180,6,1,2,298,5,497,1,pass
+16,16,16 | 16 | M P Primary School Mopireddi Palle,2,6,183,2,0,0,210,0,401,1,pass
+17,17,"17 | 17 | M.P.Primary .School, C.S.Agraharam",2,1,99,1,0,0,146,0,247,1,pass
+18,18,"18 | 18 | M.P.Ele.,Schoo East Wing, Gunti Palle",2,4,180,11,0,3,558,2,758,1,pass
+19,19,"19 | 19 | D N T Ele..School, Athimakula Palle",2,5,223,3,1,0,305,0,537,1,pass
+20,20,"20 | 20 | Z.P.H.School,Gudyanam Palle",3,3,247,5,1,0,452,2,710,1,pass
+21,21,"21 | 21 | M.P.Primary .School, Godugumani Palle",3,12,346,9,0,7,504,2,880,1,pass
+22,22,"22 | 22 | M P Primary School, Kavurivari Palle",3,5,380,5,1,1,257,0,649,1,pass
+23,23,"23 | 23 | Z.P.HIGH SCHOOL, SOUTH WING Ugranam Palle",3,3,284,6,0,3,400,1,697,1,pass
+24,24,"24 | 23A | Z.P.HIGH SCHOOL,Ugranam Palle",3,6,411,4,2,1,110,0,534,1,pass
+25,25,"25 | 24 | M P Primary School, Samireddi Palle",3,10,423,6,3,1,277,1,721,1,pass
+26,26,"26 | 25 | M P Primary School, Chinma Reddi Kandriga",3,10,234,5,3,2,438,1,693,1,pass
+27,27,"27 | 26 | M P Primary School, K.Vodde Gudisclu",3,40,397,3,4,2,487,3,936,1,pass
+28,28,"28 | 27 | M.P.Upper.Primary School 1st class Room, Pulikallu",3,2,335,5,3,2,181,0,528,1,pass
+29,29,"29 | 28 | M.P.Upper.Primiry School 3rd class Room, Pulikallu",3,5,292,5,4,1,323,0,630,1,pass
+30,30,"30 | 29 | Z.P.HIGH SCHOOL, WEST WING Sathambakam",3,5,251,7,2,0,291,5,561,1,pass
+31,31,"31 | 29A | Z.P.HIGH SCHOOL,East WING,Sathambakam",4,18,235,4,0,8,368,2,635,1,pass
+32,32,"32 | 30 | M P Primary School, Lakkalapudivanla vooru",4,8,274,2,1,2,180,4,471,1,pass
+33,33,"33 | 31 | M P Primary School, Chinna kalikiri",4,2,128,3,0,4,418,2,557,1,pass
+34,34,"34 | 32 | M P Primary School, Kalikiri",4,7,701,8,0,1,305,1,1023,1,pass
+35,35,"35 | 33 | M P Primary School,Matam Palle",4,10,781,3,0,0,72,0,866,1,pass
+36,36,"36 | 34 | M P Primary School, Kalavagunta",4,9,446,12,1,4,569,4,1045,1,pass
+37,37,"37 | 35 | M P Primary School(Urdhu), Punepalle",4,5,191,2,1,2,363,3,567,1,pass
+38,38,"38 | 35A | M P Primary School(Telugu), Punepalle",4,12,255,4,1,1,329,3,605,1,pass
+39,39,39 | 36 | M P Primary School Kurivikuppam,4,3,176,2,0,0,463,2,646,1,pass
+40,40,"40 | 37 | Govt. Tribal Primary School, Brahmanapalli",4,10,294,10,2,6,438,5,765,1,pass
+41,41,41 | 38 | 38 M P Primary School Noth wing Kommaragunta,4,21,363,7,3,6,376,2,778,1,pass
+42,42,"42 | 39 | 39 M P Primary School South wing,Kummaragunta",5,9,390,2,2,2,241,1,647,1,pass
+43,43,"43 | 40 | 40 M P Upper Primary School, Mambedu",5,8,295,8,4,6,612,8,941,1,pass
+44,44,"44 | 41 | 41 M P Primary School West Wing, Ramakrishna mambapuram",5,11,513,17,8,6,462,5,1022,1,pass
+45,45,45 | 42 | M P Primary School East wing Ramakrishnamambapura,5,4,182,8,2,1,256,2,455,1,pass
+46,46,"46 | 43 | M P Primary School, Tirumalakonda mambpuram",5,6,309,0,1,2,315,0,633,1,pass
+47,47,"47 | 44 | Z P High School East wing, Vedurukuppam",5,2,309,2,1,4,373,3,694,1,pass
+48,48,"48 | 45 | Z P High School North wing , Vedurukuppam",5,7,226,6,3,1,363,2,608,1,pass
+49,49,"49 | 46 | Govt.Junior College,Chavatagunta",5,10,311,5,1,4,421,4,756,1,pass
+50,50,"50 | 47 | M P Primary School , Mondivengana Palle",5,7,236,11,4,3,583,9,853,1,pass
+51,51,"51 | 48 | Z P High School New Bilding Room No.2, Pathagunta",5,37,441,8,1,8,591,3,1089,1,pass
+52,52,"52 | 49 | M P Primary School, K V M Agraharam HarijanaWada",5,9,206,7,3,3,441,3,672,1,pass
+53,53,"53 | 50 | M P Primary School, Eguvakannika puram",6,1,62,3,0,3,422,3,494,1,pass
+54,54,"54 | 51 | Z.P.H.S. 1st Room, Jakkidona",6,28,343,8,0,6,429,2,816,1,pass
+55,55,"55 | 52 | Z.P.H.S. Western Side 3rd Room, Jakkidona",6,7,247,2,1,3,543,4,807,1,pass
+56,56,"56 | 53 | Z P High School, Nallavengana Palle",6,16,315,7,3,3,353,2,699,1,pass
+57,57,"57 | 54 | M P U P School, West side,6th & 7th Class rooms, Rentala chenu",6,3,144,8,7,4,797,11,974,1,pass
+58,58,"58 | 55 | Z.P. High School West Wing, Pachikapallam",6,12,426,7,7,5,416,5,878,1,pass
+59,59,"59 | 56 | Z.P. High School,Center Builbing , Pachikapallam",6,7,424,6,2,3,462,4,908,1,pass
+60,60,"60 | 57 | M P Primary School, Peddapotu Cheenu",6,15,240,3,3,1,350,3,615,1,pass
+61,61,"61 | 58 | M P Ele., School west side 4th & 5th Class rooms Perumall Palli",6,15,340,9,5,7,688,8,1072,1,pass
+62,62,"62 | 59 | M P Primary School, Mare Palli",6,2,197,4,1,1,308,6,519,1,pass
+63,63,"63 | 60 | M P Primary School, Aggichenupalli Harijana Wada",6,8,163,9,3,3,449,3,638,1,pass
+64,64,"64 | 61 | M P Primary School, Vavila Chenu",7,4,81,1,1,0,178,1,266,1,pass
+65,65,"65 | 62 | M P Primary School, Chenchugudi",7,11,182,3,0,6,351,2,555,1,pass
+66,66,"66 | 63 | Z P High School East Wing, Tirumalaih Palli",7,17,210,4,4,4,298,5,542,1,pass
+67,67,"67 | 64 | Z P High School, West wing, Tirumalaih Palli",7,14,336,11,4,7,443,4,819,1,pass
+68,68,"68 | 65 | M P Primary School, Devaragudipalle",7,2,140,7,0,3,487,1,640,1,pass
+69,69,"69 | 66 | M P Primary School, Bommai Palli",7,11,306,9,7,3,688,6,1030,1,pass
+70,70,"70 | 67 | Z P High School West Side Room No:5, Devalam pet",7,11,618,20,4,3,459,5,1120,1,pass
+71,71,71 | 68 | Gram Panchayath Office Thippinaidu Palli,7,3,118,1,2,3,547,2,676,1,pass
+72,72,"72 | 69 | Z. P. High School East Wing, Allamadugu",7,9,191,7,3,6,549,9,774,1,pass
+73,73,"73 | 70 | Z. P. High School West wing, Allamadugu",7,2,126,5,2,6,605,5,751,1,pass
+74,74,"74 | 71 | M P Upper Primary School, Yanamalamanda",7,5,163,2,2,5,459,2,638,1,pass
+75,75,"75 | 72 | M P P..School, Vijayamambapuram",8,5,256,7,3,4,250,4,529,1,pass
+76,76,"76 | 73 | M P Upper Primary School New Building, Padmasarasu",8,7,82,11,0,2,248,1,351,1,pass
+77,77,"77 | 74 | Grampanchayat Office, Karavetinagaram",8,8,482,4,3,3,299,0,799,1,pass
+78,78,"78 | 75 | R.K.S.R. Govt. High School North Wing , Karavetinagaram Room 1",8,5,394,11,2,5,277,3,697,1,pass
+79,79,"79 | 76 | R.K.S.R. Govt. High School West Wing , Karavetinagaram Room 4",8,7,429,5,1,3,220,3,668,1,pass
+80,80,80 | 77 | R.K.S.Govt. Junior Collge West wing Karavetinagaram,8,16,570,9,4,7,384,1,991,1,pass
+81,81,"81 | 78 | Z P High School Girls East Wing 7th Class, Karavetinagaram",8,26,422,12,8,5,527,5,1005,1,pass
+82,82,"82 | 79 | M P Primary..School, K.Nagar Pedda Harijana Wada",8,6,134,9,1,4,580,4,738,1,pass
+83,83,"83 | 80 | M P Primary..School, Suddagunta HW",8,7,229,4,0,3,131,0,374,1,pass
+84,84,"84 | 81 | M P Primary..School, Tirumalakonda mambaPeta HW",8,0,42,2,0,0,376,0,420,1,pass
+85,85,"85 | 82 | M P Primary..School, Tirumalakonda mamba Peta",8,19,404,5,1,3,411,1,844,1,pass
+86,86,"86 | 83 | M P Primary..School, Erramarajupalli",9,10,212,5,4,4,528,5,768,1,pass
+87,87,"87 | 84 | M P Primary..School, Rajulakandiga Harijana Wada",9,3,96,0,1,1,366,0,467,1,pass
+88,88,"88 | 85 | Z.P.High School North Wing, R.K..V. BhahuduruPeta",9,6,386,1,1,1,255,1,651,1,pass
+89,89,"89 | 86 | Z.P.High School South wing, R.K..V. BhahuduruPeta",9,2,239,6,2,2,480,2,733,1,pass
+90,90,"90 | 87 | M.P.Primary School North Wing, Damodara Maharaja Puram",9,493,7,14,564,2,1,2,1083,1,pass
+91,91,"91 | 88 | M.P.Upper.Primary .School, Surendranagaram",9,16,304,17,5,3,463,4,812,1,pass
+92,92,"92 | 89 | ZP.High School East wing, South Room Kethumal Maharaja",9,9,503,9,1,4,453,1,980,1,pass
+93,93,"93 | 90 | ZP.High School East wng, North Room Kethumal Maharaja",9,21,350,5,3,1,154,4,538,1,pass
+94,94,"94 | 91 | M.P Primary .School New Buillding, Kotarvedu",9,8,298,3,3,1,526,3,842,1,pass
+95,95,"95 | 92 | M.P.Upper.Primary. School New building, Annuru",9,15,262,6,1,5,511,9,809,1,pass
+96,96,"96 | 93 | M.P.Primary School, Padirikuppam",9,5,213,15,2,2,659,3,899,1,pass
+97,97,"97 | 94 | M.P.Upper Primary.School New Building ,Nochiliraju Kandriga @ M.M.Vilasam",10,2,259,3,0,1,111,1,377,1,pass
+98,98,"98 | 95 | M.P.Primary School, Gundugani Harijan Wada",10,1,162,6,0,3,135,2,309,1,pass
+99,99,"99 | 96 | M.P. Primary School, Yaddarapu Kandriga",10,9,391,3,0,1,223,2,629,1,pass
+100,100,"100 | 97 | M.P.Primary School, Gajanki",10,6,141,1,0,0,446,1,595,1,pass
+101,101,"101 | 98 | M.P.Primary School, Jandla peta",10,4,109,2,1,0,162,1,279,1,pass
+102,102,"102 | 99 | M.P.Primary School, Kasavarajupuram Agraharam,",10,4,201,0,2,2,206,2,417,1,pass
+103,103,"103 | 100 | M.P.Upper Primary School, Krishnapuram",10,15,318,2,4,1,353,4,697,1,pass
+104,104,"104 | 101 | Z P High School ,10th class Room, Kathira palli",10,4,246,9,1,2,670,1,933,1,pass
+105,105,"105 | 102 | M.P.Primary.School, Ponnagallu",10,7,229,1,1,1,44,0,283,1,pass
+106,106,"106 | 103 | M.P..Primary. School, Kothuru",10,24,509,5,2,2,248,1,791,1,pass
+107,107,"107 | 104 | M.P.Primary School, Mukkaravaripalle",10,6,350,12,6,4,533,4,915,1,pass
+108,108,"108 | 105 | M.P.Primary School, Edigapalli",11,4,196,1,1,0,115,3,320,1,pass
+109,109,"109 | 106 | M.P.Upper.Primary .School South wing.,Kollagunta",11,32,572,6,2,4,399,4,1019,1,pass
+110,110,"110 | 107 | M.P.Upper.Primary .School North Wing, Kollagunta",11,7,82,0,1,0,332,3,425,1,pass
+111,111,"111 | 108 | M.P.Primary. School, Eduvaripalli",11,13,217,5,2,4,203,1,445,1,pass
+112,112,"112 | 109 | M.P.Primary School, Gopichettipalli",11,17,473,11,2,3,512,4,1022,1,pass
+113,113,"113 | 110 | M.P.Upper.Primary .School, Lakshmirajupeta",11,7,342,5,0,2,96,3,455,1,pass
+114,114,"114 | 11 | M.P.Primary School, Thaatithopukandiga @Nissankadurgam",11,24,284,9,0,4,206,2,529,1,pass
+115,115,"115 | 112 | M.P.Primary School, Bodidevara Palle",11,23,510,2,1,5,371,2,914,1,pass
+116,116,"116 | 113 | M P P School, Katikapalle",11,17,505,15,8,5,348,10,908,1,pass
+117,117,"117 | 114 | Z.P.High School North wing, Kothapalle",11,5,224,5,0,1,616,3,854,1,pass
+118,118,"118 | 115 | Z.P.High School South wing, Kothapalle",11,16,288,8,1,3,698,3,1017,1,pass
+119,119,"119 | 116 | M.P.Primary School, Oddupalle",12,17,342,3,2,2,183,0,549,1,pass
+120,120,"120 | 117 | M.P.Primary School, Gangamma gudi",12,7,541,2,0,2,232,2,786,1,pass
+121,121,"121 | 118 | M.P.Primary School, Mangunta",12,11,342,4,0,3,588,3,951,1,pass
+122,122,"122 | 119 | M.P.Primary School, Marripalle",12,5,264,4,1,2,279,5,560,1,pass
+123,123,"123 | 120 | Gramapanchayath Office, Pillarikuppam",12,6,100,1,1,2,587,0,697,1,pass
+124,124,"124 | 120A | M.P.P.SCHOOL (OLD BUILDING), PILLARIKUPPAM",12,4,145,11,0,0,384,1,545,1,pass
+125,125,"125 | 121 | M.P.Primary School, Venkatapuram",12,5,88,6,4,5,678,2,788,1,pass
+126,126,"126 | 122 | M.P.Primary School, Chillamakula Palle",12,11,262,8,1,0,203,1,486,1,pass
+127,127,"127 | 123 | Anganawadi Centre, Thungamitta",12,7,150,6,2,4,336,4,509,1,pass
+128,128,"128 | 124 | Gramapanchayath Office, Diguva muddikuppam",12,1,112,2,1,3,778,2,899,1,pass
+129,129,"129 | 125 | M.P.Primary School, Chokkamadugu",12,1,112,0,0,1,234,1,349,1,pass
+130,130,"130 | 126 | M.P.Upper Primary School, Nelavoy",13,11,424,4,1,4,388,3,835,1,pass
+131,131,"131 | 127 | M.P.Primary School, Ksheerasamudram",13,3,290,3,1,0,354,1,652,1,pass
+132,132,"132 | 127A | GRAMAPANCHYATH OFFICE, KSHEERASAMUDRAM",13,21,432,3,0,1,225,1,683,1,pass
+133,133,"133 | 128 | Anganwadi Centre, Srirangaraja Puram",13,37,439,2,0,1,70,1,550,1,pass
+134,134,"134 | 128A | M P P SCHOOL, SRI RANGARAJAPURAM",13,17,199,6,1,3,492,0,718,1,pass
+135,135,"135 | 129 | M.P.Primary School, Diguva Medavada",13,11,276,5,1,2,176,2,473,1,pass
+136,136,"136 | 130 | M.P.Upper Primary School, Chinnthayyuru",13,5,159,4,6,4,615,5,798,1,pass
+137,137,"137 | 131 | M.P.Primary School, Nallapalle",13,4,84,1,0,1,708,2,800,1,pass
+138,138,"138 | 132 | M.P.Primary School, Peddakondepalle",13,7,165,6,1,3,330,2,514,1,pass
+139,139,"139 | 133 | M.P.Primary School, Uddandamaka Rajapuram",13,20,287,2,2,1,290,0,602,1,pass
+140,140,"140 | 134 | M.P.Primary School, Diguva Ripunjayaraja Puram",13,24,428,3,2,0,325,3,785,1,pass
+141,141,"141 | 135 | Z.P.High School, Narasimhraja Puram",14,9,619,6,1,2,448,4,1089,1,pass
+142,142,"142 | 136 | M.P.Primary School, 51- Venugopala Puram",14,3,108,1,2,3,458,3,578,1,pass
+143,143,"143 | 137 | M.P.Primary School, Raghavaraja Puram",14,4,145,3,0,0,279,0,431,1,pass
+144,144,"144 | 138 | M.P.Upper Primary School, Padmapuram",14,1,325,3,0,1,163,2,495,1,pass
+145,145,"145 | 139 | Z.P.High School, Pulluru",14,38,590,14,2,8,393,2,1047,1,pass
+146,146,"146 | 140 | M.P.P.School, Diguva Kamma Kandriga",14,10,348,8,1,3,338,4,712,1,pass
+147,147,"147 | 141 | M.P.U.P.Shool, East Wing, Kotrakona",14,49,415,3,6,2,227,2,704,1,pass
+148,148,"148 | 142 | M.P.U.P.Shool, West Wing, Kotrakona",14,7,349,5,2,4,392,4,763,1,pass
+149,149,"149 | 143 | M P Primary School, Nandanooru",14,8,332,2,4,3,377,0,726,1,pass
+150,150,"150 | 144 | M.P.Primary School, Papireddi Palle",14,32,321,9,0,4,673,3,1042,1,pass
+151,151,"151 | 145 | M.P.U.P.School East Wing, Vejju Palle",14,5,146,4,2,5,577,3,742,1,pass
+152,152,"152 | 146 | M.P.U.P..School West Wing, Vejju Palle",15,0,149,4,2,3,607,9,774,1,pass
+153,153,"153 | 147 | Z.P.H.School South Wing, Nellepalle",15,15,483,8,8,5,388,8,915,1,pass
+154,154,"154 | 148 | Z.P.H.School North Wing, Nellepalle",15,5,274,3,3,5,633,7,930,1,pass
+155,155,"155 | 149 | M P Primary School, K.Nasampalle",15,5,440,3,2,0,168,0,618,1,pass
+156,156,"156 | 150 | M P Primary School, Kalijavedu",15,3,310,4,0,0,349,0,666,1,pass
+157,157,157 | 151 | Z.P.High School,15,7,446,8,5,4,435,4,909,1,pass
+158,158,158 | 152 | Z.P.High School,15,14,282,4,1,10,640,4,955,1,pass
+159,159,159 | 153 | M.P.Primary School G.D.Nellore,15,1,190,10,0,2,426,3,632,1,pass
+160,160,"160 | 154 | M P Primary School North wing, Etteri",15,7,332,7,3,3,519,6,877,1,pass
+161,161,"161 | 155 | Gram Panchayath Office, Konde Palle",15,8,499,8,2,1,349,3,870,1,pass
+162,162,"162 | 156 | M P Primary School, Veerakanellore",15,19,216,7,3,6,542,2,795,1,pass
+163,163,"163 | 157 | M P Primary School, Kotagaram",16,5,102,7,1,9,568,3,695,1,pass
+164,164,164 | 158 | M.P.Primary School East side Ellamaraju Palle,16,13,431,4,5,3,363,2,821,1,pass
+165,165,165 | 159 | M.P.Primary School West side Ellamaraju Palle,16,6,283,5,2,4,524,0,824,1,pass
+166,166,"166 | 160 | M.P.Upper.Primary. School East Wing, Velkur",16,9,205,4,1,15,607,1,842,1,pass
+167,167,"167 | 161 | M.P.Upper.Primary. School West Wing , Velkur",16,25,575,8,2,11,461,4,1086,1,pass
+168,168,"168 | 162 | Z.P.H.School West Wing, Mukkalathuru",16,9,287,11,1,4,426,4,742,1,pass
+169,169,"169 | 163 | M P P School,Mukkalathuru",16,12,352,8,1,7,278,3,661,1,pass
+170,170,"170 | 164 | M.P.Upper.Primary, School, Agaramangalam East wing",16,8,358,9,2,5,615,2,999,1,pass
+171,171,"171 | 165 | Z.P.H.School East Wing, S.S.Konda",16,11,397,11,2,3,356,4,784,1,pass
+172,172,"172 | 166 | Z.P.H.School West Wing, S.S.Konda",16,16,342,9,3,6,529,10,915,1,pass
+173,173,"173 | 167 | M P Primary School , S.S.Konda",16,40,330,8,3,8,522,3,914,1,pass
+174,174,"174 | 168 | Z.P.H.School New Billdig East Wing , Balagangana Palle",17,4,313,3,3,4,422,1,750,1,pass
+175,175,"175 | 169 | Z.P.H.School West Wing, Balaganganapalle",17,4,175,5,3,1,598,4,790,1,pass
+176,176,"176 | 170 | M.P.Primary School, Jangalapalle",17,4,155,4,1,3,424,3,594,1,pass
+177,177,"177 | 171 | Z.P High Schol North Wing , Vepanjeri",17,3,174,9,1,7,718,1,913,1,pass
+178,178,"178 | 172 | M.P.Primary.School West wing, Chinna Vepanjeri",17,19,179,5,0,2,371,0,576,1,pass
+179,179,"179 | 172A | M.P.PRIMARY SCHOOL,EAST WING, Chinna Vepanjeri",17,1,182,6,1,1,347,1,539,1,pass
+180,180,"180 | 173 | Zilla Parishad High School, Mahadeva Mangalam",17,8,345,3,7,6,464,2,835,1,pass
+181,181,"181 | 174 | Z.P.H.School North Wing, Kalepalle",17,4,142,2,4,0,596,4,752,1,pass
+182,182,"182 | 175 | Z.P.H.School South Wing, Kalepalle",17,10,282,7,2,3,569,7,880,1,pass
+183,183,"183 | 176 | M.P.Primary.School, Narasinga Puram",17,12,275,7,0,3,243,0,540,1,pass
+184,184,"184 | 177 | M.P.Primary School, Pachi Gunta",17,8,414,6,2,6,509,4,949,1,pass
+185,185,"185 | 178 | M.P.Primary School South Wing, Bukkapatnam",18,2,201,4,2,5,427,4,645,1,pass
+186,186,"186 | 179 | M.P.P. School North Wing , Bukkapatnam Harijana Wada",18,15,120,8,2,2,297,3,447,1,pass
+187,187,"187 | 180 | M.P.Primary.School New Builiding, Athmakuru",18,6,83,3,0,3,194,1,290,1,pass
+188,188,"188 | 181 | M P U P School,East wing., Kadapagunta",18,13,382,7,4,2,389,1,798,1,pass
+189,189,"189 | 182 | M.P.Primary School North wing, Avalkonda",18,17,512,11,6,5,299,3,853,1,pass
+190,190,"190 | 183 | M.P.Primary School South Wing, Avalkonda",18,6,255,6,1,2,276,3,549,1,pass
+191,191,"191 | 184 | Z.P.H.School East Wing, Thugundram",18,7,346,11,5,4,473,7,853,1,pass
+192,192,"192 | 185 | Z.P.H.School West Wing , Thugundram",18,6,286,9,1,2,363,3,670,1,pass
+193,193,"193 | 186 | Grampanchayat Office, Pathapalem",18,6,358,4,4,2,240,0,614,1,pass
+194,194,"194 | 187 | M.P.Primary School, Edarapalyam",18,22,336,6,2,3,429,4,802,1,pass
+195,195,"195 | 188 | M.P.Primary School, Murthinayani Palle",18,16,287,11,1,2,386,0,703,1,pass
+196,196,"196 | 189 | M.P.Primary School ,Ella Palle HW",19,6,249,5,1,0,145,2,408,1,pass
+197,197,"197 | 190 | M P U P School, Garigalapalle",19,5,242,8,1,2,246,2,506,1,pass
+198,198,"198 | 191 | M.P.Primary. School, Pathavenkata Puram",19,7,230,3,0,0,190,0,430,1,pass
+199,199,"199 | 192 | M.P.Upper.Primary. School, Kotha Venkata Puram",19,16,443,10,4,5,318,9,805,1,pass
+200,200,"200 | 193 | M P P School East wing., Amudala",19,17,474,5,3,5,531,0,1035,1,pass
+201,201,"201 | 194 | M P P School, Lakshmi Narasimha Puram",19,7,275,2,1,3,90,1,379,1,pass
+202,202,"202 | 195 | M P U P School, Ramalinga Puram",19,19,369,2,2,1,245,0,638,1,pass
+203,203,"203 | 196 | M P P School, Vengalaraju Kuppam",19,9,290,6,1,4,425,3,738,1,pass
+204,204,"204 | 197 | M P P School, Palasamudram",19,7,497,10,2,7,356,4,883,1,pass
+205,205,"205 | 198 | M P U P School, Eguva vana Durga Puram",19,6,289,1,1,3,296,5,601,1,pass
+206,206,"206 | 199 | M P P School South wing., S.R.Kndriga @ Balija Kandriga",19,5,389,9,3,0,556,3,965,1,pass
+207,207,"207 | 200 | M P P School,Krishnajamma Puram",20,8,256,5,0,6,261,2,538,1,pass
+208,208,"208 | 201 | M P U P School West Wing., Main building, Sri kavri raja Puram",20,17,318,3,0,4,243,1,586,1,pass
+209,209,"209 | 201A | M.P.UPPER PRIMARY SCHOOL NORTH,WING, Sri kavri raja Puram",20,2,264,4,4,2,301,2,579,1,pass
+210,210,"210 | 202 | M P U P School,Palasamudram Harijana Wada",20,22,420,31,5,2,411,6,897,1,pass
+211,211,"211 | 203 | M P U P School, Simharaja Puram",20,2,215,6,1,2,239,1,466,1,pass
+212,212,"212 | 204 | M P P School, Nissamka Puram",20,1,256,4,1,2,249,1,514,1,pass
+213,213,"213 | 205 | M P P School, Amudala Puttur",20,29,272,5,0,2,135,3,446,1,pass
+214,214,"214 | 206 | M P P School, Ramakrishna Puram",20,13,312,3,4,42,361,4,739,1,pass
+215,215,"215 | 207 | M P P School, Ayyavari kandriga @ Narasimhapuram",20,11,397,4,0,10,214,2,638,1,pass
+216,216,"216 | 208 | M P P School, Balija vuru",20,11,528,2,3,0,154,1,699,1,pass
+217,217,"217 | 209 | Z P High School, Tirumalaraju Puram",20,7,225,1,4,1,345,2,585,1,pass
+218,1,1 | 3,21,22,351,10,3,7,326,12,731,1,pass

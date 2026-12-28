@@ -1,0 +1,367 @@
+file	election	unit	stations	stations_ok	stations_bad	stations_unread	no_total	repeated	missing	shifted	candidates	valid_votes	votes	rows	rows_why	totals	totals_why	totals_ok	official	official_why	official_ok	ours	printed	eci	postal	cause	matches	eci_candidates	name
+ap.ae-2019.ac81.form20	ae-2019	ac81	265	265	0	0	0	0	0	0	12	179492	179492	pass		cannot	no_total_row		fail		2	179492		184610		stations_missing		12	Vijayawada East
+ap.ge-2014.ac120.form20	ge-2014	ac120	267	266	1	0	0	0	0	0	11	159050	159592	fail		fail		10	fail		10	159580	159592	159592		misread_number		10	Ichchapuram
+ap.ge-2014.ac121.form20	ge-2014	ac121	264	264	0	0	0	0	0	0	11	136549	136549	pass		cannot	no_total_row		pass		11	136549		136549				10	Palasa
+ap.ge-2014.ac122.form20	ge-2014	ac122	289	289	0	0	0	0	0	0	10	158399	158399	pass		pass		10	pass		10	158399	158399	158399				10	Tekkali
+ap.ge-2014.ac123.form20	ge-2014	ac123	210	203	7	0	0	12	0	3	11	106444	106455	fail		fail		0	fail		0	110379	139769	139769		misread_number		10	Pathapatnam
+ap.ge-2014.ac124.form20	ge-2014	ac124	233	232	1	0	0	0	0	0	11	162572	163685	fail		cannot	no_total_row		fail		10	163688		163685		misread_number		10	Srikakulam
+ap.ge-2014.ac125.form20	ge-2014	ac125	231	230	0	1	0	0	0	0	10	130417	130417	fail		fail		0	fail		0	130417	131382	131382		misread_number		10	Amadalavalasa
+ap.ge-2014.ac126.form20	ge-2014	ac126	258	258	0	0	0	0	0	0	9	169562	169562	pass		pass		9	pass		9	169562	169562	169562				9	Etcherla
+ap.ge-2014.ac127.form20	ge-2014	ac127	389	204	19	0	166	0	0	0	11	116706	117563	fail		cannot	no_total_row		fail		0	140914		154065		misread_number		10	Narasannapeta
+ap.ge-2014.ac128.form20	ge-2014	ac128	245	232	13	0	0	0	0	1	9	140896	140896	fail		fail		0	fail		0	300362	146127	146127		misread_number		9	Rajam
+ap.ge-2014.ac129.form20	ge-2014	ac129	264	245	19	0	0	0	0	16	11	116046	116647	fail		fail		0	fail		0	120618	887579	118029	5503	misread_number		11	Palakonda
+ap.ge-2014.ac130.form20	ge-2014	ac130	252	231	21	0	0	0	0	0	11	118824	119788	fail		fail		0	fail		0	139014	252400	129126		misread_number		11	Kurupam
+ap.ge-2014.ac131.form20	ge-2014	ac131	211	211	0	0	0	0	0	1	11	128468	128468	pass		fail		9	fail		9	128468	128468	128468		unclear		11	Parvathipuram
+ap.ge-2014.ac132.form20	ge-2014	ac132	213	192	21	0	0	0	0	0	11	121032	133202	fail		fail		0	fail		0	134223	261422	133060		misread_number		11	Salur
+ap.ge-2014.ac133.form20	ge-2014	ac133	252	238	9	5	0	0	0	0	9	155679	161276	fail		fail		0	fail		0	161334	164738	164738		misread_number		9	Bobbili
+ap.ge-2014.ac134.form20	ge-2014	ac134	228	228	0	0	0	0	0	0	10	153454	153454	pass		cannot	no_total_row		pass		10	153454		153454				9	Cheepurupalle
+ap.ge-2014.ac135.form20	ge-2014	ac135	233	233	0	0	0	0	0	0	10	159173	159173	pass		pass		10	pass		10	159173	159173	159173				9	Gajapathinagaram
+ap.ge-2014.ac136.form20	ge-2014	ac136	212	212	0	0	0	0	0	0	10	155804	155804	pass		fail		0	fail		0	155804	165720	165720		rows_missed		9	Nellimarla
+ap.ge-2014.ac137.form20	ge-2014	ac137	225	224	1	0	0	0	0	0	10	153619	153619	fail		fail		5	fail		5	154755	154188	154188		misread_number		9	Vizianagaram
+ap.ge-2014.ac138.form20	ge-2014	ac138	247	247	0	0	0	0	0	0	3	202257	202257	pass		pass		3	fail		0	202257	202257	171097		candidate_count		22	Srungavarapukota
+ap.ge-2014.ac139.form20	ge-2014	ac139	298	297	1	0	0	0	3	0	22	207719	207726	fail		cannot	no_total_row		fail		0	208881		209937		misread_number		22	Bhimli
+ap.ge-2014.ac140.form20	ge-2014	ac140	240	234	6	0	0	0	0	18	22	160078	162636	fail		fail		15	fail		15	164040	164044	164044		columns_shifted		22	Visakhapatnam East
+ap.ge-2014.ac141.form20	ge-2014	ac141	235	235	0	0	0	0	0	4	15	128297	128297	pass		fail		11	fail		0	128297	128297	128404	284	candidate_count		22	Visakhapatnam South
+ap.ge-2014.ac142.form20	ge-2014	ac142	258	258	0	0	0	0	3	21	22	156810	156810	pass		cannot	no_total_row		fail		5	156810		158125		columns_shifted		22	Visakhapatnam North
+ap.ge-2014.ac143.form20	ge-2014	ac143	0	0	0	0	0	0	0	0	0	0	0	cannot	no_table	cannot	no_table		cannot	no_table									Visakhapatnam West
+ap.ge-2014.ac144.form20	ge-2014	ac144	310	279	1	0	30	0	4	14	17	176982	176982	fail		cannot	no_total_row		fail		0	178395		186305		candidate_count		22	Gajuwaka
+ap.ge-2014.ac147.form20	ge-2014	ac147	242	242	0	0	0	0	0	0	12	148975	148975	pass		cannot	no_total_row		pass		12	148975		148975				11	Araku valley
+ap.ge-2014.ac148.form20	ge-2014	ac148	250	249	1	0	0	0	0	0	11	123426	123426	fail		cannot	no_total_row		fail		1	124147		123848		misread_number		11	Paderu
+ap.ge-2014.ac154.form20	ge-2014	ac154	210	208	2	0	0	0	0	8	22	158549	158924	fail		cannot	no_total_row		fail		11	159759		159760		columns_shifted		22	Tuni
+ap.ge-2014.ac155.form20	ge-2014	ac155	201	197	4	0	0	0	0	5	22	143706	144479	fail		cannot	no_total_row		fail		10	148347		147348		columns_shifted		22	Prathipadu
+ap.ge-2014.ac156.form20	ge-2014	ac156	231	210	0	0	21	0	0	1	22	160047	160047	fail		cannot	no_total_row		fail		0	160047		167711		misread_number		22	Pithapuram
+ap.ge-2014.ac157.form20	ge-2014	ac157	225	224	1	0	0	0	0	3	22	161673	161676	fail		cannot	no_total_row		fail		14	163164		162419		columns_shifted		22	Kakinada Rural
+ap.ge-2014.ac158.form20	ge-2014	ac158	203	201	2	0	0	0	0	10	22	147481	147485	fail		cannot	no_total_row		fail		14	150800		149142		columns_shifted		22	Peddapuram
+ap.ge-2014.ac159.form20	ge-2014	ac159	213	203	2	0	8	1	4	18	15	165950	165950	fail		cannot	no_total_row		fail		0	169316		173460		columns_shifted		14	Anaparthy
+ap.ge-2014.ac160.form20	ge-2014	ac160	229	208	2	0	19	0	0	5	22	133421	133425	fail		cannot	no_total_row		fail		0	136402		137939		columns_shifted		22	Kakinada City
+ap.ge-2014.ac161.form20	ge-2014	ac161	216	216	0	0	0	0	0	3	14	159741	159741	pass		fail		2	fail		2	159741	158122	158122		columns_shifted		14	Ramachandrapuram
+ap.ge-2014.ac162.form20	ge-2014	ac162	262	262	0	0	0	0	0	3	14	201010	201010	pass		fail		0	fail		0	201010	171548	171548		columns_shifted		14	Mummidivaram
+ap.ge-2014.ac163.form20	ge-2014	ac163	262	262	0	0	0	0	0	4	14	184340	184340	pass		fail		0	fail		0	184340	171548	147475		columns_shifted		14	Amalapuram
+ap.ge-2014.ac164.form20	ge-2014	ac164	224	223	1	0	0	0	0	3	14	158757	159439	fail		fail		0	fail		0	159440	147475	133459		columns_shifted		14	Razole
+ap.ge-2014.ac165.form20	ge-2014	ac165	224	223	1	0	0	0	0	2	14	151569	152251	fail		fail		0	fail		0	152252	140994	140994		columns_shifted		14	Gannavaram
+ap.ge-2014.ac166.form20	ge-2014	ac166	300	300	0	0	0	0	0	4	14	227724	227724	pass		fail		0	fail		0	227724	186347	186347		columns_shifted		14	Kothapeta
+ap.ge-2014.ac167.form20	ge-2014	ac167	228	228	0	0	0	0	0	4	14	186582	186582	pass		fail		0	fail		0	186582	1107922	169977	6864	columns_shifted		14	Mandapeta
+ap.ge-2014.ac168.form20	ge-2014	ac168	201	201	0	0	0	0	1	0	14	158527	158527	pass		cannot	no_total_row		fail		4	158527		159448		stations_missing		14	Rajanagaram
+ap.ge-2014.ac169.form20	ge-2014	ac169	225	208	2	0	15	0	0	5	15	155152	155754	fail		cannot	no_total_row		fail		2	156863		157069		columns_shifted		14	Rajahmundry City
+ap.ge-2014.ac170.form20	ge-2014	ac170	232	218	3	0	11	0	0	17	14	157550	157550	fail		cannot	no_total_row		fail		1	162933		165483		columns_shifted		14	Rajamundry Rural
+ap.ge-2014.ac172.form20	ge-2014	ac172	211	211	0	0	0	0	1	1	12	113369	113369	pass		fail		4	fail		4	113369	113902	113902		rows_missed		11	Rampachodavaram
+ap.ge-2014.ac173.form20	ge-2014	ac173	174	174	0	0	0	0	0	1	14	142216	142216	pass		fail		11	fail		11	142216	142216	142216		unclear		14	Kovvur
+ap.ge-2014.ac174.form20	ge-2014	ac174	194	194	0	0	0	0	0	1	14	160271	160271	pass		cannot	no_total_row		fail		3	160271		161743		stations_missing		14	Nidadavole
+ap.ge-2014.ac175.form20	ge-2014	ac175	173	173	0	0	0	0	0	0	14	128796	128796	pass		fail		0	pass		14	128796	1075277	128796	5666	rows_missed		14	Achanta
+ap.ge-2014.ac176.form20	ge-2014	ac176	260	30	9	1	220	0	0	7	14	23086	27586	fail		cannot	no_total_row		fail		0	30145		139743		misread_number		14	Palacole
+ap.ge-2014.ac177.form20	ge-2014	ac177	181	178	3	0	0	0	0	7	15	225897	231167	fail		cannot	no_total_row		fail		0	244486		128846		columns_shifted		14	Narasapuram
+ap.ge-2014.ac178.form20	ge-2014	ac178	218	214	4	0	0	0	6	2	14	165507	166277	fail		cannot	no_total_row		fail		0	172434		174177		misread_number		14	Bhimavaram
+ap.ge-2014.ac179.form20	ge-2014	ac179	206	205	1	0	0	0	7	1	14	166557	166561	fail		fail		0	fail		0	167752	172949	172949		misread_number		14	Undi
+ap.ge-2014.ac180.form20	ge-2014	ac180	222	218	3	1	0	0	1	3	14	172841	175390	fail		cannot	no_total_row		fail		0	167816		176511		misread_number		14	TANUKU
+ap.ge-2014.ac181.form20	ge-2014	ac181	200	197	3	0	0	49	0	2	14	153364	155298	fail		cannot	no_total_row		fail		0	156617		155132		misread_number		14	Tadepalligudem
+ap.ge-2014.ac182.form20	ge-2014	ac182	205	203	2	0	0	0	0	1	16	160331	161239	fail		cannot	no_total_row		fail		10	162385		161813		misread_number		15	Unguturu
+ap.ge-2014.ac183.form20	ge-2014	ac183	217	217	0	0	0	0	0	4	15	170235	170235	pass		cannot	no_total_row		fail		13	170235		170235		columns_shifted		15	Denduluru
+ap.ge-2014.ac184.form20	ge-2014	ac184	211	199	0	0	12	0	0	11	15	145051	145051	fail		cannot	no_total_row		fail		11	145051		145051		columns_shifted		15	Eluru
+ap.ge-2014.ac185.form20	ge-2014	ac185	216	216	0	0	0	0	0	2	14	184305	184305	pass		pass		14	pass		14	184305	184305	184305				14	Gopalapuram
+ap.ge-2014.ac186.form20	ge-2014	ac186	229	207	22	0	0	0	0	8	15	144436	148577	fail		cannot	no_total_row		fail		2	161862		161735		misread_number		15	Polavaram
+ap.ge-2014.ac187.form20	ge-2014	ac187	245	244	1	0	0	0	0	2	15	199649	199649	fail		cannot	no_total_row		fail		13	201434		200542		columns_shifted		15	Chintalapudi
+ap.ge-2014.ac188.form20	ge-2014	ac188	201	200	1	0	0	0	0	9	22	161071	161856	fail		cannot	no_total_row		fail		13	161854		161856		columns_shifted		22	Tiruvuru
+ap.ge-2014.ac189.form20	ge-2014	ac189	230	186	44	0	0	0	0	36	15	151413	167805	fail		cannot	no_total_row		fail		0	571201		186926		misread_number		15	Nuzvid
+ap.ge-2014.ac190.form20	ge-2014	ac190	252	252	0	0	0	0	0	0	11	197795	197795	pass		fail		0	pass		11	197795	1125267	197795	7627	rows_missed		11	Gannavaram
+ap.ge-2014.ac191.form20	ge-2014	ac191	186	172	0	0	14	0	17	1	13	131495	131495	fail		cannot	no_total_row		fail		0	131495		157279		misread_number		11	Gudivada
+ap.ge-2014.ac192.form20	ge-2014	ac192	219	217	2	0	0	0	0	1	15	160651	162080	fail		cannot	no_total_row		fail		11	161718		162080		misread_number		15	Kaikalur
+ap.ge-2014.ac193.form20	ge-2014	ac193	213	200	0	0	13	0	0	0	11	133698	133698	fail		cannot	no_total_row		pass		11	133698		133698		row_total_wrong		11	Pedana
+ap.ge-2014.ac194.form20	ge-2014	ac194	192	192	0	0	0	0	0	0	11	136850	136850	pass		cannot	no_total_row		pass		11	136850		136850				11	Machilipatnam
+ap.ge-2014.ac195.form20	ge-2014	ac195	239	238	1	0	0	0	2	0	11	163039	163709	fail		fail		0	fail		0	163659	165355	165355		misread_number		11	Avanigadda
+ap.ge-2014.ac196.form20	ge-2014	ac196	211	211	0	0	0	0	1	1	11	150012	150012	pass		pass		11	pass		11	150012	150012	150012				11	Pamarru
+ap.ge-2014.ac197.form20	ge-2014	ac197	235	235	0	0	0	0	0	3	11	185375	185375	pass		cannot	no_total_row		pass		11	185375		185375				11	Penamaluru
+ap.ge-2014.ac198.form20	ge-2014	ac198	231	230	1	0	0	0	1	15	22	151039	151737	fail		cannot	no_total_row		fail		15	151736		151737		columns_shifted		22	Vijaywada West
+ap.ge-2014.ac199.form20	ge-2014	ac199	236	192	43	1	0	0	0	46	23	142330	167554	fail		cannot	no_total_row		fail		1	167297		168500		columns_shifted		22	Vijayawada central
+ap.ge-2014.ac200.form20	ge-2014	ac200	258	246	12	0	0	0	0	30	22	167697	175959	fail		cannot	no_total_row		fail		3	175940		182514		columns_shifted		22	Vijayawada East
+ap.ge-2014.ac201.form20	ge-2014	ac201	238	210	28	0	0	0	0	37	23	177726	200316	fail		cannot	no_total_row		fail		13	200885		200327		columns_shifted		22	Mylavaram
+ap.ge-2014.ac202.form20	ge-2014	ac202	200	200	0	0	0	0	0	0	22	156038	156038	pass		fail		0	fail		0	156038	309743	156038	0	unclear		22	Nandigama
+ap.ge-2014.ac203.form20	ge-2014	ac203	324	0	0	0	324	1	0	0	0	0	0	cannot	no_total_column	cannot	no_total_column		cannot	no_total_column									Jaggayyapeta
+ap.ge-2014.ac204.form20	ge-2014	ac204	226	226	0	0	0	0	0	8	11	178121	178121	pass		pass		11	pass		11	178121	178121	178121				11	Pedakurapadu
+ap.ge-2014.ac205.form20	ge-2014	ac205	195	195	0	0	0	0	0	1	14	158200	158200	pass		pass		14	pass		14	158200	158200	158200				12	Tadikonda (SC)
+ap.ge-2014.ac206.form20	ge-2014	ac206	230	229	1	0	0	0	0	13	13	196665	197947	fail		cannot	no_total_row		fail		0	102200		198047		columns_shifted		12	Mangalagiri
+ap.ge-2014.ac207.form20	ge-2014	ac207	222	200	22	0	0	0	0	7	12	158038	158683	fail		cannot	no_total_row		fail		3	190081		174409		misread_number		12	Ponnur
+ap.ge-2014.ac208.form20	ge-2014	ac208	210	208	1	1	0	0	2	2	14	155194	155697	fail		fail		2	fail		2	155695	157331	157331	0	misread_number		14	Vemuru (SC)
+ap.ge-2014.ac209.form20	ge-2014	ac209	239	218	21	0	0	0	0	33	15	158382	168265	fail		cannot	no_total_row		fail		3	177408		173217		columns_shifted		14	Repalle
+ap.ge-2014.ac210.form20	ge-2014	ac210	223	223	0	0	0	0	12	0	12	179185	179185	pass		cannot	no_total_row		fail		0	179185		188487		stations_missing		12	Tenali
+ap.ge-2014.ac211.form20	ge-2014	ac211	626	48	25	0	553	0	0	0	3	36852	36896	fail		cannot	no_total_row		fail		0	34517		139910		candidate_count		14	Bapatla
+ap.ge-2014.ac212.form20	ge-2014	ac212	245	245	0	0	0	0	0	0	12	191666	191666	pass		pass		12	pass		12	191666	191666	191666	0			12	Prathipadu (SC)
+ap.ge-2014.ac213.form20	ge-2014	ac213	244	244	0	0	0	0	0	0	12	167190	167190	pass		cannot	no_total_row		pass		12	167190		167190				12	Guntur West
+ap.ge-2014.ac214.form20	ge-2014	ac214	229	224	1	1	3	0	0	0	12	153297	153479	fail		cannot	no_total_row		pass		12	153294		153294		row_total_wrong		12	Guntur East
+ap.ge-2014.ac215.form20	ge-2014	ac215	221	219	0	0	2	0	0	2	12	172727	172727	fail		cannot	no_total_row		fail		10	172727		172727		columns_shifted		11	Chilakaluripet
+ap.ge-2014.ac216.form20	ge-2014	ac216	208	208	0	0	0	0	1	5	12	163641	163641	pass		cannot	no_total_row		fail		0	163641		163765		columns_shifted		11	Narasaraopet
+ap.ge-2014.ac217.form20	ge-2014	ac217	438	347	12	2	77	0	0	3	11	274342	283434	fail		cannot	no_total_row		fail		0	285089		176130		misread_number		11	Sattenapalli
+ap.ge-2014.ac218.form20	ge-2014	ac218	265	241	23	1	0	0	0	25	11	177708	183595	fail		cannot	no_total_row		fail		0	208183		196936		columns_shifted		11	Vinukonda
+ap.ge-2014.ac219.form20	ge-2014	ac219	252	251	1	0	0	0	0	7	11	191460	191460	fail		fail		9	fail		9	193697	192579	192579		columns_shifted		11	Gurazala
+ap.ge-2014.ac220.form20	ge-2014	ac220	256	246	0	10	0	0	0	0	11	191403	191403	fail		pass		11	pass		11	191400	191400	191400		row_total_wrong		11	Macherla
+ap.ge-2014.ac221.form20	ge-2014	ac221	346	216	130	0	0	0	0	6	2	150050	181301	fail		cannot	no_total_row		fail		0	90366		156439		candidate_count		15	Yerragondapalem
+ap.ge-2014.ac222.form20	ge-2014	ac222	259	236	23	0	0	0	0	21	15	173628	173654	fail		cannot	no_total_row		fail		1	196646		180150		misread_number		15	Darsi
+ap.ge-2014.ac223.form20	ge-2014	ac223	258	220	38	0	0	0	0	50	15	159805	182313	fail		cannot	no_total_row		fail		2	207665		187678		columns_shifted		14	Parchur
+ap.ge-2014.ac224.form20	ge-2014	ac224	254	254	0	0	0	0	0	4	15	197736	197736	pass		fail		11	fail		11	197736	197736	197736		columns_shifted		14	Addanki
+ap.ge-2014.ac225.form20	ge-2014	ac225	207	207	0	0	0	0	0	4	15	153590	153590	pass		fail		13	fail		13	153590	153590	153590		columns_shifted		14	Chirala
+ap.ge-2014.ac226.form20	ge-2014	ac226	235	235	0	0	0	0	0	9	15	166942	166942	pass		fail		12	fail		12	166942	166942	166942	0	columns_shifted		14	Santhanuthalapadu
+ap.ge-2014.ac227.form20	ge-2014	ac227	252	251	0	0	1	0	0	9	15	177359	177359	fail		cannot	no_total_row		fail		9	177359		177804		columns_shifted		15	Ongole
+ap.ge-2014.ac228.form20	ge-2014	ac228	228	219	8	0	1	0	8	7	15	170923	176414	fail		fail		0	cannot	not_one_constituency		1962800	1790224		12269	whole_seat		14	Kandukur
+ap.ge-2014.ac229.form20	ge-2014	ac229	255	255	0	0	0	0	0	7	15	181552	181552	pass		cannot	no_total_row		fail		12	181552		181552		columns_shifted		15	Kondapi
+ap.ge-2014.ac230.form20	ge-2014	ac230	224	224	0	0	0	0	0	4	15	160110	160110	pass		cannot	no_total_row		fail		13	160110		160110		columns_shifted		15	Markapuram
+ap.ge-2014.ac231.form20	ge-2014	ac231	244	236	8	0	0	0	0	10	15	173597	178569	fail		cannot	no_total_row		fail		6	179535		179058		columns_shifted		15	Giddalur
+ap.ge-2014.ac232.form20	ge-2014	ac232	266	260	6	0	0	5	0	12	15	153782	154329	fail		cannot	no_total_row		fail		7	160787		156978		columns_shifted		15	Kanigiri
+ap.ge-2014.ac233.form20	ge-2014	ac233	251	250	1	0	0	0	0	8	14	179774	179774	fail		cannot	no_total_row		fail		13	181709		180742		columns_shifted		14	Kavali
+ap.ge-2014.ac234.form20	ge-2014	ac234	252	250	0	0	2	0	0	2	14	160814	160814	fail		cannot	no_total_row		fail		5	160814		162007		columns_shifted		14	Atmakur
+ap.ge-2014.ac235.form20	ge-2014	ac235	284	275	0	0	9	0	0	11	14	191650	191650	fail		cannot	no_total_row		fail		5	191650		192142		columns_shifted		14	Kovur
+ap.ge-2014.ac236.form20	ge-2014	ac236	250	245	4	0	1	0	0	32	14	136083	138170	fail		cannot	no_total_row		fail		1	134643		138328		columns_shifted		14	Nellore City
+ap.ge-2014.ac237.form20	ge-2014	ac237	278	275	0	0	3	0	0	5	15	157298	157298	fail		cannot	no_total_row		fail		13	157298		157298		columns_shifted		14	Nellore Rural
+ap.ge-2014.ac238.form20	ge-2014	ac238	236	235	1	0	0	0	0	3	14	171041	171041	fail		cannot	no_total_row		fail		12	172931		171987		columns_shifted		14	Sarvepalli
+ap.ge-2014.ac239.form20	ge-2014	ac239	254	245	9	0	0	0	0	9	14	159675	159675	fail		fail		13	fail		13	172904	166295	166295		misread_number		14	Gudur
+ap.ge-2014.ac240.form20	ge-2014	ac240	256	229	27	0	0	0	0	6	14	156058	158435	fail		cannot	no_total_row		fail		1	185662		175602		misread_number		14	Sullurpeta
+ap.ge-2014.ac241.form20	ge-2014	ac241	268	267	1	0	0	0	0	5	14	173199	173199	fail		fail		12	fail		12	175200	174200	174200		columns_shifted		14	Venkatagiri
+ap.ge-2014.ac242.form20	ge-2014	ac242	277	277	0	0	0	0	0	13	15	174390	174390	pass		fail		12	fail		12	174390	174390	174390		columns_shifted		14	Udayagiri
+ap.ge-2014.ac243.form20	ge-2014	ac243	193	192	1	0	0	0	0	0	15	119511	119511	fail		fail		0	fail		0	120780	154294	154294		misread_number		14	Badvel
+ap.ge-2014.ac244.form20	ge-2014	ac244	229	229	0	0	0	0	0	0	10	151926	151926	pass		fail		0	fail		0	151926	163962	163962		rows_missed		9	Rajampet
+ap.ge-2014.ac245.form20	ge-2014	ac245	270	258	0	0	12	0	0	0	15	159460	159460	fail		cannot	no_total_row		pass		15	159460		159460		row_total_wrong		14	Kadapa
+ap.ge-2014.ac246.form20	ge-2014	ac246	238	238	0	0	0	0	0	0	9	135691	135691	pass		pass		9	pass		9	135691	135691	135691				9	Kodur
+ap.ge-2014.ac247.form20	ge-2014	ac247	255	255	0	0	0	0	0	0	10	170516	170516	pass		cannot	no_total_row		pass		10	170516		170516				9	Rayachoti
+ap.ge-2014.ac248.form20	ge-2014	ac248	221	220	1	0	0	0	24	0	14	149122	149671	fail		fail		0	fail		0	149670	355401	178697		misread_number		14	Pulivendla
+ap.ge-2014.ac249.form20	ge-2014	ac249	229	228	1	0	0	0	0	5	15	156035	156035	fail		fail		10	fail		10	157840	156938	156938		columns_shifted		14	Kamalapuram
+ap.ge-2014.ac250.form20	ge-2014	ac250	286	284	1	1	0	0	0	4	14	192542	192542	fail		fail		3	fail		3	193697	193957	193957		columns_shifted		14	Jammalamadugu
+ap.ge-2014.ac251.form20	ge-2014	ac251	258	258	0	0	0	0	0	1	14	179602	179602	pass		cannot	no_total_row		pass		14	179602		179602				14	Proddatur
+ap.ge-2014.ac252.form20	ge-2014	ac252	262	240	0	4	18	0	0	2	14	156081	156081	fail		fail		0	fail		0	156081	162984	162984		misread_number		14	Mydukur
+ap.ge-2014.ac253.form20	ge-2014	ac253	267	267	0	0	0	0	0	7	14	172022	172022	pass		fail		0	fail		12	172022	1193518	172022	4323	columns_shifted		14	Allagadda
+ap.ge-2014.ac254.form20	ge-2014	ac254	204	199	2	3	0	0	0	5	14	144278	144399	fail		cannot	no_total_row		fail		0	145233		147568		misread_number		14	Srisailam
+ap.ge-2014.ac255.form20	ge-2014	ac255	229	229	0	0	0	0	0	3	14	158469	158469	pass		fail		12	fail		12	158469	158469	158469		columns_shifted		14	Nandikotkur
+ap.ge-2014.ac256.form20	ge-2014	ac256	214	214	0	0	0	0	0	0	12	141531	141531	pass		pass		12	pass		12	141531	141531	141531				12	Kurnool
+ap.ge-2014.ac257.form20	ge-2014	ac257	291	0	0	0	291	0	0	0	0	0	0	cannot	no_total_column	cannot	no_total_column		cannot	no_total_column									Panyam
+ap.ge-2014.ac258.form20	ge-2014	ac258	238	228	10	0	0	0	0	47	15	165596	165596	fail		fail		9	fail		9	180786	344438	173258		columns_shifted		14	Nandyal
+ap.ge-2014.ac259.form20	ge-2014	ac259	251	245	5	1	0	0	0	11	14	172863	172863	fail		cannot	no_total_row		fail		2	180841		177654		columns_shifted		14	Banaganapalle
+ap.ge-2014.ac260.form20	ge-2014	ac260	260	259	0	1	0	0	0	27	15	166389	166389	fail		cannot	no_total_row		fail		4	166389		167017		columns_shifted		14	Dhone
+ap.ge-2014.ac261.form20	ge-2014	ac261	223	221	2	0	0	0	0	0	13	155547	156337	fail		cannot	no_total_row		fail		1	154882		157371		misread_number		12	Pattikonda
+ap.ge-2014.ac262.form20	ge-2014	ac262	228	175	53	0	0	0	0	1	12	114790	116894	fail		cannot	no_total_row		fail		0	181356		150257		misread_number		12	Kodumur
+ap.ge-2014.ac263.form20	ge-2014	ac263	230	0	0	0	230	0	0	0	0	0	0	cannot	no_total_column	cannot	no_total_column		cannot	no_total_column									Yemmiganur
+ap.ge-2014.ac264.form20	ge-2014	ac264	214	213	1	0	0	0	0	0	12	138217	138217	fail		cannot	no_total_row		fail		11	139056		138637		misread_number		12	Mantralayam
+ap.ge-2014.ac265.form20	ge-2014	ac265	202	202	0	0	0	0	0	0	12	137048	137048	pass		pass		12	pass		12	137048	137048	137048				12	Adoni
+ap.ge-2014.ac266.form20	ge-2014	ac266	264	252	12	0	0	0	0	2	13	158052	160579	fail		cannot	no_total_row		fail		3	169665		166150		misread_number		12	Alur
+ap.ge-2014.ac267.form20	ge-2014	ac267	201	201	0	0	0	0	0	0	13	155265	155265	pass		fail		0	fail		0	155265	376755	190835		unclear		13	Rayadurg
+ap.ge-2014.ac268.form20	ge-2014	ac268	226	134	43	0	49	0	0	6	13	96345	103783	fail		cannot	no_total_row		fail		0	150190		164115		misread_number		13	Uravakonda
+ap.ge-2014.ac269.form20	ge-2014	ac269	242	220	22	0	0	0	0	11	13	155384	159950	fail		fail		7	fail		7	178325	170554	170554		misread_number		13	Guntakal
+ap.ge-2014.ac270.form20	ge-2014	ac270	246	242	4	0	0	0	0	3	13	175360	176186	fail		cannot	no_total_row		fail		6	180523		178356		misread_number		13	Tadipatri
+ap.ge-2014.ac271.form20	ge-2014	ac271	219	219	0	0	0	0	0	5	22	165456	165456	pass		cannot	no_total_row		fail		1	165456		175593		candidate_count		13	Singanamala
+ap.ge-2014.ac274.form20	ge-2014	ac274	221	219	2	0	0	0	0	1	12	175514	176265	fail		fail		2	fail		2	177146	177724	177724	6399	misread_number		12	Raptadu
+ap.ge-2014.ac275.form20	ge-2014	ac275	221	206	15	0	0	0	0	6	12	146875	147567	fail		cannot	no_total_row		fail		2	166059		156809		misread_number		12	Madakasira
+ap.ge-2014.ac276.form20	ge-2014	ac276	230	200	28	2	0	0	0	21	12	136966	139876	fail		cannot	no_total_row		fail		1	164506		157713		misread_number		12	Hindupur
+ap.ge-2014.ac277.form20	ge-2014	ac277	248	245	3	0	0	0	0	2	12	164043	164043	fail		cannot	no_total_row		fail		9	167750		165898		misread_number		12	Penukonda
+ap.ge-2014.ac278.form20	ge-2014	ac278	217	217	0	0	0	0	0	3	12	150508	150508	pass		pass		12	pass		12	150508	150508	150508				12	Puttaparthi
+ap.ge-2014.ac279.form20	ge-2014	ac279	262	259	1	0	2	0	0	2	12	186992	186992	fail		cannot	no_total_row		fail		4	188165		188045		columns_shifted		12	Dharmavaram
+ap.ge-2014.ac280.form20	ge-2014	ac280	266	264	2	0	0	0	0	0	12	165533	166089	fail		cannot	no_total_row		fail		3	165531		165972		misread_number		12	Kadiri
+ap.ge-2014.ac281.form20	ge-2014	ac281	220	219	1	0	0	0	0	0	10	162153	162660	fail		cannot	no_total_row		fail		9	162820		162660		misread_number		9	Thamballapalle
+ap.ge-2014.ac282.form20	ge-2014	ac282	240	240	0	0	0	0	0	0	9	166647	166647	pass		cannot	no_total_row		fail		0	166647		167310		stations_missing		9	Pileru
+ap.ge-2014.ac283.form20	ge-2014	ac283	240	240	0	0	0	0	0	0	9	166713	166713	pass		cannot	no_total_row		pass		9	166713		166713				9	Madanapalle
+ap.ge-2014.ac284.form20	ge-2014	ac284	237	237	0	0	0	0	0	0	9	182935	182935	pass		cannot	no_total_row		pass		9	182935		182935				9	Punganur
+ap.ge-2014.ac285.form20	ge-2014	ac285	275	208	49	13	5	0	0	1	8	153639	154389	fail		cannot	no_total_row		fail		0	224432		205276		misread_number		7	Chandragiri
+ap.ge-2014.ac286.form20	ge-2014	ac286	261	245	0	0	16	0	0	4	15	169839	169839	fail		cannot	no_total_row		fail		2	169839		171103		columns_shifted		14	Tirupati
+ap.ge-2014.ac287.form20	ge-2014	ac287	274	247	27	0	0	0	1	9	15	165968	171739	fail		cannot	no_total_row		fail		2	186587		183083		misread_number		14	Srikalahasti
+ap.ge-2014.ac288.form20	ge-2014	ac288	259	240	0	0	19	0	0	2	15	160645	160645	fail		cannot	no_total_row		pass		15	160645		160645		row_total_wrong		14	Satyavedu
+ap.ge-2014.ac289.form20	ge-2014	ac289	186	176	0	0	10	0	0	0	7	128537	128537	fail		cannot	no_total_row		fail		0	128537		156344		misread_number		7	Nagari
+ap.ge-2014.ac290.form20	ge-2014	ac290	218	218	0	0	0	0	0	0	7	153628	153628	pass		pass		7	pass		7	153628	153628	153628				7	Gangadhara Nellore
+ap.ge-2014.ac291.form20	ge-2014	ac291	183	136	47	0	0	0	0	0	7	99469	107794	fail		fail		0	fail		0	150809	143240	143240		misread_number		7	Chittoor
+ap.ge-2014.ac292.form20	ge-2014	ac292	221	221	0	0	0	0	0	0	8	170065	170065	pass		pass		8	pass		8	170065	170065	170065				7	Puthalapattu
+ap.ge-2014.ac293.form20	ge-2014	ac293	248	248	0	0	0	0	0	0	7	195599	195599	pass		pass		7	pass		7	195599	195599	195599				7	Palamaner
+ap.ge-2014.ac294.form20	ge-2014	ac294	210	210	0	0	0	0	0	0	7	158601	158601	pass		cannot	no_total_row		fail		0	158601		163071		stations_missing		7	Kuppam
+ap.ge-2019.ac1.form20	ge-2019	ac1	295	280	15	0	0	0	0	0	9	161176	161176	fail		cannot	no_total_row		fail		0	172900		169018		misread_number		9	Ichchapuram
+ap.ge-2019.ac10.form20	ge-2019	ac10	283	275	8	0	0	0	0	1	10	128082	132279	fail		cannot	no_total_row		fail		0	130791		132279		misread_number		10	Palakonda (ST)
+ap.ge-2019.ac100.form20	ge-2019	ac100	284	283	1	0	0	3	0	0	13	206506	206526	fail		fail		0	fail		0	166650	221595	221595		misread_number		13	Gurajala
+ap.ge-2019.ac101.form20	ge-2019	ac101	299	299	0	0	0	0	0	1	13	209349	209349	pass		cannot	no_total_row		pass		13	209349		209349				13	Macherla
+ap.ge-2019.ac102.form20	ge-2019	ac102	0	0	0	0	0	0	0	0	0	0	0	cannot	no_table	cannot	no_table		cannot	no_table									Yerragondapalem (SC)
+ap.ge-2019.ac103.form20	ge-2019	ac103	287	283	4	0	0	0	0	8	13	190537	190537	fail		fail		7	fail		7	193670	190537	190537		columns_shifted		13	Darsi
+ap.ge-2019.ac104.form20	ge-2019	ac104	300	296	4	0	0	0	0	24	13	196946	199193	fail		cannot	no_total_row		fail		1	196828		199423		columns_shifted		13	Parchur
+ap.ge-2019.ac105.form20	ge-2019	ac105	274	273	1	0	0	0	0	4	13	188656	188675	fail		fail		0	fail		0	188656	205724	205724		columns_shifted		13	Addanki
+ap.ge-2019.ac106.form20	ge-2019	ac106	218	218	0	0	0	0	0	11	13	158691	158691	pass		cannot	no_total_row		fail		10	158691		158691		columns_shifted		13	Chirala
+ap.ge-2019.ac107.form20	ge-2019	ac107	256	256	0	0	0	0	0	2	13	176742	176742	pass		cannot	no_total_row		fail		11	176742		176742		columns_shifted		13	Santhanuthalapadu (SC)
+ap.ge-2019.ac108.form20	ge-2019	ac108	259	259	0	0	0	0	0	8	13	190759	190759	pass		fail		11	fail		11	190759	190759	190759		columns_shifted		13	Ongole
+ap.ge-2019.ac109.form20	ge-2019	ac109	257	257	0	0	0	0	0	5	13	183427	183427	pass		cannot	no_total_row		fail		0	183427		192350		columns_shifted		13	Kandukur
+ap.ge-2019.ac11.form20	ge-2019	ac11	269	269	0	0	0	0	0	0	10	138068	138068	pass		pass		10	pass		10	138068	138068	138068				10	Kurupam (ST)
+ap.ge-2019.ac110.form20	ge-2019	ac110	282	279	3	0	0	0	2	5	13	195551	196036	fail		cannot	no_total_row		fail		1	195187		199265		columns_shifted		13	Kondapi (SC)
+ap.ge-2019.ac111.form20	ge-2019	ac111	255	254	1	0	0	0	0	6	13	175400	175905	fail		fail		9	fail		9	175904	175905	175905		columns_shifted		13	Markapuram
+ap.ge-2019.ac112.form20	ge-2019	ac112	290	290	0	0	0	0	0	6	13	186469	186469	pass		fail		11	fail		11	186469	186469	186469		columns_shifted		13	Giddalur
+ap.ge-2019.ac113.form20	ge-2019	ac113	0	0	0	0	0	0	0	0	0	0	0	cannot	no_table	cannot	no_table		cannot	no_table									Kanigiri
+ap.ge-2019.ac114.form20	ge-2019	ac114	314	314	0	0	0	0	0	8	13	192022	192022	pass		fail		11	fail		11	192022	192022	192022	0	columns_shifted		13	Kavali
+ap.ge-2019.ac115.form20	ge-2019	ac115	277	277	0	0	0	0	0	4	13	169884	169884	pass		fail		11	fail		11	169884	169884	169884		columns_shifted		13	Atmakur
+ap.ge-2019.ac116.form20	ge-2019	ac116	323	323	0	0	0	0	0	1	13	202981	202981	pass		pass		13	pass		13	202981	202981	202981	0			13	Kovur
+ap.ge-2019.ac117.form20	ge-2019	ac117	0	0	0	0	0	0	0	0	0	0	0	cannot	no_table	cannot	no_table		cannot	no_table									Nellore City
+ap.ge-2019.ac118.form20	ge-2019	ac118	0	0	0	0	0	0	0	0	0	0	0	cannot	no_table	cannot	no_table		cannot	no_table									Nellore Rural
+ap.ge-2019.ac119.form20	ge-2019	ac119	282	281	1	0	0	0	0	2	13	189527	189527	fail		fail		8	fail		8	190205	189868	189868		columns_shifted		12	Sarvepalli
+ap.ge-2019.ac12.form20	ge-2019	ac12	233	232	1	0	0	0	0	2	10	135158	135158	fail		cannot	no_total_row		fail		9	136809		135985		columns_shifted		10	Parvathipuram (SC)
+ap.ge-2019.ac120.form20	ge-2019	ac120	286	280	6	0	0	0	0	10	13	180136	180136	fail		cannot	no_total_row		fail		9	188607		184378		columns_shifted		12	Gudur (SC)
+ap.ge-2019.ac121.form20	ge-2019	ac121	294	293	1	0	0	0	0	9	14	190820	190820	fail		cannot	no_total_row		fail		9	192037		186721		candidate_count		12	Sullurpeta (SC)
+ap.ge-2019.ac122.form20	ge-2019	ac122	296	295	1	0	0	0	0	6	12	182829	182829	fail		cannot	no_total_row		fail		10	184672		183751		columns_shifted		12	Venkatagiri
+ap.ge-2019.ac123.form20	ge-2019	ac123	323	323	0	0	0	0	0	9	14	183959	183959	pass		fail		11	fail		11	183959	183959	183959		columns_shifted		13	Udayagiri
+ap.ge-2019.ac124.form20	ge-2019	ac124	272	261	11	0	0	0	0	13	16	152784	158882	fail		cannot	no_total_row		fail		11	158783		158882		columns_shifted		15	Badvel (SC)
+ap.ge-2019.ac125.form20	ge-2019	ac125	281	281	0	0	0	0	0	0	9	167322	167322	pass		pass		9	pass		9	167322	167322	167322				9	Rajampet
+ap.ge-2019.ac126.form20	ge-2019	ac126	268	268	0	0	0	0	0	9	15	162932	162932	pass		fail		10	fail		10	162932	162932	162932	0	columns_shifted		15	Kadapa
+ap.ge-2019.ac127.form20	ge-2019	ac127	249	248	0	0	1	0	0	0	9	135605	135605	fail		cannot	no_total_row		pass		9	135605		135605		row_total_wrong		9	Kodur (SC)
+ap.ge-2019.ac128.form20	ge-2019	ac128	453	240	12	0	201	0	0	1	9	150761	159046	fail		fail		0	fail		0	143753	173291	173291		misread_number		9	Rayachoti
+ap.ge-2019.ac129.form20	ge-2019	ac129	294	294	0	0	0	0	0	2	15	177937	177937	pass		cannot	no_total_row		fail		13	177937		177937		columns_shifted		15	Pulivendla
+ap.ge-2019.ac13.form20	ge-2019	ac13	238	238	0	0	0	0	2	0	10	144263	144263	pass		fail		0	fail		0	144263	145532	145532		rows_missed		10	Salur (ST)
+ap.ge-2019.ac130.form20	ge-2019	ac130	0	0	0	0	0	0	0	0	0	0	0	cannot	no_table	cannot	no_table		cannot	no_table									Kamalapuram
+ap.ge-2019.ac131.form20	ge-2019	ac131	312	310	2	0	0	0	0	7	15	198025	198514	fail		cannot	no_total_row		fail		7	199077		199326		columns_shifted		15	Jammalamadugu
+ap.ge-2019.ac132.form20	ge-2019	ac132	265	265	0	0	0	0	0	0	15	181536	181536	pass		pass		15	pass		15	181536	181536	181536				15	Proddatur
+ap.ge-2019.ac133.form20	ge-2019	ac133	269	269	0	0	0	0	0	7	15	169212	169212	pass		fail		11	fail		11	169212	169212	169212		columns_shifted		15	Mydukur
+ap.ge-2019.ac134.form20	ge-2019	ac134	0	0	0	0	0	0	0	0	0	0	0	cannot	no_table	cannot	no_table		cannot	no_table									Allagadda
+ap.ge-2019.ac135.form20	ge-2019	ac135	224	223	1	0	0	0	0	5	20	150759	150759	fail		cannot	no_total_row		fail		13	152126		151439		columns_shifted		20	Srisailam
+ap.ge-2019.ac136.form20	ge-2019	ac136	0	0	0	0	0	0	0	0	0	0	0	cannot	no_table	cannot	no_table		cannot	no_table									Nandikotkur (SC)
+ap.ge-2019.ac137.form20	ge-2019	ac137	267	261	5	1	0	0	0	27	16	148035	149193	fail		cannot	no_total_row		fail		2	153767		151991		columns_shifted		16	Kurnool
+ap.ge-2019.ac138.form20	ge-2019	ac138	328	327	1	0	0	0	0	5	21	213612	213612	fail		cannot	no_total_row		fail		16	214953		214283		columns_shifted		20	Panyam
+ap.ge-2019.ac139.form20	ge-2019	ac139	0	0	0	0	0	0	0	0	0	0	0	cannot	no_table	cannot	no_table		cannot	no_table									Nandyal
+ap.ge-2019.ac14.form20	ge-2019	ac14	262	238	24	0	0	0	2	6	14	155231	169881	fail		cannot	no_total_row		fail		2	170810		171592		misread_number		14	Bobbili
+ap.ge-2019.ac140.form20	ge-2019	ac140	289	287	2	0	0	0	0	2	20	190618	192372	fail		fail		16	fail		16	192174	192172	192172		misread_number		20	Banaganapalle
+ap.ge-2019.ac141.form20	ge-2019	ac141	284	284	0	0	0	0	0	2	20	169522	169522	pass		cannot	no_total_row		fail		2	169522		172367		columns_shifted		20	Dhone
+ap.ge-2019.ac142.form20	ge-2019	ac142	254	249	3	2	0	0	0	3	16	168941	169639	fail		fail		1	fail		1	173166	172597	172597		misread_number		16	Pattikonda
+ap.ge-2019.ac143.form20	ge-2019	ac143	0	0	0	0	0	0	0	0	0	0	0	cannot	no_table	cannot	no_table		cannot	no_table									Kodumur (SC)
+ap.ge-2019.ac144.form20	ge-2019	ac144	270	259	11	0	0	0	0	13	16	171368	176403	fail		cannot	no_total_row		fail		9	180317		179004		columns_shifted		16	Yemmiganur
+ap.ge-2019.ac145.form20	ge-2019	ac145	236	236	0	0	0	0	0	3	18	159129	159129	pass		fail		13	fail		12	159129	159129	158153		candidate_count		16	Mantralayam
+ap.ge-2019.ac146.form20	ge-2019	ac146	253	253	0	0	0	0	0	4	16	155865	155865	pass		cannot	no_total_row		fail		12	155865		155865		columns_shifted		16	Adoni
+ap.ge-2019.ac147.form20	ge-2019	ac147	291	291	0	0	0	0	3	6	16	185795	185795	pass		fail		0	fail		0	185795	187670	187670		columns_shifted		16	Alur
+ap.ge-2019.ac148.form20	ge-2019	ac148	307	304	2	1	0	0	9	0	14	202857	202857	fail		fail		0	fail		0	205484	310332	211322	0	misread_number		14	Rayadurg
+ap.ge-2019.ac149.form20	ge-2019	ac149	273	273	0	0	0	0	0	1	14	181802	181802	pass		fail		12	fail		0	181802	181802	183229		unclear		14	Uravakonda
+ap.ge-2019.ac15.form20	ge-2019	ac15	257	254	3	0	0	0	0	4	15	163034	163034	fail		cannot	no_total_row		fail		10	167193		165117		columns_shifted		14	Cheepurupalle
+ap.ge-2019.ac150.form20	ge-2019	ac150	288	288	0	0	0	0	0	0	14	189527	189527	pass		pass		14	pass		14	189527	189527	189527				14	Guntakal
+ap.ge-2019.ac151.form20	ge-2019	ac151	274	272	2	0	0	0	0	1	14	187341	188236	fail		pass		14	pass		14	188226	188226	188226		row_total_wrong		14	Tadpatri
+ap.ge-2019.ac152.form20	ge-2019	ac152	299	298	1	0	0	0	0	0	14	195493	195493	fail		fail		0	fail		0	197023	390089	196260	0	misread_number		14	Singanamala (SC)
+ap.ge-2019.ac153.form20	ge-2019	ac153	256	256	0	0	0	0	0	0	14	160268	160268	pass		pass		14	pass		14	160268	160268	160268				14	Anantapur Urban
+ap.ge-2019.ac154.form20	ge-2019	ac154	273	273	0	0	0	0	0	0	14	189137	189137	pass		cannot	partial_total		pass		14	189137	186787	189137				14	Kalyandurg
+ap.ge-2019.ac155.form20	ge-2019	ac155	299	299	0	0	0	0	0	0	9	200787	200787	pass		pass		9	pass		9	200787	200787	200787				9	Raptadu
+ap.ge-2019.ac156.form20	ge-2019	ac156	0	0	0	0	0	0	0	0	0	0	0	cannot	no_table	cannot	no_table		cannot	no_table									Madakasira (SC)
+ap.ge-2019.ac157.form20	ge-2019	ac157	0	0	0	0	0	0	0	0	0	0	0	cannot	no_table	cannot	no_table		cannot	no_table									Hindupur
+ap.ge-2019.ac158.form20	ge-2019	ac158	0	0	0	0	0	0	0	0	0	0	0	cannot	no_table	cannot	no_table		cannot	no_table									Penukonda
+ap.ge-2019.ac159.form20	ge-2019	ac159	243	242	0	1	0	0	0	0	9	168764	168764	fail		cannot	no_total_row		fail		1	167389		169271		misread_number		9	Puttaparthi
+ap.ge-2019.ac16.form20	ge-2019	ac16	264	256	8	0	0	0	0	3	14	160636	162227	fail		cannot	no_total_row		fail		11	167346		165164		misread_number		14	Gajapathinagaram
+ap.ge-2019.ac160.form20	ge-2019	ac160	293	293	0	0	0	0	0	0	9	208374	208374	pass		cannot	no_total_row		pass		9	208374		208374				9	Dharmavaram
+ap.ge-2019.ac161.form20	ge-2019	ac161	276	276	0	0	0	0	0	0	9	188883	188883	pass		cannot	no_total_row		pass		9	188883		188883				9	Kadiri
+ap.ge-2019.ac162.form20	ge-2019	ac162	263	263	0	0	0	0	0	0	9	172877	172877	pass		pass		9	pass		9	172877	172877	172877				9	Thamballapalle
+ap.ge-2019.ac163.form20	ge-2019	ac163	246	232	0	0	14	0	14	0	9	138823	138823	fail		cannot	no_total_row		fail		0	138823		173619		misread_number		9	Pileru
+ap.ge-2019.ac164.form20	ge-2019	ac164	0	0	0	0	0	0	0	0	0	0	0	cannot	no_table	cannot	no_table		cannot	no_table									Madanapalle
+ap.ge-2019.ac165.form20	ge-2019	ac165	251	232	9	0	10	0	0	1	9	163394	164636	fail		cannot	no_total_row		fail		0	175224		191391		misread_number		9	Punganur
+ap.ge-2019.ac166.form20	ge-2019	ac166	325	325	0	0	0	0	0	0	8	224325	224325	pass		pass		8	pass		8	224325	224325	224325				8	Chandragiri
+ap.ge-2019.ac167.form20	ge-2019	ac167	0	0	0	0	0	0	0	0	0	0	0	cannot	no_table	cannot	no_table		cannot	no_table									Tirupati
+ap.ge-2019.ac168.form20	ge-2019	ac168	289	282	7	0	0	0	0	14	12	188186	188186	fail		fail		0	fail		0	198687	383851	193441		columns_shifted		12	Srikalahasti
+ap.ge-2019.ac169.form20	ge-2019	ac169	261	253	8	0	0	0	0	1	12	154877	160365	fail		cannot	no_total_row		fail		0	147028		171263		misread_number		12	Satyavedu (SC)
+ap.ge-2019.ac17.form20	ge-2019	ac17	248	248	0	0	0	0	0	1	14	170529	170529	pass		fail		12	fail		12	170529	170529	170529		unclear		14	Nellimarla
+ap.ge-2019.ac170.form20	ge-2019	ac170	212	212	0	0	0	0	0	0	8	149257	149257	pass		fail		0	fail		0	149257	165349	165349		rows_missed		8	Nagari
+ap.ge-2019.ac171.form20	ge-2019	ac171	257	242	15	0	0	0	0	0	8	160886	161548	fail		cannot	no_total_row		fail		0	176590		169122		misread_number		8	Gangadhara Nellore (SC)
+ap.ge-2019.ac172.form20	ge-2019	ac172	202	201	1	0	0	0	5	0	8	135939	136878	fail		fail		0	fail		0	136938	151089	151089		misread_number		8	Chittoor
+ap.ge-2019.ac173.form20	ge-2019	ac173	0	0	0	0	0	0	0	0	0	0	0	cannot	no_table	cannot	no_table		cannot	no_table									Puthalapattu (SC)
+ap.ge-2019.ac174.form20	ge-2019	ac174	0	0	0	0	0	0	0	0	0	0	0	cannot	no_table	cannot	no_table		cannot	no_table									Palamaner
+ap.ge-2019.ac175.form20	ge-2019	ac175	244	244	0	0	0	0	4	0	8	166928	166928	pass		cannot	no_total_row		fail		0	166928		178805		stations_missing		8	Kuppam
+ap.ge-2019.ac18.form20	ge-2019	ac18	243	241	0	0	2	0	15	6	14	151466	151466	fail		cannot	no_total_row		fail		0	151466		161916		columns_shifted		14	Vizianagaram
+ap.ge-2019.ac19.form20	ge-2019	ac19	0	0	0	0	0	0	0	0	0	0	0	cannot	no_table	cannot	no_table		cannot	no_table									Srungavarapukota
+ap.ge-2019.ac2.form20	ge-2019	ac2	293	278	15	0	0	0	0	0	9	143056	143056	fail		cannot	no_total_row		fail		0	154780		146174		misread_number		9	Palasa
+ap.ge-2019.ac20.form20	ge-2019	ac20	0	0	0	0	0	0	0	0	0	0	0	cannot	no_table	cannot	no_table		cannot	no_table									Bhimili
+ap.ge-2019.ac21.form20	ge-2019	ac21	228	224	4	0	0	0	0	24	15	146635	147368	fail		cannot	no_total_row		fail		0	151277		176159		columns_shifted		14	Visakhapatnam East
+ap.ge-2019.ac22.form20	ge-2019	ac22	236	231	5	0	0	0	0	9	14	122922	125074	fail		cannot	no_total_row		fail		1	116970		127002		columns_shifted		14	Visakhapatnam South
+ap.ge-2019.ac23.form20	ge-2019	ac23	270	270	0	0	0	0	1	5	15	176064	176064	pass		fail		5	fail		5	176064	176495	176495		columns_shifted		14	Visakhapatnam North
+ap.ge-2019.ac24.form20	ge-2019	ac24	0	0	0	0	0	0	0	0	0	0	0	cannot	no_table	cannot	no_table		cannot	no_table									Visakhapatnam West
+ap.ge-2019.ac25.form20	ge-2019	ac25	0	0	0	0	0	0	0	0	0	0	0	cannot	no_table	cannot	no_table		cannot	no_table									Gajuwaka
+ap.ge-2019.ac26.form20	ge-2019	ac26	257	243	0	0	14	0	0	0	10	171073	171073	fail		cannot	no_total_row		pass		10	171073		171073		row_total_wrong		10	Chodavaram
+ap.ge-2019.ac27.form20	ge-2019	ac27	235	225	4	0	6	0	0	0	10	145934	146470	fail		cannot	no_total_row		fail		0	148158		151624		misread_number		10	Madugula
+ap.ge-2019.ac28.form20	ge-2019	ac28	303	303	0	0	0	0	0	0	10	141350	141350	pass		cannot	no_total_row		fail		0	141350		141391		stations_missing		10	Araku Valley (ST)
+ap.ge-2019.ac29.form20	ge-2019	ac29	311	311	0	0	0	0	0	0	10	130201	130201	pass		cannot	no_total_row		pass		10	130201		130201				10	Paderu (ST)
+ap.ge-2019.ac3.form20	ge-2019	ac3	316	316	0	0	0	0	0	0	9	170105	170105	pass		cannot	no_total_row		fail		0	170105		171669		stations_missing		9	Tekkali
+ap.ge-2019.ac30.form20	ge-2019	ac30	127	127	0	0	0	0	0	0	10	77265	77265	pass		cannot	no_total_row		fail		0	77265		156097		stations_missing		10	Anakapalle
+ap.ge-2019.ac31.form20	ge-2019	ac31	0	0	0	0	0	0	0	0	0	0	0	cannot	no_table	cannot	no_table		cannot	no_table									Pendurthi
+ap.ge-2019.ac32.form20	ge-2019	ac32	243	243	0	0	0	0	0	0	10	164305	164305	pass		pass		10	pass		10	164305	164305	164305				10	Yelamanchili
+ap.ge-2019.ac33.form20	ge-2019	ac33	291	291	0	0	0	0	0	0	10	190933	190933	pass		cannot	no_total_row		pass		10	190933		190933				10	Payakaraopet (SC)
+ap.ge-2019.ac34.form20	ge-2019	ac34	267	263	4	0	0	0	0	0	10	167677	167690	fail		cannot	no_total_row		fail		1	165776		167605		misread_number		10	Narsipatnam
+ap.ge-2019.ac35.form20	ge-2019	ac35	220	220	0	0	0	0	0	0	15	173401	173401	pass		pass		15	pass		15	173401	173401	173401				15	Tuni
+ap.ge-2019.ac36.form20	ge-2019	ac36	228	217	11	0	0	125	0	5	16	155362	155362	fail		fail		14	fail		1	171230	163311	164238	927	misread_number		15	Prathipadu
+ap.ge-2019.ac37.form20	ge-2019	ac37	239	239	0	0	0	0	0	0	15	183583	183583	pass		cannot	no_total_row		pass		15	183583		183583				15	Pithapuram
+ap.ge-2019.ac38.form20	ge-2019	ac38	138	50	88	0	0	0	0	10	15	34719	74960	fail		cannot	no_total_row		fail		0	102956		182665		misread_number		15	Kakinada Rural
+ap.ge-2019.ac39.form20	ge-2019	ac39	211	209	2	0	0	0	0	2	15	160342	161961	fail		fail		14	fail		14	161946	161961	161961		misread_number		15	Peddapuram
+ap.ge-2019.ac4.form20	ge-2019	ac4	315	315	0	0	0	0	0	0	9	151446	151446	pass		cannot	no_total_row		fail		0	151446		147334		rows_extra		9	Pathapatnam
+ap.ge-2019.ac40.form20	ge-2019	ac40	228	228	0	0	0	0	0	0	11	184011	184011	pass		pass		11	pass		11	184011	184011	184011	0			11	Anaparthy
+ap.ge-2019.ac41.form20	ge-2019	ac41	210	210	0	0	0	0	0	1	15	163815	163815	pass		cannot	no_total_row		fail		0	163815		168988		stations_missing		15	Kakinada City
+ap.ge-2019.ac42.form20	ge-2019	ac42	239	239	0	0	0	0	0	0	10	166646	166646	pass		pass		10	pass		10	166646	166646	166646				10	Ramachandrapuram
+ap.ge-2019.ac43.form20	ge-2019	ac43	268	268	0	0	0	0	0	0	10	189500	189500	pass		cannot	partial_total		pass		10	189500	180328	189500				10	Mummidivaram
+ap.ge-2019.ac44.form20	ge-2019	ac44	234	234	0	0	0	0	0	0	10	165677	165677	pass		cannot	no_total_row		pass		10	165677		165677				10	Amalapuram (SC)
+ap.ge-2019.ac45.form20	ge-2019	ac45	205	205	0	0	0	0	0	0	10	146502	146502	pass		pass		10	pass		10	146502	146502	146502				10	Razole (SC)
+ap.ge-2019.ac46.form20	ge-2019	ac46	210	210	0	0	0	0	2	0	10	152542	152542	pass		fail		0	fail		0	152542	154238	154238		rows_missed		10	Gannavaram (SC)
+ap.ge-2019.ac47.form20	ge-2019	ac47	262	262	0	0	0	0	0	0	10	201162	201162	pass		fail		8	fail		8	201162	201162	201162		unclear		10	Kothapeta
+ap.ge-2019.ac48.form20	ge-2019	ac48	221	221	0	0	0	0	0	0	10	184395	184395	pass		pass		10	pass		10	184395	184395	184395				10	Mandapeta
+ap.ge-2019.ac49.form20	ge-2019	ac49	215	215	0	0	0	0	0	0	11	173235	173235	pass		pass		11	pass		11	173235	173235	173235	0			11	Rajanagaram
+ap.ge-2019.ac5.form20	ge-2019	ac5	294	294	0	0	0	0	5	0	9	181951	181951	pass		cannot	no_total_row		fail		0	181951		175104		rows_extra		9	Srikakulam
+ap.ge-2019.ac50.form20	ge-2019	ac50	0	0	0	0	0	0	0	0	0	0	0	cannot	no_table	cannot	no_table		cannot	no_table									Rajahmundry City
+ap.ge-2019.ac51.form20	ge-2019	ac51	256	256	0	0	0	0	0	5	11	185524	185524	pass		pass		11	pass		11	185524	185524	185524	0			11	Rajahmundry Rural
+ap.ge-2019.ac52.form20	ge-2019	ac52	0	0	0	0	0	0	0	0	0	0	0	cannot	no_table	cannot	no_table		cannot	no_table									Jaggampeta
+ap.ge-2019.ac53.form20	ge-2019	ac53	397	397	0	0	0	0	0	0	10	195567	195567	pass		cannot	no_total_row		pass		10	195567		195567				10	Rampachodavaram (ST)
+ap.ge-2019.ac54.form20	ge-2019	ac54	192	192	0	0	0	0	0	0	12	152504	152504	pass		pass		12	pass		12	152504	152504	152504				11	Kovvur (SC)
+ap.ge-2019.ac55.form20	ge-2019	ac55	216	216	0	0	0	0	0	1	11	170605	170605	pass		pass		11	pass		11	170605	170605	170605	0			11	Nidadavole
+ap.ge-2019.ac56.form20	ge-2019	ac56	184	184	0	0	0	0	6	0	16	137202	137202	pass		cannot	no_total_row		fail		1	137202		141954		stations_missing		15	Achanta
+ap.ge-2019.ac57.form20	ge-2019	ac57	196	195	0	1	0	0	0	1	16	154466	154466	fail		fail		0	fail		0	154466	307835	155297		misread_number		15	Palacole
+ap.ge-2019.ac58.form20	ge-2019	ac58	174	174	0	0	0	0	0	0	15	137533	137533	pass		cannot	no_total_row		pass		15	137533		137533				15	Narasapuram
+ap.ge-2019.ac59.form20	ge-2019	ac59	0	0	0	0	0	0	0	0	0	0	0	cannot	no_table	cannot	no_table		cannot	no_table									Bhimavaram
+ap.ge-2019.ac6.form20	ge-2019	ac6	268	268	0	0	0	0	0	0	9	150431	150431	pass		cannot	no_total_row		fail		0	150431		145348		rows_extra		9	Amadalavalasa
+ap.ge-2019.ac60.form20	ge-2019	ac60	248	248	0	0	0	0	1	0	15	183278	183278	pass		cannot	no_total_row		fail		1	183278		184172		stations_missing		15	Undi
+ap.ge-2019.ac61.form20	ge-2019	ac61	242	242	0	0	0	0	0	0	15	184737	184737	pass		fail		0	pass		15	184737	366661	184737		unclear		15	Tanuku
+ap.ge-2019.ac62.form20	ge-2019	ac62	212	137	75	0	0	0	0	0	15	107482	155115	fail		cannot	no_total_row		fail		3	176277		165644		misread_number		15	Tadepalligudem
+ap.ge-2019.ac63.form20	ge-2019	ac63	106	92	14	0	0	0	0	0	10	72557	84174	fail		fail		0	fail		0	83922	171220	171220		misread_number		10	Ungutur
+ap.ge-2019.ac64.form20	ge-2019	ac64	0	0	0	0	0	0	0	0	0	0	0	cannot	no_table	cannot	no_table		cannot	no_table									Denduluru
+ap.ge-2019.ac65.form20	ge-2019	ac65	102	102	0	0	0	0	0	0	10	78933	78933	pass		cannot	no_total_row		fail		0	78933		158939		stations_missing		10	Eluru
+ap.ge-2019.ac66.form20	ge-2019	ac66	256	255	1	0	0	0	0	0	11	196522	196522	fail		fail		10	fail		10	197205	196864	196864		misread_number		11	Gopalapuram (SC)
+ap.ge-2019.ac67.form20	ge-2019	ac67	308	302	6	0	0	0	1	0	10	200337	205289	fail		fail		7	fail		7	205598	205379	205379	205379	misread_number		10	Polavaram (ST)
+ap.ge-2019.ac68.form20	ge-2019	ac68	259	259	0	0	0	0	9	0	10	199697	199697	pass		fail		0	fail		0	199697	211143	211143		rows_missed		10	Chintalapudi (SC)
+ap.ge-2019.ac69.form20	ge-2019	ac69	110	109	1	0	0	0	0	2	15	81476	82195	fail		cannot	no_total_row		fail		0	82190		174622		columns_shifted		15	Tiruvuru (SC)
+ap.ge-2019.ac7.form20	ge-2019	ac7	289	287	2	0	0	0	13	3	14	175779	176455	fail		cannot	no_total_row		fail		0	177391		190252		columns_shifted		14	Etcherla
+ap.ge-2019.ac70.form20	ge-2019	ac70	286	285	0	1	0	0	0	0	10	196961	196961	fail		fail		1	fail		1	196961	197856	197856		misread_number		10	Nuzvid
+ap.ge-2019.ac71.form20	ge-2019	ac71	216	216	0	0	0	0	0	1	13	160677	160677	pass		cannot	no_total_row		fail		0	160677		220228		stations_missing		12	Gannavaram
+ap.ge-2019.ac72.form20	ge-2019	ac72	179	179	0	0	0	0	0	2	13	129731	129731	pass		cannot	no_total_row		fail		0	129731		167207		columns_shifted		12	Gudivada
+ap.ge-2019.ac73.form20	ge-2019	ac73	42	42	0	0	0	0	0	0	10	29307	29307	pass		cannot	no_total_row		fail		0	29307		170426		stations_missing		10	Kaikalur
+ap.ge-2019.ac74.form20	ge-2019	ac74	166	166	0	0	0	0	0	1	12	113371	113371	pass		fail		0	fail		0	113371	143588	143588		rows_missed		12	Pedana
+ap.ge-2019.ac75.form20	ge-2019	ac75	174	174	0	0	0	0	0	0	12	126959	126959	pass		fail		0	fail		0	126959	145690	145690		rows_missed		12	Machilipatnam
+ap.ge-2019.ac76.form20	ge-2019	ac76	264	264	0	0	0	0	1	0	12	178966	178966	pass		cannot	no_total_row		fail		0	178966		180455		stations_missing		12	Avanigadda
+ap.ge-2019.ac77.form20	ge-2019	ac77	206	205	1	0	0	0	1	5	12	135176	135176	fail		fail		0	fail		0	136271	156738	156738		columns_shifted		12	Pamarru (SC)
+ap.ge-2019.ac78.form20	ge-2019	ac78	257	257	0	0	0	0	1	4	12	178627	178627	pass		fail		0	fail		0	178627	211959	211959		columns_shifted		12	Penamaluru
+ap.ge-2019.ac79.form20	ge-2019	ac79	234	234	0	0	0	0	1	0	15	151836	151836	pass		cannot	no_total_row		fail		6	151836		152940		stations_missing		15	Vijayawada West
+ap.ge-2019.ac8.form20	ge-2019	ac8	290	290	0	0	0	0	0	1	9	162864	162864	pass		pass		9	pass		9	162864	162864	162864				9	Narasannapeta
+ap.ge-2019.ac80.form20	ge-2019	ac80	237	237	0	0	0	0	2	2	15	174659	174659	pass		cannot	no_total_row		fail		3	174659		176066		columns_shifted		15	Vijayawada Central
+ap.ge-2019.ac81.form20	ge-2019	ac81	272	272	0	0	0	0	0	0	12	184610	184610	pass		pass		12	fail		0	184610	184610	184965	1250	candidate_count		15	Vijayawada East
+ap.ge-2019.ac82.form20	ge-2019	ac82	284	269	15	0	0	2	2	17	15	217331	222210	fail		cannot	no_total_row		fail		1	232441		230878		columns_shifted		15	Mylavaram
+ap.ge-2019.ac83.form20	ge-2019	ac83	0	0	0	0	0	0	0	0	0	0	0	cannot	no_table	cannot	no_table		cannot	no_table									Nandigama (SC)
+ap.ge-2019.ac84.form20	ge-2019	ac84	218	216	2	0	0	0	4	1	17	170791	171954	fail		fail		1	fail		1	171952	349437	174204		candidate_count		15	Jaggayyapeta
+ap.ge-2019.ac85.form20	ge-2019	ac85	0	0	0	0	0	0	0	0	0	0	0	cannot	no_table	cannot	no_table		cannot	no_table									Pedakurapadu
+ap.ge-2019.ac86.form20	ge-2019	ac86	244	239	5	0	0	288	0	8	19	172922	174633	fail		cannot	no_total_row		fail		0	171218		176748		columns_shifted		19	Tadikonda (SC)
+ap.ge-2019.ac87.form20	ge-2019	ac87	0	0	0	0	0	0	0	0	0	0	0	cannot	no_table	cannot	no_table		cannot	no_table									Mangalagiri
+ap.ge-2019.ac88.form20	ge-2019	ac88	246	246	0	0	0	78	23	8	19	175347	175347	pass		fail		0	fail		0	175347	188222	188222		columns_shifted		19	Ponnur
+ap.ge-2019.ac89.form20	ge-2019	ac89	0	0	0	0	0	0	0	0	0	0	0	cannot	no_table	cannot	no_table		cannot	no_table									Vemuru (SC)
+ap.ge-2019.ac9.form20	ge-2019	ac9	285	285	0	0	0	0	0	4	14	158130	158130	pass		fail		12	fail		12	158130	85520	158130		columns_shifted		14	Rajam (SC)
+ap.ge-2019.ac90.form20	ge-2019	ac90	263	262	1	0	0	0	0	4	13	181165	181165	fail		fail		10	fail		10	182538	181852	181852		columns_shifted		13	Repalle
+ap.ge-2019.ac91.form20	ge-2019	ac91	0	0	0	0	0	0	0	0	0	0	0	cannot	no_table	cannot	no_table		cannot	no_table									Tenali
+ap.ge-2019.ac92.form20	ge-2019	ac92	202	202	0	0	0	0	0	7	13	150716	150716	pass		fail		11	fail		11	150716	150716	150716		columns_shifted		13	Bapatla
+ap.ge-2019.ac93.form20	ge-2019	ac93	283	275	8	0	0	0	0	5	19	205188	209244	fail		cannot	no_total_row		fail		8	212862		211058		misread_number		19	Prathipadu (SC)
+ap.ge-2019.ac94.form20	ge-2019	ac94	0	0	0	0	0	0	0	0	0	0	0	cannot	no_table	cannot	no_table		cannot	no_table									Guntur West
+ap.ge-2019.ac95.form20	ge-2019	ac95	0	0	0	0	0	0	0	0	0	0	0	cannot	no_table	cannot	no_table		cannot	no_table									Guntur East
+ap.ge-2019.ac96.form20	ge-2019	ac96	239	235	4	0	0	0	0	55	16	187576	187576	fail		fail		0	fail		0	195292	381764	191436		candidate_count		13	Chilakaluripet
+ap.ge-2019.ac97.form20	ge-2019	ac97	0	0	0	0	0	0	0	0	0	0	0	cannot	no_table	cannot	no_table		cannot	no_table									Narasaraopet
+ap.ge-2019.ac98.form20	ge-2019	ac98	270	269	1	0	0	0	0	5	13	199782	200540	fail		fail		12	fail		12	200541	200540	200540	0	columns_shifted		13	Sattenapalle
+ap.ge-2019.ac99.form20	ge-2019	ac99	220	20	2	0	198	0	0	0	17	14065	15496	fail		cannot	no_total_row		fail		0	13297		220038		candidate_count		13	Vinukonda
+ap.ge-2019.pc1.form20	ge-2019	pc1	0	0	0	0	0	0	0	0	0	0	0	cannot	by_round	cannot	by_round		cannot	by_round									
+ap.ge-2019.pc10.form20	ge-2019	pc10	0	0	0	0	0	0	0	0	0	0	0	cannot	by_round	cannot	by_round		cannot	by_round									
+ap.ge-2019.pc11.form20	ge-2019	pc11	0	0	0	0	0	0	0	0	0	0	0	cannot	by_round	cannot	by_round		cannot	by_round									
+ap.ge-2019.pc12.form20	ge-2019	pc12	0	0	0	0	0	0	0	0	0	0	0	cannot	by_round	cannot	by_round		cannot	by_round									
+ap.ge-2019.pc13.form20	ge-2019	pc13	0	0	0	0	0	0	0	0	0	0	0	cannot	by_round	cannot	by_round		cannot	by_round									
+ap.ge-2019.pc14.form20	ge-2019	pc14	0	0	0	0	0	0	0	0	0	0	0	cannot	by_round	cannot	by_round		cannot	by_round									
+ap.ge-2019.pc15.form20	ge-2019	pc15	0	0	0	0	0	0	0	0	0	0	0	cannot	no_table	cannot	no_table		cannot	not_one_constituency									
+ap.ge-2019.pc16.form20	ge-2019	pc16	0	0	0	0	0	0	0	0	0	0	0	cannot	no_table	cannot	no_table		cannot	not_one_constituency									
+ap.ge-2019.pc17.form20	ge-2019	pc17	0	0	0	0	0	0	0	0	0	0	0	cannot	by_round	cannot	by_round		cannot	by_round									
+ap.ge-2019.pc18.form20	ge-2019	pc18	0	0	0	0	0	0	0	0	0	0	0	cannot	by_round	cannot	by_round		cannot	by_round									
+ap.ge-2019.pc19.form20	ge-2019	pc19	0	0	0	0	0	0	0	0	0	0	0	cannot	by_round	cannot	by_round		cannot	by_round									
+ap.ge-2019.pc2.form20	ge-2019	pc2	0	0	0	0	0	0	0	0	0	0	0	cannot	no_table	cannot	no_table		cannot	not_one_constituency									
+ap.ge-2019.pc20.form20	ge-2019	pc20	0	0	0	0	0	0	0	0	0	0	0	cannot	by_round	cannot	by_round		cannot	by_round									
+ap.ge-2019.pc21.form20	ge-2019	pc21	0	0	0	0	0	0	0	0	0	0	0	cannot	by_round	cannot	by_round		cannot	by_round									
+ap.ge-2019.pc22.form20	ge-2019	pc22	0	0	0	0	0	0	0	0	0	0	0	cannot	by_round	cannot	by_round		cannot	by_round									
+ap.ge-2019.pc23.form20	ge-2019	pc23	0	0	0	0	0	0	0	0	0	0	0	cannot	no_table	cannot	no_table		cannot	not_one_constituency									
+ap.ge-2019.pc24.form20	ge-2019	pc24	0	0	0	0	0	0	0	0	0	0	0	cannot	by_round	cannot	by_round		cannot	by_round									
+ap.ge-2019.pc25.form20	ge-2019	pc25	0	0	0	0	0	0	0	0	0	0	0	cannot	by_round	cannot	by_round		cannot	by_round									
+ap.ge-2019.pc3.form20	ge-2019	pc3	0	0	0	0	0	0	0	0	0	0	0	cannot	no_table	cannot	no_table		cannot	not_one_constituency									
+ap.ge-2019.pc4.form20	ge-2019	pc4	0	0	0	0	0	0	0	0	0	0	0	cannot	no_table	cannot	no_table		cannot	not_one_constituency									
+ap.ge-2019.pc5.form20	ge-2019	pc5	0	0	0	0	0	0	0	0	0	0	0	cannot	by_round	cannot	by_round		cannot	by_round									
+ap.ge-2019.pc6.form20	ge-2019	pc6	0	0	0	0	0	0	0	0	0	0	0	cannot	by_round	cannot	by_round		cannot	by_round									
+ap.ge-2019.pc7.form20	ge-2019	pc7	0	0	0	0	0	0	0	0	0	0	0	cannot	by_round	cannot	by_round		cannot	by_round									
+ap.ge-2019.pc8.form20	ge-2019	pc8	0	0	0	0	0	0	0	0	0	0	0	cannot	by_round	cannot	by_round		cannot	by_round									
+ap.ge-2019.pc9.form20	ge-2019	pc9	0	0	0	0	0	0	0	0	0	0	0	cannot	by_round	cannot	by_round		cannot	by_round									

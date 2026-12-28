@@ -1,0 +1,258 @@
+row,station,station_as_printed,page,P. PUSHPA RAJ (JaSPa),NARAMALLI SIVAPRASAD (TDP),DR.B.RAJAGOPAL (INC),S. ANJAPPA (IND),JITHENDRA KUMAR.DHANDU (BSP),G.SAMANYAKIRAN (YSRCP),NOTA (NOTA),UDAYA C.S (PPOI),valid_votes,adds_up,check
+1,1,1 | PSNO-1 | Ustikayalapenta,2,13,270,127,11,5,334,4,4,768,1,fail
+2,2,2 | PSNO-2 | Ustikayalapenta,2,11,145,68,5,5,393,11,13,651,1,fail
+3,3,3 | PSNO-3 | Kotakadapalle H/o Bodevandlapalle,2,11,394,214,2,1,350,2,1,975,1,fail
+4,4,4 | PSNO-4 | O.S.Gollapalle,2,9,398,19,2,2,251,3,3,687,1,fail
+5,5,5 | PSNO-5 | Yellamanda,2,16,234,51,7,5,347,6,9,675,1,fail
+6,6,6 | PSNO-6 | Yellamanda,2,18,193,16,3,3,388,7,17,645,1,fail
+7,7,7 | PSNO-7 | Bodevandlapalle,2,23,232,104,0,2,125,3,2,491,1,fail
+8,8,8 | PSNO-7A | Bodevandlapalle,2,9,285,110,1,3,274,4,1,687,1,fail
+9,9,9 | PSNO-8 | Edigapalle,2,10,249,55,3,4,349,8,6,684,1,fail
+10,10,10 | PSNO-9 | V.R.Agraharam,2,4,247,71,0,2,235,1,3,563,1,fail
+11,11,11 | PSNO-10 | Kooraparthivaripalle,2,28,544,108,6,6,292,3,9,996,1,fail
+12,12,12 | PSNO-11 | Bandamidha Kammapalle,2,6,429,44,2,1,111,0,3,596,1,fail
+13,13,13 | PSNO-12 | Bavikada Kammapalle,2,14,318,62,5,3,214,0,4,620,1,fail
+14,14,14 | PSNO-13 | Udayamanikyam H/o Matlivaripalle,2,6,414,54,1,4,481,4,4,968,1,fail
+15,15,15 | PSNO-14 | Nerabayalu,2,9,307,51,1,5,276,2,4,655,1,fail
+16,16,16 | PSNO-15 | Nerabayalu,2,7,335,103,2,6,290,2,3,748,1,fail
+17,17,17 | PSNO-16 | Nerabayalu,2,11,353,32,1,2,267,3,4,673,1,fail
+18,18,18 | PSNO-17 | Yerravaripalem,2,10,393,140,1,8,451,5,14,1022,1,fail
+19,19,19 | PSNO-18 | Yerravaripalem,2,2,198,207,6,1,426,4,2,846,1,fail
+20,20,20 | PSNO-19 | Yerravaripalem,2,3,290,71,0,5,352,2,6,729,1,fail
+21,21,21 | PSNO-20 | Thatimakulapalle,2,28,301,176,3,5,595,6,6,1120,1,fail
+22,22,22 | PSNO-21 | Chinthagunta,2,2,186,373,3,5,100,4,2,675,1,fail
+23,23,23 | PSNO-22 | Chinthagunta,2,8,161,272,3,5,143,1,8,601,1,fail
+24,40,40 | PSNO-39 | Thippireddygarpalle,3,6,460,7,3,2,216,2,7,703,1,fail
+25,41,41 | PSNO-40 | Thippireddygarpalle,3,8,479,8,3,8,519,3,1,1029,1,fail
+26,42,42 | PSNO-41 | Diguvuru H/o Mativarpalle,3,14,276,5,1,1,421,1,1,720,1,fail
+27,43,43 | PSNO-42 | Diguvuru H/o Mativarpalle,3,15,362,4,0,3,306,6,2,698,1,fail
+28,44,44 | PSNO-43 | Padippulbaayalu,3,12,493,4,1,4,376,0,3,893,1,fail
+29,45,45 | PSNO-44 | Gundleguhtarpalle,3,13,325,10,2,4,578,6,8,946,1,fail
+30,46,46 | PSNO-45 | Vardappa Nadupeta,3,12,259,2,2,1,337,2,0,615,1,fail
+31,47,47 | PSNO-46 | Vallivedu,3,8,229,5,0,2,766,3,2,1015,1,fail
+32,48,48 | PSNO-47 | Ramanvyagarpalle,3,3,254,3,0,2,342,2,5,611,1,fail
+33,49,49 | PSNO-48 | Meddinayanpalle,3,11,400,2,0,4,288,0,6,711,1,fail
+34,50,50 | PSNO-49 | Meddinayanpalle,3,26,447,6,2,2,188,1,3,675,1,fail
+35,51,51 | PSNO-50 | Mogarala,3,20,607,9,1,4,239,4,4,888,1,fail
+36,52,52 | PSNO-51 | Mogarala,3,7,281,6,1,2,431,4,7,739,1,fail
+37,29,29 | PSNO-28 Vanagumalivaripalie | 7,3,277,42,3,4,392,6,3,734,0,0,fail
+38,30,30 | PSNO-29 Chithechera | 20,3,312,6,2,2,396,2,2,742,0,0,fail
+39,31,31 | PSNO-30 Chithechera | 16,3,370,11,0,5,430,3,0,835,0,0,fail
+40,32,32 | PSNO-31 Barkaper | 5,3,328,10,0,5,251,1,3,603,0,0,fail
+41,33,33 | PSNO-32 Barkaper | 14,3,408,6,2,6,539,1,8,984,0,0,fail
+42,34,34 | PSNO-33 Barkaper | 5,3,452,7,0,1,288,5,3,761,0,0,fail
+43,35,35 | PSNO-34 Thippireddyarpalie H/o Nellutiavaripalie | 10,3,290,12,1,6,449,3,7,778,0,0,fail
+44,36,36 | PSNO-35 Chinagottigallu | 16,3,439,7,1,3,343,2,1,812,0,0,fail
+45,37,37 | PSNO-36 Chinagottigallu | 40,3,512,10,2,1,514,1,4,1084,0,0,fail
+46,38,38 | PSNO-37 Chinagottigallu | 4,3,242,7,1,3,281,2,1,541,0,0,fail
+47,39,39 | PSNO-38 Thippireddyarpalie H/o Bodderdyarpalie | 17,3,263,5,2,5,526,5,4,827,0,0,fail
+48,24,24 | PSNO-23 | Nallobaluvaripalle,3,25,516,6,2,6,411,2,1,969,1,fail
+49,25,25 | PSNO-24 | Rangamanagar Gadda,3,8,304,7,0,2,319,2,3,645,1,fail
+50,26,26 | PSNO-25 | Rangamanagar Gadda,3,19,489,3,4,8,359,1,4,887,1,fail
+51,27,27 | PSNO-26 | Chhatwaripalem H/o Vankamadivarpalle,3,54,554,18,1,5,627,1,0,1260,1,fail
+52,28,28 | PSNO-27 | Chitcherla H/o Tharavavandipalle,3,29,492,10,3,3,536,1,3,1077,1,fail
+53,53,53 | PSNO-52 | Krishnapuram H/o Mogarala,4,18,726,0,0,0,18,0,0,762,1,fail
+54,54,54 | PSNO-53 | Thotathimmaiahgaripalle,4,5,255,2,0,1,235,0,0,498,1,fail
+55,55,55 | PSNO-54 | Moravapalle H/o Damalcheruvu,4,26,384,2,0,0,100,0,0,512,1,fail
+56,56,56 | PSNO-55 | Mallappagaripalle,4,6,249,0,0,1,194,0,1,451,1,fail
+57,57,57 | PSNO-56 | Damalcheruvu,4,8,222,6,1,8,426,0,9,680,1,fail
+58,58,58 | PSNO-57 | Damalcheruvu,4,11,250,8,1,5,471,1,1,748,1,fail
+59,59,59 | PSNO-58 | Damalcheruvu,4,11,283,5,1,5,453,3,7,768,1,fail
+60,60,60 | PSNO-59 | Damalcheruvu,4,3,273,8,0,2,314,0,3,603,1,fail
+61,61,61 | PSNO-60 | Damalcheruvu,4,5,191,12,0,7,323,2,7,547,1,fail
+62,62,62 | PSNO-61 | Kukkalapalle HW,4,15,444,14,3,9,503,6,8,1002,1,fail
+63,63,63 | PSNO-62 | Bandarlapalle,4,2,142,1,0,2,370,2,1,520,1,fail
+64,64,64 | PSNO-63 | Vutlavaripalle H/o Pakala,4,12,462,4,0,2,386,2,5,873,1,fail
+65,65,65 | PSNO-64 | Vutlavaripalle H/o Pakala,4,21,542,2,0,3,233,2,1,804,1,fail
+66,66,66 | PSNO-65 | Chinna Gorpadu,4,15,277,6,3,2,272,2,6,583,1,fail
+67,67,67 | PSNO-66 | Kotha Voddepalle,4,0,224,0,0,0,69,1,0,294,1,fail
+68,68,68 | PSNO-67 | Mabbunayanipalle,4,4,171,5,1,5,203,3,3,395,1,fail
+69,69,69 | PSNO-68 | Agraharam HW H/o Pakala,4,9,124,1,1,10,433,0,2,580,1,fail
+70,70,70 | PSNO-69 | Pantapalle (Thettupalle),4,16,358,1,0,3,298,1,1,678,1,fail
+71,71,71 | PSNO-70 | Irramgaripalle,4,17,306,12,0,4,484,2,4,829,1,fail
+72,72,72 | PSNO-71 | Ganugapenta,4,6,561,10,2,2,407,6,7,1001,1,fail
+73,73,73 | PSNO-72 | Pedda Ramapuram,4,8,427,6,2,6,529,1,5,984,1,fail
+74,74,74 | PSNO-73 | Gadanki,4,10,460,5,0,0,366,2,3,846,1,fail
+75,75,75 | PSNO-74 | Gadanki,4,38,478,7,0,3,292,1,3,822,1,fail
+76,76,76 | PSNO-75 | Pedda Gorpadu,4,9,365,2,1,3,145,1,1,527,1,fail
+77,77,77 | PSNO-76 | Pakala,4,4,355,5,2,4,362,3,7,742,1,fail
+78,78,78 | PSNO-76A | Pakala,4,2,131,1,0,3,153,2,4,296,1,fail
+79,79,79 | PSNO-77 | Pakala,4,9,392,3,1,5,318,3,8,739,1,fail
+80,80,80 | PSNO-78 | Pakala,4,4,413,4,2,2,203,2,4,634,1,fail
+81,81,81 | PSNO-79 | Pakala,4,8,360,3,1,5,198,1,6,582,1,fail
+82,82,82 | PSNO-80 | Pakala,4,4,444,4,1,4,295,2,3,757,1,fail
+83,83,83 | PSNO-81 | Surinenivaripalle,4,16,332,8,0,6,275,2,4,643,1,fail
+84,99,99 | PSO-96 | Seeshapuram,5,44,697,4,0,3,202,1,2,953,1,fail
+85,100,100 | PSO-97 | Kotla,5,13,655,6,1,3,272,1,2,953,1,fail
+86,101,101 | PSO-98 | Kotla Madigawada,5,0,97,2,1,2,257,3,1,363,1,fail
+87,102,102 | PSO-99 | Ramreddipalle,5,15,495,7,0,3,492,0,5,1017,1,fail
+88,103,103 | PSO-100 | Srinivasamangapuram,5,10,404,6,0,4,311,1,9,745,1,fail
+89,104,104 | PSO-101 | Pallaihagaripalle,5,22,587,8,1,4,240,0,4,866,1,fail
+90,105,105 | PSO-102 | Agarala,5,16,270,5,2,6,407,1,2,709,1,fail
+91,106,106 | PSO-103 | Ithepalle,5,4,365,8,0,3,518,1,5,904,1,fail
+92,107,107 | PSO-104 | Ithepalle,5,3,459,4,0,1,376,2,7,852,1,fail
+93,108,108 | PSO-105 | Narasingapuram,5,25,377,6,1,8,459,3,12,891,1,fail
+94,109,109 | PSO-106 | Narasingapuram,5,4,264,6,0,1,497,5,3,780,1,fail
+95,110,110 | PSO-107 | Mitapalem,5,4,192,1,0,1,299,0,0,497,1,fail
+96,111,111 | PSO-108 | Buchindupalli/H/o Mitapalem,5,13,505,5,1,2,179,4,1,710,1,fail
+97,112,112 | PSO-109 | Thondawada,5,11,397,4,3,3,343,2,6,769,1,fail
+98,88,88 | PSNO-86 | Samireddipalie H/o Pakala,5,4,402,7,2,2,215,3,11,646,1,fail
+99,89,89 | PSNO-86A | Samireddipalie H/o Pakala Pulivarthivarpalie H/o Adenapalle,5,10,309,4,0,3,329,4,1,660,1,fail
+100,90,90 | PSNO-87 | Pulivarthivarpalie H/o Adenapalle,5,17,466,2,2,1,224,3,3,718,1,fail
+101,91,91 | PSNO-88 | K.Voddipalli,5,13,438,6,1,5,485,2,5,955,1,fail
+102,92,92 | PSNO-89 | K.Voddipalli,5,5,385,0,0,0,64,1,3,458,1,fail
+103,93,93 | PSNO-90 | K.Voddipalli,5,12,218,3,1,4,390,4,4,636,1,fail
+104,94,94 | PSNO-91 | Kuchirapalie H/o Kondreddi Kanderja,5,12,271,3,1,3,275,1,3,569,1,fail
+105,95,95 | PSNO-92 | B.Koneravarpalie,5,8,307,0,0,1,171,0,0,487,1,fail
+106,96,96 | PSNO-93 | Bheemavaram,5,10,344,1,0,1,206,1,5,568,1,fail
+107,97,97 | PSNO-94 | Arepalli Rangampeta,5,9,591,13,0,14,387,2,1,1017,1,fail
+108,98,98 | PSNO-95 | Arepalli Rangampeta,5,10,436,11,1,0,492,1,3,954,1,fail
+109,84,84 | P/PSNO-82 Palkaia | 3,5,302,3,2,4,394,1,2,711,0,0,fail
+110,85,85 | PSNO-83 Palkaia | 17,5,241,6,0,2,357,3,2,628,0,0,fail
+111,86,86 | PSNO-84 Chenmugaripalie H/o Palkaia | 12,5,528,9,0,3,588,3,4,1147,0,0,fail
+112,87,87 | PSNO-85 Samiradipalie H/o Palkaia | 8,5,172,1,3,3,701,2,4,894,0,0,fail
+113,133,133 | PSNO-129 | Kasipental,6,12,621,4,0,1,101,0,4,743,1,fail
+114,134,134 | PSNO-130 | Kaloreadapalle,6,14,630,12,0,2,256,0,4,918,1,fail
+115,135,135 | PSNO-131 | Panapakam,6,15,518,3,2,2,269,2,4,815,1,fail
+116,136,136 | PSNO-132 | Panapakam,6,17,421,4,2,4,594,2,4,1048,1,fail
+117,137,137 | PSNO-133 | Maliayapalle,6,13,398,4,0,3,611,3,1,1033,1,fail
+118,138,138 | PSNO-134 | Ravanappagarpalle,6,12,492,5,1,0,241,1,1,753,1,fail
+119,139,139 | PSNO-135 | Dorakambala,6,3,259,5,1,2,394,2,4,670,1,fail
+120,140,140 | PSNO-136 | Mandapampalle,6,10,227,1,2,9,257,5,4,515,1,fail
+121,141,141 | PSNO-137 | Gangudupalle H/o Dorakambala,6,9,236,4,0,1,394,3,7,654,1,fail
+122,142,142 | PSNO-138 | Kaluru,6,5,386,5,2,4,435,1,3,841,1,fail
+123,143,143 | PSNO-139 | Perumallapalle H/o Pudipalle,6,9,368,7,2,3,644,2,5,1040,1,fail
+124,144,144 | PSNO-140 | Perumallapalle H/o Pudipalle,6,8,187,5,1,5,555,1,5,767,1,fail
+125,118,118 | PSO-114 Chandragiri | 5,6,276,7,0,1,368,6,6,669,0,0,fail
+126,119,119 | PSO-115 Chandragiri | 4,6,358,6,1,3,370,1,4,747,0,0,fail
+127,120,120 | PSO-116 Chandragiri | 9,6,293,11,1,4,286,0,6,610,0,0,fail
+128,121,121 | PSO-117 Chandragiri | 15,6,411,10,1,4,264,1,7,713,0,0,fail
+129,122,122 | PSO-118 Chandragiri | 3,6,284,6,2,2,681,4,6,988,0,0,fail
+130,123,123 | PSO-119 Chandragiri | 8,6,247,7,2,7,437,2,9,719,0,0,fail
+131,124,124 | PSO-120 Chandragiri | 2,6,211,1,0,2,295,2,4,517,0,0,fail
+132,125,125 | PSO-121 Chandragiri | 1,6,220,6,0,8,434,1,6,676,0,0,fail
+133,126,126 | PSO-122 Chandragiri pathepaeta | 8,6,336,3,1,2,539,3,5,897,0,0,fail
+134,127,127 | PSO-123 Chandragiri | 7,6,274,2,0,5,362,0,3,653,0,0,fail
+135,128,128 | PSO-124 Chandragiri | 4,6,282,8,2,2,604,2,6,910,0,0,fail
+136,129,129 | PSO-125 Chandragiri | 5,6,245,8,0,1,260,0,5,524,0,0,fail
+137,130,130 | PSO-126 Venkatesa HW | 3,6,321,12,1,3,745,2,1,1088,0,0,fail
+138,131,131 | PSO-127 Mungilipattu | 20,6,525,2,0,2,189,1,5,744,0,0,fail
+139,132,132 | PSO-128 Mungilipattu | 20,6,446,5,2,1,158,1,3,636,0,0,fail
+140,113,113 | PSNO-110 PSNO-110A PSNO-111 PSNO-112 | Thondawada,6,17,366,6,2,9,325,0,0,725,1,fail
+141,114,114 | PSNO-110A PSNO-111 PSNO-112 | Thondawada Samarbata,6,2,228,1,1,4,169,1,3,409,1,fail
+142,115,115 | PSNO-111 Samarbata,6,15,441,6,0,2,256,0,0,720,1,fail
+143,116,116 | PSNO-112 PSNO-113 | Samarbata Chandagiri,6,5,184,3,0,1,527,4,1,725,1,fail
+144,117,117 | PSNO-113 PSNO-113,6,6,398,5,0,2,439,3,11,864,1,fail
+145,163,163 | PSO-158 | Peruru,7,8,276,3,0,2,351,2,5,647,1,fail
+146,164,164 | PSO-159 | Peruru,7,6,318,7,0,2,295,0,4,632,1,fail
+147,165,165 | PSO-160 | Peruru,7,16,425,6,0,3,485,0,4,939,1,fail
+148,166,166 | PSO-161 | Thrumalagunta,7,4,308,9,2,6,813,4,5,1151,1,fail
+149,167,167 | PSO-162 | Thrumalagunta,7,11,375,2,1,2,548,3,3,945,1,fail
+150,168,168 | PSO-163 | Ramanjapalle,7,5,290,12,1,0,553,1,6,868,1,fail
+151,169,169 | PSO-164 | Durgasmudram,7,8,290,7,1,7,345,1,0,659,1,fail
+152,170,170 | PSO-165 | Durgasmudram,7,11,484,6,1,8,633,5,9,1157,1,fail
+153,171,171 | PSO-166 | Mallamquta,7,20,533,2,0,1,437,0,2,995,1,fail
+154,172,172 | PSO-167 | Mallamquta,7,7,612,3,1,4,497,1,0,1125,1,fail
+155,173,173 | PSO-168 | Avilaia,7,6,483,13,0,3,429,1,3,938,1,fail
+156,174,174 | PSO-169 | Avilaia,7,4,330,6,0,2,361,1,3,707,1,fail
+157,175,175 | PSO-170 | Avilaia,7,11,449,6,2,6,397,3,5,879,1,fail
+158,176,176 | PSO-171 | Avilaia,7,16,401,6,3,4,329,3,5,767,1,fail
+159,177,177 | PSO-172 | Avilaia,7,4,350,3,2,4,392,4,0,759,1,fail
+160,148,148 | PSONO-144 | Pudipatha,7,11,637,7,0,1,252,0,6,914,1,fail
+161,149,149 | PSONO-145 | Pudipatha,7,9,644,4,0,4,215,1,2,879,1,fail
+162,150,150 | PSONO-146 | Venkatarathi Nagar,7,23,367,12,0,2,424,0,4,832,1,fail
+163,151,151 | PSONO-147 | Venkatarathi Nagar,7,19,435,10,0,3,647,9,0,1123,1,fail
+164,152,152 | PSONO-148 | Cheriopalle,7,10,406,5,2,2,232,0,5,662,1,fail
+165,153,153 | PSONO-149 | Cheriopalle,7,20,578,14,0,2,256,5,6,881,1,fail
+166,154,154 | PSONO-150 | Satherabayalu,7,10,250,5,2,1,401,6,6,681,1,fail
+167,155,155 | PSONO-151 | Padipalle,7,23,376,4,1,4,400,5,2,815,1,fail
+168,156,156 | PSONO-152 | Pathakavva,7,9,373,6,1,7,416,0,2,814,1,fail
+169,157,157 | PSONO-153 | Gollapalle,7,3,161,6,0,5,528,2,4,709,1,fail
+170,158,158 | PSONO-154 | Peruru,7,3,353,9,0,3,441,0,8,817,1,fail
+171,159,159 | PSONO-155 | Peruru,7,9,482,16,3,3,483,5,8,1009,1,fail
+172,160,160 | PSONO-156 | Peruru,7,6,218,2,1,3,235,3,12,480,1,fail
+173,161,161 | PSONO-156A | Peruru,7,0,193,9,0,7,181,2,2,394,1,fail
+174,162,162 | PSONO-157 | Peruru,7,6,330,7,2,4,370,1,3,723,1,fail
+175,145,145 | PSNO-141 Purnamallapal H/o pudipati | 11,7,329,3,0,6,630,6,10,995,0,0,fail
+176,146,146 | PSNO-142 Gandipuram H/o perumalipalle | 13,7,375,8,0,3,365,1,3,768,0,0,fail
+177,147,147 | PSNO-143 C.Mallavaram | 6,7,417,2,0,3,424,2,7,861,0,0,fail
+178,196,196 | PSO-191 | Tiruchanur,8,10,327,5,2,3,295,0,2,644,1,fail
+179,197,197 | PSO-192 | Tiruchanur,8,5,215,6,1,4,227,1,5,464,1,fail
+180,198,198 | PSO-193 | Chattanyapuram H/o Damindew,8,8,389,6,1,3,394,1,6,808,1,fail
+181,199,199 | PSO-194 | Chattanyapuram H/o Damindew,8,6,338,19,2,3,549,2,8,927,1,fail
+182,200,200 | PSO-195 | Damindew,8,12,493,4,1,2,401,3,6,922,1,fail
+183,201,201 | PSO-196 | Damindew,8,4,180,5,2,3,135,0,4,333,1,fail
+184,202,202 | PSO-197 | Tiruchanur,8,10,406,4,0,5,275,3,9,712,1,fail
+185,203,203 | PSO-198 | Tiruchanur,8,4,343,8,1,4,258,1,12,631,1,fail
+186,204,204 | PSO-199 | Tiruchanur,8,6,292,6,1,8,229,4,6,552,1,fail
+187,205,205 | PSO-200 | Tiruchanur,8,4,266,5,2,5,271,2,4,559,1,fail
+188,206,206 | PSO-201 | Tiruchanur,8,5,349,7,1,4,275,0,3,644,1,fail
+189,207,207 | PSO-202 | Tiruchanur,8,11,400,9,1,5,378,1,6,811,1,fail
+190,208,208 | PSO-203 | Tiruchanur,8,4,397,10,1,8,351,1,11,783,1,fail
+191,183,183 | PSO-178 Avilaia | 8,8,303,4,1,4,353,4,5,682,0,0,fail
+192,184,184 | PSO-179 Sai Nagar | 1,8,366,9,0,5,338,3,9,731,0,0,fail
+193,185,185 | PSO-180 Sai Nagar | 1,8,205,9,1,5,298,0,6,525,0,0,fail
+194,186,186 | PSO-181 Avilaia | 3,8,409,11,0,1,237,0,5,666,0,0,fail
+195,187,187 | PSO-182 Avilaia | 2,8,245,9,0,3,215,2,4,480,0,0,fail
+196,188,188 | PSO-183 Avilaia | 4,8,237,3,0,3,258,0,3,508,0,0,fail
+197,189,189 | PSO-184 Avilaia | 2,8,281,1,0,3,295,1,2,585,0,0,fail
+198,190,190 | PSO-185 Avilaia | 11,8,241,6,1,1,355,2,4,621,0,0,fail
+199,191,"191 | PSO-186 Srinivasamanguram, Tiruchanur Road | 11",8,523,13,0,3,378,0,8,936,0,0,fail
+200,192,192 | PSO-187 Srinivasamanguram | 1,8,256,8,0,1,150,1,7,424,0,0,fail
+201,193,"193 | PSO-188 Srinivasamanguram, Tiruchanur Road | 3",8,371,8,1,2,225,2,9,621,0,0,fail
+202,194,194 | PSO-189 Tiruchanur | 3,8,506,15,2,4,333,1,9,873,0,0,fail
+203,195,195 | PSO-190 Tiruchanur | 5,8,311,8,0,2,231,0,6,563,0,0,fail
+204,178,178 | PSNO-173 | Avilaia,8,8,383,0,3,374,2,6,779,0,0,fail
+205,179,179 | PSNO-174 | Avilaia,8,7,434,7,0,1,446,4,5,904,1,fail
+206,180,180 | PSNO-175 | Avilaia,8,1,237,4,0,0,244,4,6,496,1,fail
+207,181,181 | PSNO-176 | Avilaia,8,10,557,13,0,2,405,3,4,994,1,fail
+208,182,182 | PSNO-177 | Avilaia,8,12,315,7,0,6,448,5,2,795,1,fail
+209,230,230 | PSO-225 Mangalam,9,26,494,3,2,4,365,2,5,901,1,fail
+210,231,231 | PSO-226 Mangalam,9,14,547,8,3,2,350,4,4,932,1,fail
+211,232,232 | PSO-227 TUDDA Plots H/o Mangalam,9,3,273,4,0,0,143,0,3,426,1,fail
+212,233,233 | PSO-228 Balakrishnapuram H/o Mangalam,9,10,431,10,0,4,374,1,9,839,1,fail
+213,234,234 | PSO-229 BRT Colony H/o Mangalam,9,8,436,7,2,8,472,4,5,942,1,fail
+214,235,235 | PSO-230 BRT Colony H/o Mangalam,9,9,467,5,0,3,420,4,6,914,1,fail
+215,236,236 | PSO-231 Mangalam Quarter,9,1,396,4,3,4,236,0,6,650,1,fail
+216,237,237 | PSO-232 Mangalam Quarter,9,7,282,8,0,2,162,0,2,463,1,fail
+217,238,238 | PSO-233 Mangalam Quarter,9,35,526,8,2,1,229,1,1,803,1,fail
+218,239,239 | PSO-234 Mangalam Quarter,9,13,390,7,3,3,367,0,2,785,1,fail
+219,,,9,0,6,610,3,1,4,229,9,0,0,fail
+220,,,9,0,2,295,7,4,1,432,6,750,0,fail
+221,209,209 | PSO-204 PSNO-205 PSNO-206 PSNO-207 PSNO-208 PSO-209,9,4,267,5,0,1,292,2,2,573,1,fail
+222,210,210 | PSNO-205 Tiruchanur,9,5,315,6,1,3,341,3,10,684,1,fail
+223,211,211 | PSNO-206 Tiruchanur,9,11,474,6,1,9,468,2,9,980,1,fail
+224,212,212 | PSO-207 Tiruchanur,9,12,332,5,2,4,238,4,3,600,1,fail
+225,213,213 | PSO-208 Tiruchanur,9,8,371,8,1,2,320,1,6,717,1,fail
+226,214,214 | PSO-209 Tiruchanur,9,3,223,3,0,2,304,3,5,543,1,fail
+227,259,259 | PSNO-253 | Chittathur,10,5,161,5,0,2,272,0,1,446,1,fail
+228,260,260 | PSNO-254 | KALEPALLE,10,4,52,5,0,0,469,2,0,532,1,fail
+229,261,261 | PSNO-255 | Naduvilur,10,5,111,7,2,4,650,3,3,785,1,fail
+230,262,262 | PSNO-256 | Sorkayalapalem,10,18,394,2,0,1,174,2,1,592,1,fail
+231,263,263 | PSNO-257 | Venkatarampuram,10,1,319,0,0,0,0,0,0,320,1,fail
+232,264,264 | PSNO-258 | Parakavva,10,13,174,0,0,0,0,0,1,188,1,fail
+233,265,265 | PSNO-259 | Raviyilvaripalie,10,2,505,0,0,0,1,0,0,508,1,fail
+234,266,266 | PSNO-260 | Kortha Kandriga H/o Nemuru,10,18,804,2,0,1,33,0,1,859,1,fail
+235,267,267 | PSNO-261 | Gaddamditha HW H/o Desari Kandriga,10,3,134,4,0,2,204,0,2,349,1,fail
+236,268,268 | PSNO-262 | Kammapalle,10,12,718,9,1,0,189,2,0,931,1,fail
+237,269,269 | PSNO-263 | Nemuru,10,16,403,10,0,10,536,5,5,985,1,fail
+238,270,270 | PSNO-264 | Thattathop Kandriga,10,8,540,0,0,0,92,0,1,641,1,fail
+239,246,246 | PSONO-241 | Anuppalli,10,7,250,5,0,2,894,5,3,1166,1,fail
+240,247,247 | PSONO-242 | Nethakuppam,10,10,602,10,1,3,349,3,2,980,1,fail
+241,248,248 | PSONO-243 | Nethakuppam,10,3,254,3,1,3,61,2,2,329,1,fail
+242,249,249 | PSONO-244 | Kotha Veapakuppam,10,1,155,2,0,3,715,3,5,884,1,fail
+243,250,250 | PSONO-245 | Thimmarajupalle,10,5,146,2,0,2,485,0,0,640,1,fail
+244,251,251 | PSONO-246 | Karma Kandiga,10,34,605,1,1,0,112,0,3,756,1,fail
+245,252,252 | PSONO-247 | Karma Kandiga,10,8,563,1,0,0,132,1,0,705,1,fail
+246,253,253 | PSONO-248 | Diguva Ramanapuram,10,3,101,1,0,0,495,3,6,609,1,fail
+247,254,254 | PSONO-248A | Diguva Ramanapuram,10,4,237,11,1,3,342,1,4,603,1,fail
+248,255,255 | PSONO-249 | Diguva Ramanapuram,10,3,247,3,1,2,530,5,1,792,1,fail
+249,256,256 | PSONO-250 | Kattikida Venkatapram,10,9,392,5,0,1,218,2,1,628,1,fail
+250,257,257 | PSONO-251 | Gangireddy palle,10,14,431,3,2,4,477,2,3,936,1,fail
+251,258,258 | PSONO-252 | Prasanna Venketeswara puram,10,16,477,3,1,0,573,0,4,1074,1,fail
+252,240,240 | PSO-235 | Magalam Quarter,10,5,414,12,1,4,248,2,3,689,1,fail
+253,241,241 | PSO-236 | Magalam Quarter,10,3,255,9,0,3,188,2,3,463,1,fail
+254,242,242 | PSO-237 | Magalam Quarter,10,6,327,0,1,1,80,0,2,417,1,fail
+255,243,243 | PSO-238 | Magalam Quarter,10,6,237,7,1,4,161,1,1,418,1,fail
+256,244,244 | PSO-239 | Bopparajupalle,10,4,282,3,0,2,217,2,1,511,1,fail
+257,245,245 | PSO-240 | Nuthinaguntipalie,10,1,133,1,0,1,361,1,0,498,1,fail
