@@ -32,17 +32,17 @@ votes agree with the Election Commission's (`check`: `pass`, `near` within 1%, `
 ## Status
 
 <!-- status:start -->
-| Election | Counted on | Sources | Downloaded | On the dataset | archive.org | Wayback |
-|---|---|---:|---:|---:|---:|---:|
-| Andhra Pradesh Assembly 2004 |  | 294 | 292 | 292 | 0 | 0 |
-| Andhra Pradesh Assembly 2009 |  | 294 | 294 | 294 | 0 | 0 |
-| Andhra Pradesh Assembly 2019 |  | 175 | 175 | 1 | 0 | 0 |
-| Lok Sabha 2004 |  | 292 | 0 | 0 | 0 | 0 |
-| Lok Sabha 2009 |  | 283 | 0 | 0 | 0 | 0 |
-| Lok Sabha 2014 |  | 175 | 175 | 175 | 0 | 0 |
-| Lok Sabha 2019 |  | 200 | 200 | 200 | 0 | 0 |
-| Lok Sabha 2024 | 2024-06-04 | 25 | 25 | 25 | 0 | 0 |
-| **all** | | **1738** | **1161** | **987** | **0** | **0** |
+| Election | Counted on | Sources | Downloaded | Read | Waiting for OCR | On the dataset | archive.org | Wayback |
+|---|---|---:|---:|---:|---:|---:|---:|---:|
+| Andhra Pradesh Assembly 2004 |  | 294 | 292 | 292 | 0 | 292 | 0 | 0 |
+| Andhra Pradesh Assembly 2009 |  | 294 | 294 | 293 | 1 | 294 | 0 | 0 |
+| Andhra Pradesh Assembly 2019 |  | 175 | 175 | 0 | 1 | 1 | 0 | 0 |
+| Lok Sabha 2004 |  | 292 | 0 | 0 | 0 | 0 | 0 | 0 |
+| Lok Sabha 2009 |  | 283 | 0 | 0 | 0 | 0 | 0 | 0 |
+| Lok Sabha 2014 |  | 175 | 175 | 165 | 0 | 175 | 0 | 0 |
+| Lok Sabha 2019 |  | 200 | 200 | 161 | 39 | 200 | 0 | 0 |
+| Lok Sabha 2024 | 2024-06-04 | 25 | 25 | 0 | 25 | 25 | 0 | 0 |
+| **all** | | **1738** | **1161** | **911** | **66** | **987** | **0** | **0** |
 
 _Written by `make status`._
 <!-- status:end -->
